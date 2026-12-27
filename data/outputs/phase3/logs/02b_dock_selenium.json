@@ -1,0 +1,62 @@
+[
+ {
+  "target": "human_ido1",
+  "key": "TWAZFNIRSNDUNZ",
+  "pdb_id": "7E0T",
+  "condition": "Rplus",
+  "scores": [
+   -9.811,
+   -9.102,
+   -9.01
+  ],
+  "status": "ok",
+  "ligand_preparation": "ok_obabel_pdbqt",
+  "note": "selenium ligand; PDBQT from Open Babel 3.1.0, atom type Se retained",
+  "seconds": 5.67
+ },
+ {
+  "target": "human_ido1",
+  "key": "IOVBTKAYZUMLGK",
+  "pdb_id": "7E0T",
+  "condition": "Rplus",
+  "scores": [
+   -9.201,
+   -8.856,
+   -8.573
+  ],
+  "status": "ok",
+  "ligand_preparation": "ok_obabel_pdbqt",
+  "note": "selenium ligand; PDBQT from Open Babel 3.1.0, atom type Se retained",
+  "seconds": 5.87
+ },
+ {
+  "target": "human_ido1",
+  "key": "TWAZFNIRSNDUNZ",
+  "pdb_id": "7E0T",
+  "condition": "Rminus",
+  "scores": [
+   -8.872,
+   -8.705,
+   -8.516
+  ],
+  "status": "ok",
+  "ligand_preparation": "ok_obabel_pdbqt",
+  "note": "selenium ligand; PDBQT from Open Babel 3.1.0, atom type Se retained",
+  "seconds": 5.9
+ },
+ {
+  "target": "human_ido1",
+  "key": "IOVBTKAYZUMLGK",
+  "pdb_id": "7E0T",
+  "condition": "Rminus",
+  "scores": [
+   -8.593,
+   -8.497,
+   -8.358
+  ],
+  "status": "ok",
+  "ligand_preparation": "ok_obabel_pdbqt",
+  "note": "selenium ligand; PDBQT from Open Babel 3.1.0, atom type Se retained",
+  "seconds": 6.15
+ }
+]
