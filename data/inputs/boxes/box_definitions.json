@@ -1,0 +1,650 @@
+[
+  {
+    "target": "mtb_inha",
+    "pdb_id": "28IQ",
+    "ligand": "A1JY8",
+    "cofactor": "NAD",
+    "center": [
+      25.832,
+      56.82,
+      -3.474
+    ],
+    "ligand_bbox_extent": [
+      11.411,
+      8.09,
+      4.08
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 22,
+    "ligand_atoms_inside_box": 22,
+    "cofactor_atoms_in_pdbqt": 52,
+    "cofactor_atoms_inside_box": 35,
+    "cofactor_fraction_inside_box": 0.673,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "mtb_inha",
+    "pdb_id": "5G0T",
+    "ligand": "S72",
+    "cofactor": "NAD",
+    "center": [
+      -9.457,
+      6.017,
+      25.985
+    ],
+    "ligand_bbox_extent": [
+      13.029,
+      10.588,
+      5.795
+    ],
+    "size": [
+      23.029,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 39,
+    "ligand_atoms_inside_box": 39,
+    "cofactor_atoms_in_pdbqt": 52,
+    "cofactor_atoms_inside_box": 39,
+    "cofactor_fraction_inside_box": 0.75,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "mtb_inha",
+    "pdb_id": "8OTM",
+    "ligand": "VZI",
+    "cofactor": "NAD",
+    "center": [
+      24.232,
+      8.506,
+      31.743
+    ],
+    "ligand_bbox_extent": [
+      5.418,
+      16.668,
+      8.494
+    ],
+    "size": [
+      22.0,
+      26.668,
+      22.0
+    ],
+    "ligand_heavy_atoms": 35,
+    "ligand_atoms_inside_box": 35,
+    "cofactor_atoms_in_pdbqt": 52,
+    "cofactor_atoms_inside_box": 33,
+    "cofactor_fraction_inside_box": 0.635,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "mtb_inha",
+    "pdb_id": "4U0J",
+    "ligand": "566",
+    "cofactor": "NAD",
+    "center": [
+      39.4,
+      51.78,
+      -79.989
+    ],
+    "ligand_bbox_extent": [
+      10.055,
+      5.2,
+      6.037
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 21,
+    "ligand_atoms_inside_box": 21,
+    "cofactor_atoms_in_pdbqt": 52,
+    "cofactor_atoms_inside_box": 45,
+    "cofactor_fraction_inside_box": 0.865,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "mtb_inha",
+    "pdb_id": "4D0S",
+    "ligand": "9G4",
+    "cofactor": "NAD",
+    "center": [
+      -7.04,
+      5.328,
+      6.967
+    ],
+    "ligand_bbox_extent": [
+      13.52,
+      8.983,
+      9.388
+    ],
+    "size": [
+      23.52,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 29,
+    "ligand_atoms_inside_box": 29,
+    "cofactor_atoms_in_pdbqt": 52,
+    "cofactor_atoms_inside_box": 41,
+    "cofactor_fraction_inside_box": 0.788,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "mtb_inha",
+    "pdb_id": "4UVI",
+    "ligand": "KXU",
+    "cofactor": "NAD",
+    "center": [
+      -10.335,
+      6.903,
+      25.13
+    ],
+    "ligand_bbox_extent": [
+      12.941,
+      6.288,
+      5.243
+    ],
+    "size": [
+      22.941,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 26,
+    "ligand_atoms_inside_box": 26,
+    "cofactor_atoms_in_pdbqt": 52,
+    "cofactor_atoms_inside_box": 45,
+    "cofactor_fraction_inside_box": 0.865,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_dhfr",
+    "pdb_id": "1KMV",
+    "ligand": "LII",
+    "cofactor": "NDP",
+    "center": [
+      11.647,
+      23.618,
+      33.856
+    ],
+    "ligand_bbox_extent": [
+      10.327,
+      4.238,
+      7.254
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 25,
+    "ligand_atoms_inside_box": 25,
+    "cofactor_atoms_in_pdbqt": 56,
+    "cofactor_atoms_inside_box": 24,
+    "cofactor_fraction_inside_box": 0.429,
+    "cofactor_centroid_inside_box": false
+  },
+  {
+    "target": "human_dhfr",
+    "pdb_id": "1KMS",
+    "ligand": "LIH",
+    "cofactor": "NDP",
+    "center": [
+      11.64,
+      23.624,
+      34.178
+    ],
+    "ligand_bbox_extent": [
+      10.16,
+      3.953,
+      8.235
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 25,
+    "ligand_atoms_inside_box": 25,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 23,
+    "cofactor_fraction_inside_box": 0.418,
+    "cofactor_centroid_inside_box": false
+  },
+  {
+    "target": "human_dhfr",
+    "pdb_id": "1U72",
+    "ligand": "MTX",
+    "cofactor": "NDP",
+    "center": [
+      30.621,
+      16.876,
+      -1.624
+    ],
+    "ligand_bbox_extent": [
+      8.734,
+      11.028,
+      7.62
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 33,
+    "ligand_atoms_inside_box": 33,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 27,
+    "cofactor_fraction_inside_box": 0.491,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_dhfr",
+    "pdb_id": "3GHW",
+    "ligand": "GHW",
+    "cofactor": "NDP",
+    "center": [
+      -0.969,
+      14.823,
+      -0.793
+    ],
+    "ligand_bbox_extent": [
+      9.455,
+      11.186,
+      7.46
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 31,
+    "ligand_atoms_inside_box": 31,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 29,
+    "cofactor_fraction_inside_box": 0.527,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_dhfr",
+    "pdb_id": "4KEB",
+    "ligand": "1QZ",
+    "cofactor": "NDP",
+    "center": [
+      14.363,
+      2.296,
+      21.931
+    ],
+    "ligand_bbox_extent": [
+      10.656,
+      8.077,
+      7.613
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 32,
+    "ligand_atoms_inside_box": 32,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 30,
+    "cofactor_fraction_inside_box": 0.545,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_dhfr",
+    "pdb_id": "2W3A",
+    "ligand": "TOP",
+    "cofactor": "NDP",
+    "center": [
+      1.914,
+      30.495,
+      -2.884
+    ],
+    "ligand_bbox_extent": [
+      3.915,
+      7.777,
+      8.821
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 21,
+    "ligand_atoms_inside_box": 21,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 29,
+    "cofactor_fraction_inside_box": 0.527,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "ecoli_dhfr",
+    "pdb_id": "8DAI",
+    "ligand": "R6F",
+    "cofactor": "NAP",
+    "center": [
+      18.236,
+      19.66,
+      41.656
+    ],
+    "ligand_bbox_extent": [
+      6.562,
+      9.769,
+      11.132
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 33,
+    "ligand_atoms_inside_box": 33,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 25,
+    "cofactor_fraction_inside_box": 0.455,
+    "cofactor_centroid_inside_box": false
+  },
+  {
+    "target": "ecoli_dhfr",
+    "pdb_id": "3DAU",
+    "ligand": "MTX",
+    "cofactor": "NDP",
+    "center": [
+      27.158,
+      9.763,
+      -17.934
+    ],
+    "ligand_bbox_extent": [
+      8.937,
+      11.875,
+      6.962
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 33,
+    "ligand_atoms_inside_box": 33,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 30,
+    "cofactor_fraction_inside_box": 0.545,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "ecoli_dhfr",
+    "pdb_id": "9KZ4",
+    "ligand": "A1EHX",
+    "cofactor": "NDP",
+    "center": [
+      1.363,
+      46.933,
+      15.304
+    ],
+    "ligand_bbox_extent": [
+      20.797,
+      10.195,
+      8.639
+    ],
+    "size": [
+      30.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 54,
+    "ligand_atoms_inside_box": 54,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 30,
+    "cofactor_fraction_inside_box": 0.545,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "ecoli_dhfr",
+    "pdb_id": "3QYL",
+    "ligand": "7ME",
+    "cofactor": "NDP",
+    "center": [
+      2.327,
+      -3.482,
+      -10.444
+    ],
+    "ligand_bbox_extent": [
+      5.387,
+      5.186,
+      4.337
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 13,
+    "ligand_atoms_inside_box": 13,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 26,
+    "cofactor_fraction_inside_box": 0.473,
+    "cofactor_centroid_inside_box": false
+  },
+  {
+    "target": "ecoli_dhfr",
+    "pdb_id": "6XG5",
+    "ligand": "TOP",
+    "cofactor": "NDP",
+    "center": [
+      -8.046,
+      28.262,
+      17.29
+    ],
+    "ligand_bbox_extent": [
+      6.629,
+      8.642,
+      6.408
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 21,
+    "ligand_atoms_inside_box": 21,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 29,
+    "cofactor_fraction_inside_box": 0.527,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "ecoli_dhfr",
+    "pdb_id": "3QYO",
+    "ligand": "Q24",
+    "cofactor": "NDP",
+    "center": [
+      2.464,
+      -3.554,
+      -10.653
+    ],
+    "ligand_bbox_extent": [
+      4.472,
+      5.211,
+      3.591
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 12,
+    "ligand_atoms_inside_box": 12,
+    "cofactor_atoms_in_pdbqt": 55,
+    "cofactor_atoms_inside_box": 25,
+    "cofactor_fraction_inside_box": 0.455,
+    "cofactor_centroid_inside_box": false
+  },
+  {
+    "target": "human_ido1",
+    "pdb_id": "9F5R",
+    "ligand": "A1H93",
+    "cofactor": "HEM",
+    "center": [
+      -10.985,
+      29.055,
+      -35.034
+    ],
+    "ligand_bbox_extent": [
+      6.25,
+      6.027,
+      12.349
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.349
+    ],
+    "ligand_heavy_atoms": 29,
+    "ligand_atoms_inside_box": 29,
+    "cofactor_atoms_in_pdbqt": 43,
+    "cofactor_atoms_inside_box": 43,
+    "cofactor_fraction_inside_box": 1.0,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_ido1",
+    "pdb_id": "9EW0",
+    "ligand": "A1H6U",
+    "cofactor": "HEM",
+    "center": [
+      10.726,
+      30.257,
+      32.774
+    ],
+    "ligand_bbox_extent": [
+      3.894,
+      4.427,
+      7.053
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 17,
+    "ligand_atoms_inside_box": 17,
+    "cofactor_atoms_in_pdbqt": 43,
+    "cofactor_atoms_inside_box": 43,
+    "cofactor_fraction_inside_box": 1.0,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_ido1",
+    "pdb_id": "9ESC",
+    "ligand": "A1H6R",
+    "cofactor": "HEM",
+    "center": [
+      10.199,
+      -29.605,
+      -32.76
+    ],
+    "ligand_bbox_extent": [
+      7.08,
+      5.365,
+      7.424
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 21,
+    "ligand_atoms_inside_box": 21,
+    "cofactor_atoms_in_pdbqt": 43,
+    "cofactor_atoms_inside_box": 43,
+    "cofactor_fraction_inside_box": 1.0,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_ido1",
+    "pdb_id": "7E0T",
+    "ligand": "HU9",
+    "cofactor": "HEM",
+    "center": [
+      -25.95,
+      3.798,
+      21.916
+    ],
+    "ligand_bbox_extent": [
+      5.843,
+      4.074,
+      8.292
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 19,
+    "ligand_atoms_inside_box": 19,
+    "cofactor_atoms_in_pdbqt": 43,
+    "cofactor_atoms_inside_box": 43,
+    "cofactor_fraction_inside_box": 1.0,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_ido1",
+    "pdb_id": "8U5I",
+    "ligand": "W2Z",
+    "cofactor": "HEM",
+    "center": [
+      -16.717,
+      5.439,
+      -23.463
+    ],
+    "ligand_bbox_extent": [
+      6.094,
+      4.332,
+      11.449
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 28,
+    "ligand_atoms_inside_box": 28,
+    "cofactor_atoms_in_pdbqt": 43,
+    "cofactor_atoms_inside_box": 43,
+    "cofactor_fraction_inside_box": 1.0,
+    "cofactor_centroid_inside_box": true
+  },
+  {
+    "target": "human_ido1",
+    "pdb_id": "5WHR",
+    "ligand": "AOJ",
+    "cofactor": "HEM",
+    "center": [
+      10.817,
+      29.786,
+      32.531
+    ],
+    "ligand_bbox_extent": [
+      5.863,
+      4.39,
+      6.569
+    ],
+    "size": [
+      22.0,
+      22.0,
+      22.0
+    ],
+    "ligand_heavy_atoms": 17,
+    "ligand_atoms_inside_box": 17,
+    "cofactor_atoms_in_pdbqt": 43,
+    "cofactor_atoms_inside_box": 43,
+    "cofactor_fraction_inside_box": 1.0,
+    "cofactor_centroid_inside_box": true
+  }
+]

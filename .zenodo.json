@@ -1,0 +1,43 @@
+{
+  "title": "Pan-Cofactor Docking and Zero-Leakage Scaffold-Split Benchmark (cofactor-audit v2.0)",
+  "upload_type": "software",
+  "description": "<p>Reproducibility package, release v1.0.0, for cofactor-audit v2.0, a pan-target docking audit of cofactor retention across NAD(H), NADP(H) and heme enzymes: <em>Mycobacterium tuberculosis</em> InhA, human and <em>Escherichia coli</em> dihydrofolate reductase, and human indoleamine 2,3-dioxygenase 1. Includes the Revised v2 reanalysis.</p><p>Contents: 24 curated PDB structures; paired biochemical and cellular ChEMBL 37 datasets; AutoDock Vina 1.2.7 native redocking in cofactor-retained (R+) and cofactor-stripped (R-) receptors; opposite-redox cofactor swap controls; the Phase 3 docking screen of 1,215 paired compound rows, of which 1,211 docked in both R+ and R-; the delta Score cof cavity-invasion detector; the zero-leakage Bemis-Murcko scaffold-split benchmark; and the scripts, tables and figures.</p><p>Four boron-containing compounds could not be scored by Vina and are excluded from the docking-score analyses. Two selenium-containing human IDO1 ligands are included. The regenerable Phase 2b affinity-map grids (about 2.6 GiB) are omitted and can be regenerated with 02_vina_map_diff.py.</p><p>Funding: SIP-IPN projects SIP-20253452, 20260802 and 20260795, with acknowledgement of IPN, Secihti and SEP Mexico.</p><p>License: MIT for code; CC-BY-4.0 for curated datasets, tables and figures.</p>",
+  "creators": [
+    {
+      "name": "Kamaraj, Sathish Kumar",
+      "affiliation": "CICATA Altamira, Instituto Politécnico Nacional",
+      "orcid": "0000-0001-5145-6962"
+    }
+  ],
+  "keywords": [
+    "molecular docking",
+    "AutoDock Vina",
+    "cofactor",
+    "NAD",
+    "NADP",
+    "heme",
+    "InhA",
+    "dihydrofolate reductase",
+    "indoleamine 2,3-dioxygenase 1",
+    "scaffold split",
+    "benchmark",
+    "ChEMBL",
+    "reproducible research"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "grants": [
+    {
+      "id": "SIP-20253452"
+    },
+    {
+      "id": "20260802"
+    },
+    {
+      "id": "20260795"
+    }
+  ],
+  "notes": "Code: MIT License. Curated datasets, tables and figures: CC-BY-4.0. Author: Sathish Kumar Kamaraj, Professor Titular C (Senior grade), CICATA Altamira, Instituto Politécnico Nacional. Funding: SIP-IPN SIP-20253452, 20260802 and 20260795; acknowledgements to IPN, Secretaría de Ciencia, Humanidades, Tecnología e Innovación (Secihti), and SEP Mexico."
+}

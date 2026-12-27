@@ -1,0 +1,206 @@
+{
+ "chembl_status": {
+  "activities": 24527044,
+  "chembl_db_version": "ChEMBL_37",
+  "chembl_release_date": "2026-05-01",
+  "compound_records": 3824604,
+  "disinct_compounds": 2921148,
+  "publications": 101100,
+  "status": "UP",
+  "targets": 18552
+ },
+ "standardization": "RDKit Cleanup + largest fragment (desalt); parent molecule structures from ChEMBL molecule endpoint; deduplication by InChIKey connectivity block of the standardized parent; no neutralization applied (charge state kept as in ChEMBL parent)",
+ "value_rules": "exact: standard_relation '=' or null; right-censored: '>' or '>='; left-censored ('<','<=') records are not used as exact and compounds with only left-censored records are flagged left_censored_only and excluded from paired counts. Records with data_validity_comment in {Potential transcription error, Potential missing data} dropped. Biochemical: assay_type B, standard_type IC50/Ki, standard_units nM, pBiochem = 9 - log10(nM).",
+ "targets": {
+  "mtb_inha": {
+   "label": "M. tuberculosis InhA",
+   "chembl_id": "CHEMBL1849",
+   "biochem_records_used": 541,
+   "biochem_records_dropped": {},
+   "biochem_unique_compounds_standardized": 408,
+   "biochem_compounds_exact": 356,
+   "biochem_compounds_right_censored_only": 50,
+   "molecules_without_parsable_structure": [],
+   "mic_organism_records_matched": {
+    "Mycobacterium tuberculosis": 2968,
+    "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)": 2
+   },
+   "mic_records_dropped": {
+    "organism_not_matched": 2637,
+    "mic_no_value": 35,
+    "mic_no_standard_units": 1
+   },
+   "mic_unit_handling": {
+    "nM_converted_with_MW": 1302,
+    "ug.mL-1": 1632,
+    "no_value": 35,
+    "no_standard_units": 1
+   },
+   "paired_compounds_total": 145,
+   "paired_compounds_exact_MIC": 123,
+   "paired_compounds_right_censored_MIC": 22,
+   "paired_compounds_exact_MIC_and_exact_biochem": 118,
+   "paired_compounds_with_right_censored_biochem": 7,
+   "paired_compounds_any_right_censored_(MIC_or_biochem)": 27,
+   "unique_bemis_murcko_scaffolds_paired": 67,
+   "unique_bemis_murcko_scaffolds_paired_exact_MIC": 56,
+   "unique_bemis_murcko_scaffolds_paired_right_censored_MIC": 17,
+   "compounds_with_MIC_left_censored_only": 1
+  },
+  "ecoli_dhfr": {
+   "label": "E. coli DHFR",
+   "chembl_id": "CHEMBL1809",
+   "biochem_records_used": 809,
+   "biochem_records_dropped": {
+    "no_positive_standard_value": 10,
+    "validity_Potential transcription error": 5
+   },
+   "biochem_unique_compounds_standardized": 573,
+   "biochem_compounds_exact": 516,
+   "biochem_compounds_right_censored_only": 49,
+   "molecules_without_parsable_structure": [],
+   "mic_organism_records_matched": {
+    "Escherichia coli": 261
+   },
+   "mic_records_dropped": {
+    "organism_not_matched": 1529,
+    "mic_no_standard_units": 16,
+    "mic_no_value": 2
+   },
+   "mic_unit_handling": {
+    "no_standard_units": 16,
+    "nM_converted_with_MW": 20,
+    "ug.mL-1": 223,
+    "no_value": 2
+   },
+   "paired_compounds_total": 89,
+   "paired_compounds_exact_MIC": 79,
+   "paired_compounds_right_censored_MIC": 10,
+   "paired_compounds_exact_MIC_and_exact_biochem": 79,
+   "paired_compounds_with_right_censored_biochem": 2,
+   "paired_compounds_any_right_censored_(MIC_or_biochem)": 10,
+   "unique_bemis_murcko_scaffolds_paired": 30,
+   "unique_bemis_murcko_scaffolds_paired_exact_MIC": 24,
+   "unique_bemis_murcko_scaffolds_paired_right_censored_MIC": 9,
+   "compounds_with_MIC_left_censored_only": 0
+  },
+  "human_dhfr": {
+   "label": "Human DHFR",
+   "chembl_id": "CHEMBL202",
+   "biochem_records_used": 1760,
+   "biochem_records_dropped": {
+    "no_positive_standard_value": 8,
+    "not_assay_type_B": 235,
+    "validity_Potential transcription error": 5,
+    "no_structure": 1
+   },
+   "biochem_unique_compounds_standardized": 1260,
+   "biochem_compounds_exact": 1103,
+   "biochem_compounds_right_censored_only": 153,
+   "molecules_without_parsable_structure": [
+    "CHEMBL6067485"
+   ],
+   "cell_line_F_records_dropped": {
+    "target_not_CELL-LINE": 2276,
+    "no_positive_standard_value": 42,
+    "units_not_convertible": 1,
+    "no_structure": 2
+   },
+   "cell_line_F_record_classes": {
+    "human_cancer_cell_growth_or_cytotoxicity": 5556,
+    "human_cell_other_or_unspecified": 163,
+    "non_human_or_unknown_organism_cell_line": 352
+   },
+   "paired_cell_line_F_compounds_total": 339,
+   "paired_cell_line_F_exact": 315,
+   "paired_cell_line_F_right_censored": 24,
+   "paired_cell_line_F_exact_cell_and_exact_biochem": 282,
+   "paired_with_right_censored_biochem": 40,
+   "paired_any_right_censored_(cell_or_biochem)": 57,
+   "unique_bemis_murcko_scaffolds_paired_cell_line_F": 172,
+   "unique_bemis_murcko_scaffolds_paired_cell_line_F_exact": 160,
+   "clean_subset_definition": "paired compounds with at least one assay_type F CELL-LINE record on a Homo sapiens cell line whose description indicates cytotoxicity / viability / growth inhibition / proliferation (or standard_type GI50)",
+   "clean_human_cancer_subset_compounds": 265,
+   "clean_human_cancer_subset_exact": 248,
+   "clean_human_cancer_subset_right_censored": 17,
+   "clean_human_cancer_subset_unique_bemis_murcko_scaffolds": 153,
+   "defined_antifolate_cell_lines": [
+    "CCRF-CEM",
+    "K-562",
+    "K562",
+    "MCF-7",
+    "MCF7"
+   ],
+   "defined_line_subset_compounds": 136,
+   "defined_line_subset_exact": 132,
+   "defined_line_subset_right_censored": 4,
+   "defined_line_subset_unique_bemis_murcko_scaffolds": 100,
+   "cell_line_names_top": {
+    "CCRF-CEM": 236,
+    "L1210": 176,
+    "MCF7": 151,
+    "A549": 141,
+    "HCT-116": 112,
+    "HT-29": 108,
+    "HL-60": 98,
+    "HeLa": 93,
+    "KB": 89,
+    "IGROV-1": 80,
+    "MDA-MB-231": 71,
+    "ACHN": 71,
+    "K562": 68,
+    "SW-620": 67,
+    "NCI-H460": 66
+   }
+  },
+  "human_ido1": {
+   "label": "Human IDO1",
+   "chembl_id": "CHEMBL4685",
+   "biochem_records_used": 5050,
+   "biochem_records_dropped": {
+    "validity_Potential transcription error": 14,
+    "no_structure": 4
+   },
+   "biochem_unique_compounds_standardized": 3574,
+   "biochem_compounds_exact": 2818,
+   "biochem_compounds_right_censored_only": 476,
+   "molecules_without_parsable_structure": [
+    "CHEMBL5772555",
+    "CHEMBL5814706",
+    "CHEMBL5917300",
+    "CHEMBL6022713"
+   ],
+   "cell_line_F_records_dropped": {
+    "target_not_CELL-LINE": 1080,
+    "no_positive_standard_value": 33
+   },
+   "cell_line_F_record_classes": {
+    "other_or_unspecified_cellular": 84,
+    "general_cytotoxicity_or_growth_inhibition": 5107
+   },
+   "paired_cell_line_F_compounds_total": 250,
+   "paired_cell_line_F_exact": 202,
+   "paired_cell_line_F_right_censored": 48,
+   "paired_cell_line_F_exact_cell_and_exact_biochem": 184,
+   "paired_with_right_censored_biochem": 46,
+   "paired_any_right_censored_(cell_or_biochem)": 66,
+   "unique_bemis_murcko_scaffolds_paired_cell_line_F": 99,
+   "unique_bemis_murcko_scaffolds_paired_cell_line_F_exact": 92,
+   "ido1_target_record_classification": {
+    "biochemical_enzyme": 5050,
+    "cellular_kynurenine_on_target": 1779,
+    "cellular_immune_functional_non_kynurenine": 2
+   },
+   "ido1_classification_rule": "Records on CHEMBL4685 (assay_type B, IC50/Ki, nM) whose description names a mammalian cell line / cell-based format (HeLa, HEK293, A375, SKOV3, A431, PBMC, THP-1, etc.) are cellular kynurenine assays; T-cell proliferation readouts are separated; all others (recombinant/purified enzyme, E. coli-expressed protein) are biochemical enzyme assays. Descriptions were reviewed manually from datasets/raw/ido1_celllike_descriptions.txt.",
+   "on_target_cellular_kynurenine_records": 1779,
+   "on_target_cellular_kynurenine_subset_compounds_paired_with_enzyme": 642,
+   "on_target_cellular_kynurenine_subset_exact": 545,
+   "on_target_cellular_kynurenine_subset_right_censored": 97,
+   "on_target_cellular_kynurenine_subset_exact_cell_and_exact_enzyme": 513,
+   "on_target_cellular_kynurenine_subset_unique_bemis_murcko_scaffolds": 264,
+   "cellular_kynurenine_compounds_without_enzyme_record": 712,
+   "immune_functional_non_kynurenine_records": 2,
+   "output_rows_union_cell_line_F_or_cellular_kynurenine": 838
+  }
+ }
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+type: software
+title: "Pan-Cofactor Docking and Zero-Leakage Scaffold-Split Benchmark (cofactor-audit v2.0)"
+abstract: "Reproducibility package for cofactor-audit v2.0, a pan-target docking audit of cofactor retention across NAD(H), NADP(H) and heme enzymes (Mycobacterium tuberculosis InhA, human and Escherichia coli dihydrofolate reductase, and human indoleamine 2,3-dioxygenase 1), including the Revised v2 reanalysis. It contains the curated PDB structures and paired ChEMBL 37 datasets, AutoDock Vina 1.2.7 redocking and opposite-redox cofactor swap controls, the Phase 3 docking screen, the delta Score cof cavity-invasion detector, the zero-leakage Bemis-Murcko scaffold-split benchmark, and the analysis scripts, tables and figures."
+authors:
+  - family-names: Kamaraj
+    given-names: Sathish Kumar
+    affiliation: "CICATA Altamira, Instituto Politécnico Nacional"
+    orcid: "https://orcid.org/0000-0001-5145-6962"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+keywords:
+  - molecular docking
+  - AutoDock Vina
+  - cofactor
+  - NAD
+  - NADP
+  - heme
+  - InhA
+  - dihydrofolate reductase
+  - indoleamine 2,3-dioxygenase 1
+  - scaffold split
+  - benchmark
+  - ChEMBL
+  - reproducible research
