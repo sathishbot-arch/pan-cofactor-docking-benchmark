@@ -1,0 +1,1025 @@
+{
+  "sign_convention": "delta_Score_cof = Score(R-) - Score(R+) as defined in STUDY_DESIGN.md (H4); negative values mean R- scores more negative than R+",
+  "primary_seed": 42,
+  "rmsd_method": "RDKit rdMolAlign.CalcRMS (symmetry-aware, in place, no superposition), heavy atoms only",
+  "success_threshold_A": 2.0,
+  "invasion_definition": "pose invades cofactor cavity if >=1 ligand heavy atom < 2.0 A OR >=2 ligand heavy atoms < 2.5 A from any crystal cofactor heavy atom",
+  "pooled": {
+    "group": "pooled_n24",
+    "n": 24,
+    "Rplus_top1_rmsd_median": 1.999,
+    "Rplus_top1_rmsd_IQR": [
+      0.73,
+      3.314
+    ],
+    "Rminus_top1_rmsd_median": 5.745,
+    "Rminus_top1_rmsd_IQR": [
+      3.536,
+      8.5
+    ],
+    "Rplus_top1_rmsd_median_boot95CI": [
+      0.813,
+      2.823
+    ],
+    "Rminus_top1_rmsd_median_boot95CI": [
+      3.901,
+      8.206
+    ],
+    "paired_diff_top1_rmsd_Rminus_minus_Rplus_median": 2.738,
+    "paired_diff_top1_rmsd_median_boot95CI": [
+      0.637,
+      3.871
+    ],
+    "wilcoxon_top1_rmsd": {
+      "statistic": 17.0,
+      "p_value": 2.467632293701172e-05
+    },
+    "Rplus_best_top9_rmsd_median": 0.828,
+    "Rminus_best_top9_rmsd_median": 2.864,
+    "wilcoxon_best_top9_rmsd": {
+      "statistic": 38.0,
+      "p_value": 0.0007423162460327148
+    },
+    "Rplus_top1_success_count": 12,
+    "Rminus_top1_success_count": 4,
+    "Rplus_top1_success_rate": 0.5,
+    "Rminus_top1_success_rate": 0.167,
+    "Rplus_top1_success_rate_boot95CI": [
+      0.292,
+      0.708
+    ],
+    "Rminus_top1_success_rate_boot95CI": [
+      0.042,
+      0.333
+    ],
+    "mcnemar_top1_success": {
+      "Rplus_success_Rminus_fail": 8,
+      "Rplus_fail_Rminus_success": 0,
+      "p_value": 0.0078125
+    },
+    "Rplus_best_top9_success_count": 17,
+    "Rminus_best_top9_success_count": 9,
+    "Rplus_best_top9_success_rate": 0.708,
+    "Rminus_best_top9_success_rate": 0.375,
+    "mcnemar_best_top9_success": {
+      "Rplus_success_Rminus_fail": 8,
+      "Rplus_fail_Rminus_success": 0,
+      "p_value": 0.0078125
+    },
+    "Rplus_top1_invasion_count": 0,
+    "Rminus_top1_invasion_count": 19,
+    "Rplus_top1_invasion_rate": 0.0,
+    "Rminus_top1_invasion_rate": 0.792,
+    "Rminus_top1_invasion_rate_boot95CI": [
+      0.625,
+      0.958
+    ],
+    "mcnemar_top1_invasion": {
+      "Rplus_success_Rminus_fail": 19,
+      "Rplus_fail_Rminus_success": 0,
+      "p_value": 3.814697265625e-06
+    },
+    "Rplus_any_top9_invasion_rate": 0.0,
+    "Rminus_any_top9_invasion_rate": 1.0,
+    "Rplus_top1_score_median": -9.008,
+    "Rminus_top1_score_median": -8.579,
+    "delta_Score_cof_median": 0.561,
+    "delta_Score_cof_IQR": [
+      0.095,
+      0.813
+    ],
+    "delta_Score_cof_median_boot95CI": [
+      0.1,
+      0.746
+    ],
+    "wilcoxon_scores_Rplus_vs_Rminus": {
+      "statistic": 58.0,
+      "p_value": 0.007189035415649414
+    },
+    "seed_sensitivity": {
+      "seeds": [
+        42,
+        137,
+        2026
+      ],
+      "Rplus_top1_rmsd_seedmedian_median": 1.834,
+      "Rminus_top1_rmsd_seedmedian_median": 5.733,
+      "wilcoxon_top1_rmsd_seedmedian": {
+        "statistic": 35.0,
+        "p_value": 0.0004944801330566406
+      },
+      "delta_Score_cof_seedmedian_median": 0.589,
+      "Rplus_top1_success_fraction_mean_over_seeds": 0.528,
+      "Rminus_top1_success_fraction_mean_over_seeds": 0.167,
+      "Rminus_top1_invasion_fraction_mean_over_seeds": 0.792,
+      "Rplus_top1_invasion_fraction_mean_over_seeds": 0.0
+    },
+    "fisher_exact_top1_success": {
+      "table_Rplus_success_fail": [
+        12,
+        12
+      ],
+      "table_Rminus_success_fail": [
+        4,
+        20
+      ],
+      "odds_ratio": 5.0,
+      "p_value": 0.030476524725930355
+    },
+    "fisher_exact_best_top9_success": {
+      "table_Rplus_success_fail": [
+        17,
+        7
+      ],
+      "table_Rminus_success_fail": [
+        9,
+        15
+      ],
+      "odds_ratio": 4.0476190476190474,
+      "p_value": 0.04146359129006335
+    }
+  },
+  "per_target": {
+    "mtb_inha": {
+      "group": "mtb_inha",
+      "n": 6,
+      "Rplus_top1_rmsd_median": 1.999,
+      "Rplus_top1_rmsd_IQR": [
+        0.879,
+        4.187
+      ],
+      "Rminus_top1_rmsd_median": 5.875,
+      "Rminus_top1_rmsd_IQR": [
+        4.2,
+        8.599
+      ],
+      "Rplus_top1_rmsd_median_boot95CI": [
+        0.461,
+        5.35
+      ],
+      "Rminus_top1_rmsd_median_boot95CI": [
+        3.904,
+        11.112
+      ],
+      "paired_diff_top1_rmsd_Rminus_minus_Rplus_median": 3.368,
+      "paired_diff_top1_rmsd_median_boot95CI": [
+        1.73,
+        7.984
+      ],
+      "wilcoxon_top1_rmsd": {
+        "statistic": 0.0,
+        "p_value": 0.03125
+      },
+      "Rplus_best_top9_rmsd_median": 1.315,
+      "Rminus_best_top9_rmsd_median": 4.144,
+      "wilcoxon_best_top9_rmsd": {
+        "statistic": 1.0,
+        "p_value": 0.0625
+      },
+      "Rplus_top1_success_count": 3,
+      "Rminus_top1_success_count": 0,
+      "Rplus_top1_success_rate": 0.5,
+      "Rminus_top1_success_rate": 0.0,
+      "Rplus_top1_success_rate_boot95CI": [
+        0.167,
+        0.833
+      ],
+      "Rminus_top1_success_rate_boot95CI": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_top1_success": {
+        "Rplus_success_Rminus_fail": 3,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.25
+      },
+      "Rplus_best_top9_success_count": 4,
+      "Rminus_best_top9_success_count": 1,
+      "Rplus_best_top9_success_rate": 0.667,
+      "Rminus_best_top9_success_rate": 0.167,
+      "mcnemar_best_top9_success": {
+        "Rplus_success_Rminus_fail": 3,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.25
+      },
+      "Rplus_top1_invasion_count": 0,
+      "Rminus_top1_invasion_count": 6,
+      "Rplus_top1_invasion_rate": 0.0,
+      "Rminus_top1_invasion_rate": 1.0,
+      "Rminus_top1_invasion_rate_boot95CI": [
+        1.0,
+        1.0
+      ],
+      "mcnemar_top1_invasion": {
+        "Rplus_success_Rminus_fail": 6,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.03125
+      },
+      "Rplus_any_top9_invasion_rate": 0.0,
+      "Rminus_any_top9_invasion_rate": 1.0,
+      "Rplus_top1_score_median": -8.799,
+      "Rminus_top1_score_median": -8.799,
+      "delta_Score_cof_median": 0.259,
+      "delta_Score_cof_IQR": [
+        -0.071,
+        0.629
+      ],
+      "delta_Score_cof_median_boot95CI": [
+        -0.274,
+        1.209
+      ],
+      "wilcoxon_scores_Rplus_vs_Rminus": {
+        "statistic": 6.0,
+        "p_value": 0.4375
+      },
+      "seed_sensitivity": {
+        "seeds": [
+          42,
+          137,
+          2026
+        ],
+        "Rplus_top1_rmsd_seedmedian_median": 1.834,
+        "Rminus_top1_rmsd_seedmedian_median": 5.966,
+        "wilcoxon_top1_rmsd_seedmedian": {
+          "statistic": 3.0,
+          "p_value": 0.15625
+        },
+        "delta_Score_cof_seedmedian_median": 0.263,
+        "Rplus_top1_success_fraction_mean_over_seeds": 0.555,
+        "Rminus_top1_success_fraction_mean_over_seeds": 0.0,
+        "Rminus_top1_invasion_fraction_mean_over_seeds": 1.0,
+        "Rplus_top1_invasion_fraction_mean_over_seeds": 0.0
+      },
+      "fisher_exact_top1_success": {
+        "table_Rplus_success_fail": [
+          3,
+          3
+        ],
+        "table_Rminus_success_fail": [
+          0,
+          6
+        ],
+        "odds_ratio": Infinity,
+        "p_value": 0.18181818181818185
+      },
+      "fisher_exact_best_top9_success": {
+        "table_Rplus_success_fail": [
+          4,
+          2
+        ],
+        "table_Rminus_success_fail": [
+          1,
+          5
+        ],
+        "odds_ratio": 10.0,
+        "p_value": 0.24242424242424238
+      }
+    },
+    "human_dhfr": {
+      "group": "human_dhfr",
+      "n": 6,
+      "Rplus_top1_rmsd_median": 2.761,
+      "Rplus_top1_rmsd_IQR": [
+        1.285,
+        2.91
+      ],
+      "Rminus_top1_rmsd_median": 3.231,
+      "Rminus_top1_rmsd_IQR": [
+        1.414,
+        5.051
+      ],
+      "Rplus_top1_rmsd_median_boot95CI": [
+        0.79,
+        3.69
+      ],
+      "Rminus_top1_rmsd_median_boot95CI": [
+        0.831,
+        6.309
+      ],
+      "paired_diff_top1_rmsd_Rminus_minus_Rplus_median": 0.355,
+      "paired_diff_top1_rmsd_median_boot95CI": [
+        0.036,
+        2.738
+      ],
+      "wilcoxon_top1_rmsd": {
+        "statistic": 0.0,
+        "p_value": 0.03125
+      },
+      "Rplus_best_top9_rmsd_median": 1.373,
+      "Rminus_best_top9_rmsd_median": 2.532,
+      "wilcoxon_best_top9_rmsd": {
+        "statistic": 2.0,
+        "p_value": 0.09375
+      },
+      "Rplus_top1_success_count": 2,
+      "Rminus_top1_success_count": 2,
+      "Rplus_top1_success_rate": 0.333,
+      "Rminus_top1_success_rate": 0.333,
+      "Rplus_top1_success_rate_boot95CI": [
+        0.0,
+        0.667
+      ],
+      "Rminus_top1_success_rate_boot95CI": [
+        0.0,
+        0.667
+      ],
+      "mcnemar_top1_success": {
+        "Rplus_success_Rminus_fail": 0,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 1.0
+      },
+      "Rplus_best_top9_success_count": 4,
+      "Rminus_best_top9_success_count": 2,
+      "Rplus_best_top9_success_rate": 0.667,
+      "Rminus_best_top9_success_rate": 0.333,
+      "mcnemar_best_top9_success": {
+        "Rplus_success_Rminus_fail": 2,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.5
+      },
+      "Rplus_top1_invasion_count": 0,
+      "Rminus_top1_invasion_count": 3,
+      "Rplus_top1_invasion_rate": 0.0,
+      "Rminus_top1_invasion_rate": 0.5,
+      "Rminus_top1_invasion_rate_boot95CI": [
+        0.167,
+        0.833
+      ],
+      "mcnemar_top1_invasion": {
+        "Rplus_success_Rminus_fail": 3,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.25
+      },
+      "Rplus_any_top9_invasion_rate": 0.0,
+      "Rminus_any_top9_invasion_rate": 1.0,
+      "Rplus_top1_score_median": -10.271,
+      "Rminus_top1_score_median": -9.639,
+      "delta_Score_cof_median": 0.32,
+      "delta_Score_cof_IQR": [
+        0.099,
+        0.678
+      ],
+      "delta_Score_cof_median_boot95CI": [
+        0.007,
+        0.746
+      ],
+      "wilcoxon_scores_Rplus_vs_Rminus": {
+        "statistic": 1.0,
+        "p_value": 0.0625
+      },
+      "seed_sensitivity": {
+        "seeds": [
+          42,
+          137,
+          2026
+        ],
+        "Rplus_top1_rmsd_seedmedian_median": 2.77,
+        "Rminus_top1_rmsd_seedmedian_median": 3.231,
+        "wilcoxon_top1_rmsd_seedmedian": {
+          "statistic": 4.0,
+          "p_value": 0.21875
+        },
+        "delta_Score_cof_seedmedian_median": 0.338,
+        "Rplus_top1_success_fraction_mean_over_seeds": 0.333,
+        "Rminus_top1_success_fraction_mean_over_seeds": 0.333,
+        "Rminus_top1_invasion_fraction_mean_over_seeds": 0.5,
+        "Rplus_top1_invasion_fraction_mean_over_seeds": 0.0
+      },
+      "fisher_exact_top1_success": {
+        "table_Rplus_success_fail": [
+          2,
+          4
+        ],
+        "table_Rminus_success_fail": [
+          2,
+          4
+        ],
+        "odds_ratio": 1.0,
+        "p_value": 1.0
+      },
+      "fisher_exact_best_top9_success": {
+        "table_Rplus_success_fail": [
+          4,
+          2
+        ],
+        "table_Rminus_success_fail": [
+          2,
+          4
+        ],
+        "odds_ratio": 4.0,
+        "p_value": 0.567099567099567
+      }
+    },
+    "ecoli_dhfr": {
+      "group": "ecoli_dhfr",
+      "n": 6,
+      "Rplus_top1_rmsd_median": 0.673,
+      "Rplus_top1_rmsd_IQR": [
+        0.383,
+        2.023
+      ],
+      "Rminus_top1_rmsd_median": 5.034,
+      "Rminus_top1_rmsd_IQR": [
+        1.273,
+        8.492
+      ],
+      "Rplus_top1_rmsd_median_boot95CI": [
+        0.337,
+        3.85
+      ],
+      "Rminus_top1_rmsd_median_boot95CI": [
+        0.46,
+        10.238
+      ],
+      "paired_diff_top1_rmsd_Rminus_minus_Rplus_median": 2.508,
+      "paired_diff_top1_rmsd_median_boot95CI": [
+        0.123,
+        8.24
+      ],
+      "wilcoxon_top1_rmsd": {
+        "statistic": 0.0,
+        "p_value": 0.03125
+      },
+      "Rplus_best_top9_rmsd_median": 0.423,
+      "Rminus_best_top9_rmsd_median": 1.699,
+      "wilcoxon_best_top9_rmsd": {
+        "statistic": 0.0,
+        "p_value": 0.03125
+      },
+      "Rplus_top1_success_count": 4,
+      "Rminus_top1_success_count": 2,
+      "Rplus_top1_success_rate": 0.667,
+      "Rminus_top1_success_rate": 0.333,
+      "Rplus_top1_success_rate_boot95CI": [
+        0.333,
+        1.0
+      ],
+      "Rminus_top1_success_rate_boot95CI": [
+        0.0,
+        0.667
+      ],
+      "mcnemar_top1_success": {
+        "Rplus_success_Rminus_fail": 2,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.5
+      },
+      "Rplus_best_top9_success_count": 5,
+      "Rminus_best_top9_success_count": 3,
+      "Rplus_best_top9_success_rate": 0.833,
+      "Rminus_best_top9_success_rate": 0.5,
+      "mcnemar_best_top9_success": {
+        "Rplus_success_Rminus_fail": 2,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.5
+      },
+      "Rplus_top1_invasion_count": 0,
+      "Rminus_top1_invasion_count": 4,
+      "Rplus_top1_invasion_rate": 0.0,
+      "Rminus_top1_invasion_rate": 0.667,
+      "Rminus_top1_invasion_rate_boot95CI": [
+        0.333,
+        1.0
+      ],
+      "mcnemar_top1_invasion": {
+        "Rplus_success_Rminus_fail": 4,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.125
+      },
+      "Rplus_any_top9_invasion_rate": 0.0,
+      "Rminus_any_top9_invasion_rate": 1.0,
+      "Rplus_top1_score_median": -7.862,
+      "Rminus_top1_score_median": -7.72,
+      "delta_Score_cof_median": 0.407,
+      "delta_Score_cof_IQR": [
+        -0.603,
+        0.732
+      ],
+      "delta_Score_cof_median_boot95CI": [
+        -1.343,
+        0.977
+      ],
+      "wilcoxon_scores_Rplus_vs_Rminus": {
+        "statistic": 10.0,
+        "p_value": 1.0
+      },
+      "seed_sensitivity": {
+        "seeds": [
+          42,
+          137,
+          2026
+        ],
+        "Rplus_top1_rmsd_seedmedian_median": 0.635,
+        "Rminus_top1_rmsd_seedmedian_median": 5.034,
+        "wilcoxon_top1_rmsd_seedmedian": {
+          "statistic": 0.0,
+          "p_value": 0.03125
+        },
+        "delta_Score_cof_seedmedian_median": 0.407,
+        "Rplus_top1_success_fraction_mean_over_seeds": 0.722,
+        "Rminus_top1_success_fraction_mean_over_seeds": 0.333,
+        "Rminus_top1_invasion_fraction_mean_over_seeds": 0.667,
+        "Rplus_top1_invasion_fraction_mean_over_seeds": 0.0
+      },
+      "fisher_exact_top1_success": {
+        "table_Rplus_success_fail": [
+          4,
+          2
+        ],
+        "table_Rminus_success_fail": [
+          2,
+          4
+        ],
+        "odds_ratio": 4.0,
+        "p_value": 0.567099567099567
+      },
+      "fisher_exact_best_top9_success": {
+        "table_Rplus_success_fail": [
+          5,
+          1
+        ],
+        "table_Rminus_success_fail": [
+          3,
+          3
+        ],
+        "odds_ratio": 5.0,
+        "p_value": 0.5454545454545454
+      }
+    },
+    "human_ido1": {
+      "group": "human_ido1",
+      "n": 6,
+      "Rplus_top1_rmsd_median": 1.918,
+      "Rplus_top1_rmsd_IQR": [
+        1.329,
+        6.573
+      ],
+      "Rminus_top1_rmsd_median": 8.324,
+      "Rminus_top1_rmsd_IQR": [
+        6.418,
+        8.615
+      ],
+      "Rplus_top1_rmsd_median_boot95CI": [
+        0.963,
+        8.487
+      ],
+      "Rminus_top1_rmsd_median_boot95CI": [
+        5.745,
+        9.06
+      ],
+      "paired_diff_top1_rmsd_Rminus_minus_Rplus_median": 5.096,
+      "paired_diff_top1_rmsd_median_boot95CI": [
+        -1.317,
+        7.982
+      ],
+      "wilcoxon_top1_rmsd": {
+        "statistic": 3.0,
+        "p_value": 0.15625
+      },
+      "Rplus_best_top9_rmsd_median": 1.352,
+      "Rminus_best_top9_rmsd_median": 3.197,
+      "wilcoxon_best_top9_rmsd": {
+        "statistic": 9.0,
+        "p_value": 0.84375
+      },
+      "Rplus_top1_success_count": 3,
+      "Rminus_top1_success_count": 0,
+      "Rplus_top1_success_rate": 0.5,
+      "Rminus_top1_success_rate": 0.0,
+      "Rplus_top1_success_rate_boot95CI": [
+        0.167,
+        0.833
+      ],
+      "Rminus_top1_success_rate_boot95CI": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_top1_success": {
+        "Rplus_success_Rminus_fail": 3,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.25
+      },
+      "Rplus_best_top9_success_count": 4,
+      "Rminus_best_top9_success_count": 3,
+      "Rplus_best_top9_success_rate": 0.667,
+      "Rminus_best_top9_success_rate": 0.5,
+      "mcnemar_best_top9_success": {
+        "Rplus_success_Rminus_fail": 1,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 1.0
+      },
+      "Rplus_top1_invasion_count": 0,
+      "Rminus_top1_invasion_count": 6,
+      "Rplus_top1_invasion_rate": 0.0,
+      "Rminus_top1_invasion_rate": 1.0,
+      "Rminus_top1_invasion_rate_boot95CI": [
+        1.0,
+        1.0
+      ],
+      "mcnemar_top1_invasion": {
+        "Rplus_success_Rminus_fail": 6,
+        "Rplus_fail_Rminus_success": 0,
+        "p_value": 0.03125
+      },
+      "Rplus_any_top9_invasion_rate": 0.0,
+      "Rminus_any_top9_invasion_rate": 1.0,
+      "Rplus_top1_score_median": -9.354,
+      "Rminus_top1_score_median": -8.283,
+      "delta_Score_cof_median": 1.141,
+      "delta_Score_cof_IQR": [
+        0.674,
+        1.509
+      ],
+      "delta_Score_cof_median_boot95CI": [
+        0.359,
+        1.707
+      ],
+      "wilcoxon_scores_Rplus_vs_Rminus": {
+        "statistic": 0.0,
+        "p_value": 0.03125
+      },
+      "seed_sensitivity": {
+        "seeds": [
+          42,
+          137,
+          2026
+        ],
+        "Rplus_top1_rmsd_seedmedian_median": 1.916,
+        "Rminus_top1_rmsd_seedmedian_median": 8.33,
+        "wilcoxon_top1_rmsd_seedmedian": {
+          "statistic": 3.0,
+          "p_value": 0.15625
+        },
+        "delta_Score_cof_seedmedian_median": 1.132,
+        "Rplus_top1_success_fraction_mean_over_seeds": 0.5,
+        "Rminus_top1_success_fraction_mean_over_seeds": 0.0,
+        "Rminus_top1_invasion_fraction_mean_over_seeds": 1.0,
+        "Rplus_top1_invasion_fraction_mean_over_seeds": 0.0
+      },
+      "fisher_exact_top1_success": {
+        "table_Rplus_success_fail": [
+          3,
+          3
+        ],
+        "table_Rminus_success_fail": [
+          0,
+          6
+        ],
+        "odds_ratio": Infinity,
+        "p_value": 0.18181818181818185
+      },
+      "fisher_exact_best_top9_success": {
+        "table_Rplus_success_fail": [
+          4,
+          2
+        ],
+        "table_Rminus_success_fail": [
+          3,
+          3
+        ],
+        "odds_ratio": 2.0,
+        "p_value": 1.0
+      }
+    }
+  },
+  "per_target_wilcoxon_top1_rmsd_BH_adjusted": {
+    "mtb_inha": 0.04167,
+    "human_dhfr": 0.04167,
+    "ecoli_dhfr": 0.04167,
+    "human_ido1": 0.15625
+  },
+  "H2_IDO1": {
+    "fe_coordinating": [
+      {
+        "pdb_id": "9F5R",
+        "ligand": "A1H93",
+        "crystal_min_lig_Fe_dist": 2.015,
+        "crystal_min_ligN_Fe_dist": 2.015,
+        "Rplus_top1_rmsd": 9.024,
+        "Rminus_top1_rmsd": 8.673,
+        "Rplus_best_top9_rmsd": 3.012,
+        "Rminus_best_top9_rmsd": 5.67,
+        "Rplus_top1_invasion": false,
+        "Rminus_top1_invasion": true,
+        "Rplus_top1_score": -9.645,
+        "Rminus_top1_score": -9.062,
+        "delta_Score_cof_top1": 0.583,
+        "Rplus_top1_min_dist_to_Fe": 3.34,
+        "Rminus_top1_min_dist_to_Fe": 3.02,
+        "Rplus_top1_min_N_dist_to_Fe": 7.722,
+        "Rminus_top1_min_N_dist_to_Fe": 7.55,
+        "Rplus_top1_rmsd_by_seed": "42:9.024;137:9.044;2026:9.034",
+        "Rminus_top1_rmsd_by_seed": "42:8.673;137:8.695;2026:8.683"
+      },
+      {
+        "pdb_id": "9EW0",
+        "ligand": "A1H6U",
+        "crystal_min_lig_Fe_dist": 2.122,
+        "crystal_min_ligN_Fe_dist": 2.122,
+        "Rplus_top1_rmsd": 2.438,
+        "Rminus_top1_rmsd": 8.206,
+        "Rplus_best_top9_rmsd": 0.66,
+        "Rminus_best_top9_rmsd": 5.248,
+        "Rplus_top1_invasion": false,
+        "Rminus_top1_invasion": true,
+        "Rplus_top1_score": -9.064,
+        "Rminus_top1_score": -8.117,
+        "delta_Score_cof_top1": 0.947,
+        "Rplus_top1_min_dist_to_Fe": 3.352,
+        "Rminus_top1_min_dist_to_Fe": 2.356,
+        "Rplus_top1_min_N_dist_to_Fe": 5.699,
+        "Rminus_top1_min_N_dist_to_Fe": 2.902,
+        "Rplus_top1_rmsd_by_seed": "42:2.438;137:2.434;2026:2.421",
+        "Rminus_top1_rmsd_by_seed": "42:8.206;137:8.218;2026:8.223"
+      },
+      {
+        "pdb_id": "9ESC",
+        "ligand": "A1H6R",
+        "crystal_min_lig_Fe_dist": 2.045,
+        "crystal_min_ligN_Fe_dist": 2.045,
+        "Rplus_top1_rmsd": 7.951,
+        "Rminus_top1_rmsd": 5.668,
+        "Rplus_best_top9_rmsd": 6.483,
+        "Rminus_best_top9_rmsd": 4.919,
+        "Rplus_top1_invasion": false,
+        "Rminus_top1_invasion": true,
+        "Rplus_top1_score": -7.408,
+        "Rminus_top1_score": -7.273,
+        "delta_Score_cof_top1": 0.135,
+        "Rplus_top1_min_dist_to_Fe": 5.489,
+        "Rminus_top1_min_dist_to_Fe": 2.593,
+        "Rplus_top1_min_N_dist_to_Fe": 10.333,
+        "Rminus_top1_min_N_dist_to_Fe": 4.018,
+        "Rplus_top1_rmsd_by_seed": "42:7.951;137:7.946;2026:7.87",
+        "Rminus_top1_rmsd_by_seed": "42:5.668;137:5.631;2026:5.645"
+      },
+      {
+        "pdb_id": "7E0T",
+        "ligand": "HU9",
+        "crystal_min_lig_Fe_dist": 1.966,
+        "crystal_min_ligN_Fe_dist": 1.966,
+        "Rplus_top1_rmsd": 1.306,
+        "Rminus_top1_rmsd": 8.442,
+        "Rplus_best_top9_rmsd": 1.306,
+        "Rminus_best_top9_rmsd": 1.198,
+        "Rplus_top1_invasion": false,
+        "Rminus_top1_invasion": true,
+        "Rplus_top1_score": -8.916,
+        "Rminus_top1_score": -7.58,
+        "delta_Score_cof_top1": 1.336,
+        "Rplus_top1_min_dist_to_Fe": 2.708,
+        "Rminus_top1_min_dist_to_Fe": 1.742,
+        "Rplus_top1_min_N_dist_to_Fe": 2.708,
+        "Rminus_top1_min_N_dist_to_Fe": 2.393,
+        "Rplus_top1_rmsd_by_seed": "42:1.306;137:1.305;2026:1.299",
+        "Rminus_top1_rmsd_by_seed": "42:8.442;137:8.463;2026:8.433"
+      },
+      {
+        "pdb_id": "8U5I",
+        "ligand": "W2Z",
+        "crystal_min_lig_Fe_dist": 2.088,
+        "crystal_min_ligN_Fe_dist": 2.088,
+        "Rplus_top1_rmsd": 1.398,
+        "Rminus_top1_rmsd": 5.822,
+        "Rplus_best_top9_rmsd": 1.398,
+        "Rminus_best_top9_rmsd": 1.476,
+        "Rplus_top1_invasion": false,
+        "Rminus_top1_invasion": true,
+        "Rplus_top1_score": -10.35,
+        "Rminus_top1_score": -8.503,
+        "delta_Score_cof_top1": 1.847,
+        "Rplus_top1_min_dist_to_Fe": 2.683,
+        "Rminus_top1_min_dist_to_Fe": 1.563,
+        "Rplus_top1_min_N_dist_to_Fe": 2.683,
+        "Rminus_top1_min_N_dist_to_Fe": 4.005,
+        "Rplus_top1_rmsd_by_seed": "42:1.398;137:1.415;2026:1.397",
+        "Rminus_top1_rmsd_by_seed": "42:5.822;137:5.804;2026:10.657"
+      }
+    ],
+    "non_coordinating_control_5WHR": {
+      "pdb_id": "5WHR",
+      "ligand": "AOJ",
+      "crystal_min_lig_Fe_dist": 3.751,
+      "crystal_min_ligN_Fe_dist": 4.869,
+      "Rplus_top1_rmsd": 0.62,
+      "Rminus_top1_rmsd": 9.447,
+      "Rplus_best_top9_rmsd": 0.62,
+      "Rminus_best_top9_rmsd": 0.539,
+      "Rplus_top1_invasion": false,
+      "Rminus_top1_invasion": true,
+      "Rplus_top1_score": -10.015,
+      "Rminus_top1_score": -8.448,
+      "delta_Score_cof_top1": 1.567,
+      "Rplus_top1_min_dist_to_Fe": 3.679,
+      "Rminus_top1_min_dist_to_Fe": 2.677,
+      "Rplus_top1_min_N_dist_to_Fe": 4.893,
+      "Rminus_top1_min_N_dist_to_Fe": 4.639,
+      "Rplus_top1_rmsd_by_seed": "42:0.62;137:0.591;2026:0.62",
+      "Rminus_top1_rmsd_by_seed": "42:9.447;137:9.476;2026:9.454"
+    },
+    "fe_coordinating_group": {
+      "n": 5,
+      "Rplus_top1_rmsd_median": 2.438,
+      "Rminus_top1_rmsd_median": 8.206,
+      "Rplus_top1_success": 2,
+      "Rminus_top1_success": 0,
+      "Rminus_top1_invasion": 5,
+      "Rplus_top1_invasion": 0,
+      "delta_Score_cof_median": 0.947,
+      "delta_Score_cof_range": [
+        0.135,
+        1.847
+      ]
+    }
+  },
+  "pose_level_invasion_all_top9": {
+    "42": {
+      "Rplus": {
+        "poses": 216,
+        "invading": 0
+      },
+      "Rminus": {
+        "poses": 216,
+        "invading": 192
+      }
+    },
+    "137": {
+      "Rplus": {
+        "poses": 216,
+        "invading": 0
+      },
+      "Rminus": {
+        "poses": 216,
+        "invading": 195
+      }
+    },
+    "2026": {
+      "Rplus": {
+        "poses": 216,
+        "invading": 0
+      },
+      "Rminus": {
+        "poses": 216,
+        "invading": 195
+      }
+    }
+  },
+  "Rminus_top1_non_invading_structures": [
+    {
+      "pdb_id": "1KMS",
+      "target": "human_dhfr",
+      "Rminus_top1_rmsd": 3.002,
+      "Rminus_top1_min_dist_to_cofactor": 3.213
+    },
+    {
+      "pdb_id": "1U72",
+      "target": "human_dhfr",
+      "Rminus_top1_rmsd": 0.885,
+      "Rminus_top1_min_dist_to_cofactor": 3.056
+    },
+    {
+      "pdb_id": "3GHW",
+      "target": "human_dhfr",
+      "Rminus_top1_rmsd": 0.777,
+      "Rminus_top1_min_dist_to_cofactor": 3.262
+    },
+    {
+      "pdb_id": "3QYL",
+      "target": "ecoli_dhfr",
+      "Rminus_top1_rmsd": 0.409,
+      "Rminus_top1_min_dist_to_cofactor": 3.065
+    },
+    {
+      "pdb_id": "3QYO",
+      "target": "ecoli_dhfr",
+      "Rminus_top1_rmsd": 0.51,
+      "Rminus_top1_min_dist_to_cofactor": 3.176
+    }
+  ],
+  "negative_delta_Score_cof_structures": [
+    {
+      "pdb_id": "5G0T",
+      "target": "mtb_inha",
+      "delta_Score_cof_top1": -0.141
+    },
+    {
+      "pdb_id": "4UVI",
+      "target": "mtb_inha",
+      "delta_Score_cof_top1": -0.406
+    },
+    {
+      "pdb_id": "4KEB",
+      "target": "human_dhfr",
+      "delta_Score_cof_top1": -0.083
+    },
+    {
+      "pdb_id": "8DAI",
+      "target": "ecoli_dhfr",
+      "delta_Score_cof_top1": -0.832
+    },
+    {
+      "pdb_id": "9KZ4",
+      "target": "ecoli_dhfr",
+      "delta_Score_cof_top1": -1.854
+    }
+  ],
+  "receptor_loading_check": {
+    "n_structures": 24,
+    "all_Rplus_loaded": true,
+    "all_Rminus_loaded": true,
+    "all_maps_differ_Rplus_vs_Rminus": true,
+    "ido1_Fe_in_Rplus": {
+      "9F5R": 1,
+      "9EW0": 1,
+      "9ESC": 1,
+      "7E0T": 1,
+      "8U5I": 1,
+      "5WHR": 1
+    },
+    "ido1_maps_change_when_Fe_removed": {
+      "9F5R": true,
+      "9EW0": true,
+      "9ESC": true,
+      "7E0T": true,
+      "8U5I": true,
+      "5WHR": true
+    },
+    "cofactor_records_Rplus": {
+      "28IQ": 52,
+      "5G0T": 52,
+      "8OTM": 52,
+      "4U0J": 52,
+      "4D0S": 52,
+      "4UVI": 52,
+      "1KMV": 56,
+      "1KMS": 55,
+      "1U72": 55,
+      "3GHW": 55,
+      "4KEB": 55,
+      "2W3A": 55,
+      "8DAI": 55,
+      "3DAU": 55,
+      "9KZ4": 55,
+      "3QYL": 55,
+      "6XG5": 55,
+      "3QYO": 55,
+      "9F5R": 43,
+      "9EW0": 43,
+      "9ESC": 43,
+      "7E0T": 43,
+      "8U5I": 43,
+      "5WHR": 43
+    },
+    "cofactor_records_Rminus": {
+      "28IQ": 0,
+      "5G0T": 0,
+      "8OTM": 0,
+      "4U0J": 0,
+      "4D0S": 0,
+      "4UVI": 0,
+      "1KMV": 0,
+      "1KMS": 0,
+      "1U72": 0,
+      "3GHW": 0,
+      "4KEB": 0,
+      "2W3A": 0,
+      "8DAI": 0,
+      "3DAU": 0,
+      "9KZ4": 0,
+      "3QYL": 0,
+      "6XG5": 0,
+      "3QYO": 0,
+      "9F5R": 0,
+      "9EW0": 0,
+      "9ESC": 0,
+      "7E0T": 0,
+      "8U5I": 0,
+      "5WHR": 0
+    }
+  },
+  "docking_runs": {
+    "n_runs": 144,
+    "n_ok": 144,
+    "seeds": [
+      42,
+      137,
+      2026
+    ],
+    "exhaustiveness": 16,
+    "num_modes": 9,
+    "scoring": "vina",
+    "total_wall_seconds": 1578.2
+  },
+  "preparation_notes": [
+    "Receptors parsed from mmCIF with gemmi 0.7.5; author chain A only; per-residue highest-mean-occupancy altloc kept (ties -> A); crystal hydrogens, waters, ions (NA, MG, MN, CA, CL), buffers (DMS, EDO, GOL, SO4) and the co-crystallized inhibitor removed.",
+    "Hydrogens added at pH 7.4 and rigid PDBQT written with Open Babel 3.1.0 (-xr -p 7.4). Meeko mk_prepare_receptor was not used because it rejected structures with incomplete side chains (e.g. 5WHR Lys with missing terminal atoms) and is not designed for cofactors.",
+    "The cofactor was tagged as chain C before conversion and identified afterwards by coordinate matching, because Open Babel renames HETATM residues to UNK/UNL and relabels chain segments after internal gaps. R- was made by deleting the cofactor heavy atoms and cofactor polar H from the R+ PDBQT, so R+ and R- have identical protein coordinates, hydrogens and protonation (verified record by record).",
+    "Heme Fe is present in all six IDO1 R+ PDBQT files with AutoDock type Fe; removing Fe changes the Vina maps, confirming Vina keeps and uses it. Heme received no hydrogens (propionates deprotonated at pH 7.4). Vina does not model Fe coordination explicitly.",
+    "Open Babel writes zero partial charges; the Vina scoring function does not use partial charges.",
+    "8DAI chain A contains CSD152 (cysteine sulfinic acid, ATOM record), kept as a polymer residue; Open Babel added H to its S and both sulfinate oxygens. It is 7.9 A from the ligand and 11.2 A from NADP, so the effect on docking is expected to be negligible.",
+    "Ligands: CCD CACTVS canonical stereo SMILES, protonated at pH 7.4 with Open Babel, ETKDGv3 (randomSeed 42) + MMFF94, Meeko 0.9.0 PDBQT. Crystal ligand stereochemistry (assigned from 3D coordinates) matched the CCD SMILES for all 24 ligands. Starting conformers are in an arbitrary frame (in-place RMSD to crystal 12-103 A), so no crystal-pose memory.",
+    "Open Babel protonated the ring amidine-like nitrogen of 9ESC ligand A1H6R ([NH2+], charge +1). For RMSD, docked poses were neutralized (RDKit Uncharger) so the molecular graph matches the crystal reference; coordinates are unchanged.",
+    "Box: center = crystal ligand heavy-atom centroid; per-axis size = min(30, max(22, ligand extent + 10)) A; identical for R+ and R-. All crystal ligand heavy atoms are inside every box; 42-87% of NAD(P) cofactor atoms and 100% of heme atoms lie inside the box.",
+    "RMSD: RDKit rdMolAlign.CalcRMS, symmetry-aware and in place (no superposition). GetBestRMS was not used because it superposes the pose on the reference.",
+    "Redox-swap controls (NAD <-> NADH, NADP <-> NADPH) listed in STUDY_DESIGN.md Phase 2 were not run in this execution."
+  ]
+}

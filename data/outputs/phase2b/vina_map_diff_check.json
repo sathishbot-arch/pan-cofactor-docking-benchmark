@@ -1,0 +1,3638 @@
+[
+  {
+    "pdb_id": "28IQ",
+    "target": "mtb_inha",
+    "cofactor_Rplus": "NAD",
+    "cofactor_swap": "NAI",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4473,
+          "n_points_differ": 104559
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.0676,
+          "n_points_differ": 105117
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.709,
+          "n_points_differ": 105390
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.7808,
+          "n_points_differ": 105320
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5557,
+          "n_points_differ": 105662
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7393,
+          "n_points_differ": 106968
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3839,
+          "n_points_differ": 104815
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.1925,
+          "n_points_differ": 108201
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.2036,
+          "n_points_differ": 105859
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.6236,
+          "n_points_differ": 105859
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.6236,
+          "n_points_differ": 106117
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.6111,
+          "n_points_differ": 105609
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.59,
+          "n_points_differ": 106295
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.0,
+          "n_points_differ": 106303
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.0,
+          "n_points_differ": 106569
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.7,
+          "n_points_differ": 106071
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7142,
+          "n_points_differ": 104875
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.146,
+          "n_points_differ": 105052
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4752,
+          "n_points_differ": 104713
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3134,
+          "n_points_differ": 108526
+        }
+      },
+      "max_abs_diff": 47.4473
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4473,
+          "n_points_differ": 104559
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.0676,
+          "n_points_differ": 105117
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.709,
+          "n_points_differ": 105390
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.7808,
+          "n_points_differ": 105320
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5557,
+          "n_points_differ": 105662
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7393,
+          "n_points_differ": 106968
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3839,
+          "n_points_differ": 104815
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.1925,
+          "n_points_differ": 108201
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.2036,
+          "n_points_differ": 105859
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.6236,
+          "n_points_differ": 105859
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.6236,
+          "n_points_differ": 106117
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.6111,
+          "n_points_differ": 105609
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.59,
+          "n_points_differ": 106295
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.0,
+          "n_points_differ": 106303
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.0,
+          "n_points_differ": 106569
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.7,
+          "n_points_differ": 106071
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7142,
+          "n_points_differ": 104875
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.146,
+          "n_points_differ": 105052
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4752,
+          "n_points_differ": 104713
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3134,
+          "n_points_differ": 108526
+        }
+      },
+      "max_abs_diff": 47.4473
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": true
+  },
+  {
+    "pdb_id": "5G0T",
+    "target": "mtb_inha",
+    "cofactor_Rplus": "NAD",
+    "cofactor_swap": "NAI",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 48.2311,
+          "n_points_differ": 100240
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.8078,
+          "n_points_differ": 100704
+        },
+        ".C_H.map": {
+          "max_abs_diff": 33.4806,
+          "n_points_differ": 100952
+        },
+        ".C_P.map": {
+          "max_abs_diff": 33.4834,
+          "n_points_differ": 100926
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 30.3676,
+          "n_points_differ": 101240
+        },
+        ".F_H.map": {
+          "max_abs_diff": 22.2544,
+          "n_points_differ": 102135
+        },
+        ".I_H.map": {
+          "max_abs_diff": 44.1707,
+          "n_points_differ": 100437
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.3845,
+          "n_points_differ": 102948
+        },
+        ".N_A.map": {
+          "max_abs_diff": 30.155,
+          "n_points_differ": 101360
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.8163,
+          "n_points_differ": 101384
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.385,
+          "n_points_differ": 101499
+        },
+        ".N_P.map": {
+          "max_abs_diff": 30.375,
+          "n_points_differ": 101224
+        },
+        ".O_A.map": {
+          "max_abs_diff": 27.3254,
+          "n_points_differ": 101666
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.191,
+          "n_points_differ": 101660
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.601,
+          "n_points_differ": 101831
+        },
+        ".O_P.map": {
+          "max_abs_diff": 27.4654,
+          "n_points_differ": 101485
+        },
+        ".P_P.map": {
+          "max_abs_diff": 40.3695,
+          "n_points_differ": 100449
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.8086,
+          "n_points_differ": 100694
+        },
+        ".Si.map": {
+          "max_abs_diff": 44.1716,
+          "n_points_differ": 100387
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2925,
+          "n_points_differ": 103124
+        }
+      },
+      "max_abs_diff": 48.2311
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 48.2311,
+          "n_points_differ": 100240
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.8078,
+          "n_points_differ": 100704
+        },
+        ".C_H.map": {
+          "max_abs_diff": 33.4806,
+          "n_points_differ": 100952
+        },
+        ".C_P.map": {
+          "max_abs_diff": 33.4834,
+          "n_points_differ": 100926
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 30.3676,
+          "n_points_differ": 101240
+        },
+        ".F_H.map": {
+          "max_abs_diff": 22.2544,
+          "n_points_differ": 102135
+        },
+        ".I_H.map": {
+          "max_abs_diff": 44.1707,
+          "n_points_differ": 100437
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.3845,
+          "n_points_differ": 102948
+        },
+        ".N_A.map": {
+          "max_abs_diff": 30.155,
+          "n_points_differ": 101360
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.8163,
+          "n_points_differ": 101384
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.385,
+          "n_points_differ": 101499
+        },
+        ".N_P.map": {
+          "max_abs_diff": 30.375,
+          "n_points_differ": 101224
+        },
+        ".O_A.map": {
+          "max_abs_diff": 27.3254,
+          "n_points_differ": 101666
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.191,
+          "n_points_differ": 101660
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.601,
+          "n_points_differ": 101831
+        },
+        ".O_P.map": {
+          "max_abs_diff": 27.4654,
+          "n_points_differ": 101485
+        },
+        ".P_P.map": {
+          "max_abs_diff": 40.3695,
+          "n_points_differ": 100449
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.8086,
+          "n_points_differ": 100694
+        },
+        ".Si.map": {
+          "max_abs_diff": 44.1716,
+          "n_points_differ": 100387
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2925,
+          "n_points_differ": 103124
+        }
+      },
+      "max_abs_diff": 48.2311
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": true
+  },
+  {
+    "pdb_id": "8OTM",
+    "target": "mtb_inha",
+    "cofactor_Rplus": "NAD",
+    "cofactor_swap": "NAI",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.3817,
+          "n_points_differ": 86445
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.9987,
+          "n_points_differ": 87065
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.6655,
+          "n_points_differ": 87321
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.7106,
+          "n_points_differ": 87230
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5205,
+          "n_points_differ": 87519
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.4719,
+          "n_points_differ": 88474
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3119,
+          "n_points_differ": 86583
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.0998,
+          "n_points_differ": 89559
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.9283,
+          "n_points_differ": 87702
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.412,
+          "n_points_differ": 87635
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.3383,
+          "n_points_differ": 87851
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.5591,
+          "n_points_differ": 87493
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.3181,
+          "n_points_differ": 88018
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.7671,
+          "n_points_differ": 87926
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.7281,
+          "n_points_differ": 88167
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.6169,
+          "n_points_differ": 87759
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.6123,
+          "n_points_differ": 86801
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.0603,
+          "n_points_differ": 87051
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.3865,
+          "n_points_differ": 86613
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2975,
+          "n_points_differ": 89863
+        }
+      },
+      "max_abs_diff": 47.3817
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.3817,
+          "n_points_differ": 86445
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.9987,
+          "n_points_differ": 87065
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.6655,
+          "n_points_differ": 87321
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.7106,
+          "n_points_differ": 87230
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5205,
+          "n_points_differ": 87519
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.4719,
+          "n_points_differ": 88474
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3119,
+          "n_points_differ": 86583
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.0998,
+          "n_points_differ": 89559
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.9283,
+          "n_points_differ": 87702
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.412,
+          "n_points_differ": 87635
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.3383,
+          "n_points_differ": 87851
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.5591,
+          "n_points_differ": 87493
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.3181,
+          "n_points_differ": 88018
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.7671,
+          "n_points_differ": 87926
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.7281,
+          "n_points_differ": 88167
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.6169,
+          "n_points_differ": 87759
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.6123,
+          "n_points_differ": 86801
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.0603,
+          "n_points_differ": 87051
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.3865,
+          "n_points_differ": 86613
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2975,
+          "n_points_differ": 89863
+        }
+      },
+      "max_abs_diff": 47.3817
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": true
+  },
+  {
+    "pdb_id": "4U0J",
+    "target": "mtb_inha",
+    "cofactor_Rplus": "NAD",
+    "cofactor_swap": "NAI",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 50.4775,
+          "n_points_differ": 98366
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 38.8053,
+          "n_points_differ": 99057
+        },
+        ".C_H.map": {
+          "max_abs_diff": 35.3902,
+          "n_points_differ": 99360
+        },
+        ".C_P.map": {
+          "max_abs_diff": 35.3861,
+          "n_points_differ": 99283
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 32.1806,
+          "n_points_differ": 99634
+        },
+        ".F_H.map": {
+          "max_abs_diff": 23.7558,
+          "n_points_differ": 100729
+        },
+        ".I_H.map": {
+          "max_abs_diff": 46.3504,
+          "n_points_differ": 98603
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.748,
+          "n_points_differ": 101621
+        },
+        ".N_A.map": {
+          "max_abs_diff": 32.126,
+          "n_points_differ": 99767
+        },
+        ".N_D.map": {
+          "max_abs_diff": 30.426,
+          "n_points_differ": 99775
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 30.366,
+          "n_points_differ": 100011
+        },
+        ".N_P.map": {
+          "max_abs_diff": 32.186,
+          "n_points_differ": 99617
+        },
+        ".O_A.map": {
+          "max_abs_diff": 29.1907,
+          "n_points_differ": 100167
+        },
+        ".O_D.map": {
+          "max_abs_diff": 27.4307,
+          "n_points_differ": 100160
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 27.4307,
+          "n_points_differ": 100337
+        },
+        ".O_P.map": {
+          "max_abs_diff": 29.1907,
+          "n_points_differ": 99949
+        },
+        ".P_P.map": {
+          "max_abs_diff": 42.4657,
+          "n_points_differ": 98705
+        },
+        ".S_P.map": {
+          "max_abs_diff": 38.8097,
+          "n_points_differ": 98985
+        },
+        ".Si.map": {
+          "max_abs_diff": 46.35773,
+          "n_points_differ": 98507
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2877,
+          "n_points_differ": 101856
+        }
+      },
+      "max_abs_diff": 50.4775
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 50.4775,
+          "n_points_differ": 98366
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 38.8053,
+          "n_points_differ": 99057
+        },
+        ".C_H.map": {
+          "max_abs_diff": 35.3902,
+          "n_points_differ": 99360
+        },
+        ".C_P.map": {
+          "max_abs_diff": 35.3861,
+          "n_points_differ": 99283
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 32.1806,
+          "n_points_differ": 99634
+        },
+        ".F_H.map": {
+          "max_abs_diff": 23.7558,
+          "n_points_differ": 100729
+        },
+        ".I_H.map": {
+          "max_abs_diff": 46.3504,
+          "n_points_differ": 98603
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.748,
+          "n_points_differ": 101621
+        },
+        ".N_A.map": {
+          "max_abs_diff": 32.126,
+          "n_points_differ": 99767
+        },
+        ".N_D.map": {
+          "max_abs_diff": 30.426,
+          "n_points_differ": 99775
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 30.366,
+          "n_points_differ": 100011
+        },
+        ".N_P.map": {
+          "max_abs_diff": 32.186,
+          "n_points_differ": 99617
+        },
+        ".O_A.map": {
+          "max_abs_diff": 29.1907,
+          "n_points_differ": 100167
+        },
+        ".O_D.map": {
+          "max_abs_diff": 27.4307,
+          "n_points_differ": 100160
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 27.4307,
+          "n_points_differ": 100337
+        },
+        ".O_P.map": {
+          "max_abs_diff": 29.1907,
+          "n_points_differ": 99949
+        },
+        ".P_P.map": {
+          "max_abs_diff": 42.4657,
+          "n_points_differ": 98705
+        },
+        ".S_P.map": {
+          "max_abs_diff": 38.8097,
+          "n_points_differ": 98985
+        },
+        ".Si.map": {
+          "max_abs_diff": 46.35773,
+          "n_points_differ": 98507
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2877,
+          "n_points_differ": 101856
+        }
+      },
+      "max_abs_diff": 50.4775
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": true
+  },
+  {
+    "pdb_id": "4D0S",
+    "target": "mtb_inha",
+    "cofactor_Rplus": "NAD",
+    "cofactor_swap": "NAI",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 50.2082,
+          "n_points_differ": 106719
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 38.8247,
+          "n_points_differ": 107605
+        },
+        ".C_H.map": {
+          "max_abs_diff": 35.3977,
+          "n_points_differ": 107962
+        },
+        ".C_P.map": {
+          "max_abs_diff": 35.4007,
+          "n_points_differ": 107917
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 32.1783,
+          "n_points_differ": 108414
+        },
+        ".F_H.map": {
+          "max_abs_diff": 23.8591,
+          "n_points_differ": 109526
+        },
+        ".I_H.map": {
+          "max_abs_diff": 46.2169,
+          "n_points_differ": 106971
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.5669,
+          "n_points_differ": 110502
+        },
+        ".N_A.map": {
+          "max_abs_diff": 32.1761,
+          "n_points_differ": 108495
+        },
+        ".N_D.map": {
+          "max_abs_diff": 30.4161,
+          "n_points_differ": 108537
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 30.4161,
+          "n_points_differ": 108701
+        },
+        ".N_P.map": {
+          "max_abs_diff": 32.1761,
+          "n_points_differ": 108295
+        },
+        ".O_A.map": {
+          "max_abs_diff": 29.2274,
+          "n_points_differ": 108878
+        },
+        ".O_D.map": {
+          "max_abs_diff": 27.4674,
+          "n_points_differ": 108922
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 27.4674,
+          "n_points_differ": 109109
+        },
+        ".O_P.map": {
+          "max_abs_diff": 29.2274,
+          "n_points_differ": 108651
+        },
+        ".P_P.map": {
+          "max_abs_diff": 42.4309,
+          "n_points_differ": 107147
+        },
+        ".S_P.map": {
+          "max_abs_diff": 38.8218,
+          "n_points_differ": 107470
+        },
+        ".Si.map": {
+          "max_abs_diff": 46.2223,
+          "n_points_differ": 106897
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2797,
+          "n_points_differ": 110779
+        }
+      },
+      "max_abs_diff": 50.2082
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 50.2082,
+          "n_points_differ": 106719
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 38.8247,
+          "n_points_differ": 107605
+        },
+        ".C_H.map": {
+          "max_abs_diff": 35.3977,
+          "n_points_differ": 107962
+        },
+        ".C_P.map": {
+          "max_abs_diff": 35.4007,
+          "n_points_differ": 107917
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 32.1783,
+          "n_points_differ": 108414
+        },
+        ".F_H.map": {
+          "max_abs_diff": 23.8591,
+          "n_points_differ": 109526
+        },
+        ".I_H.map": {
+          "max_abs_diff": 46.2169,
+          "n_points_differ": 106971
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.5669,
+          "n_points_differ": 110502
+        },
+        ".N_A.map": {
+          "max_abs_diff": 32.1761,
+          "n_points_differ": 108495
+        },
+        ".N_D.map": {
+          "max_abs_diff": 30.4161,
+          "n_points_differ": 108537
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 30.4161,
+          "n_points_differ": 108701
+        },
+        ".N_P.map": {
+          "max_abs_diff": 32.1761,
+          "n_points_differ": 108295
+        },
+        ".O_A.map": {
+          "max_abs_diff": 29.2274,
+          "n_points_differ": 108878
+        },
+        ".O_D.map": {
+          "max_abs_diff": 27.4674,
+          "n_points_differ": 108922
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 27.4674,
+          "n_points_differ": 109109
+        },
+        ".O_P.map": {
+          "max_abs_diff": 29.2274,
+          "n_points_differ": 108651
+        },
+        ".P_P.map": {
+          "max_abs_diff": 42.4309,
+          "n_points_differ": 107147
+        },
+        ".S_P.map": {
+          "max_abs_diff": 38.8218,
+          "n_points_differ": 107470
+        },
+        ".Si.map": {
+          "max_abs_diff": 46.2223,
+          "n_points_differ": 106897
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2797,
+          "n_points_differ": 110779
+        }
+      },
+      "max_abs_diff": 50.2082
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": true
+  },
+  {
+    "pdb_id": "4UVI",
+    "target": "mtb_inha",
+    "cofactor_Rplus": "NAD",
+    "cofactor_swap": "NAI",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 50.67481,
+          "n_points_differ": 100654
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 39.1097,
+          "n_points_differ": 101340
+        },
+        ".C_H.map": {
+          "max_abs_diff": 35.7031,
+          "n_points_differ": 101540
+        },
+        ".C_P.map": {
+          "max_abs_diff": 35.7042,
+          "n_points_differ": 101519
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 32.5221,
+          "n_points_differ": 101869
+        },
+        ".F_H.map": {
+          "max_abs_diff": 24.119,
+          "n_points_differ": 102662
+        },
+        ".I_H.map": {
+          "max_abs_diff": 46.5946,
+          "n_points_differ": 100896
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.79,
+          "n_points_differ": 103577
+        },
+        ".N_A.map": {
+          "max_abs_diff": 32.5049,
+          "n_points_differ": 101942
+        },
+        ".N_D.map": {
+          "max_abs_diff": 30.7249,
+          "n_points_differ": 101980
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 30.7149,
+          "n_points_differ": 102123
+        },
+        ".N_P.map": {
+          "max_abs_diff": 32.5149,
+          "n_points_differ": 101797
+        },
+        ".O_A.map": {
+          "max_abs_diff": 29.5466,
+          "n_points_differ": 102211
+        },
+        ".O_D.map": {
+          "max_abs_diff": 27.7866,
+          "n_points_differ": 102191
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 27.7866,
+          "n_points_differ": 102393
+        },
+        ".O_P.map": {
+          "max_abs_diff": 29.5466,
+          "n_points_differ": 102025
+        },
+        ".P_P.map": {
+          "max_abs_diff": 42.7451,
+          "n_points_differ": 101038
+        },
+        ".S_P.map": {
+          "max_abs_diff": 39.1127,
+          "n_points_differ": 101325
+        },
+        ".Si.map": {
+          "max_abs_diff": 46.5958,
+          "n_points_differ": 100796
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2763,
+          "n_points_differ": 103813
+        }
+      },
+      "max_abs_diff": 50.67481
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 50.67481,
+          "n_points_differ": 100654
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 39.1097,
+          "n_points_differ": 101340
+        },
+        ".C_H.map": {
+          "max_abs_diff": 35.7031,
+          "n_points_differ": 101540
+        },
+        ".C_P.map": {
+          "max_abs_diff": 35.7042,
+          "n_points_differ": 101519
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 32.5221,
+          "n_points_differ": 101869
+        },
+        ".F_H.map": {
+          "max_abs_diff": 24.119,
+          "n_points_differ": 102662
+        },
+        ".I_H.map": {
+          "max_abs_diff": 46.5946,
+          "n_points_differ": 100896
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.79,
+          "n_points_differ": 103577
+        },
+        ".N_A.map": {
+          "max_abs_diff": 32.5049,
+          "n_points_differ": 101942
+        },
+        ".N_D.map": {
+          "max_abs_diff": 30.7249,
+          "n_points_differ": 101980
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 30.7149,
+          "n_points_differ": 102123
+        },
+        ".N_P.map": {
+          "max_abs_diff": 32.5149,
+          "n_points_differ": 101797
+        },
+        ".O_A.map": {
+          "max_abs_diff": 29.5466,
+          "n_points_differ": 102211
+        },
+        ".O_D.map": {
+          "max_abs_diff": 27.7866,
+          "n_points_differ": 102191
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 27.7866,
+          "n_points_differ": 102393
+        },
+        ".O_P.map": {
+          "max_abs_diff": 29.5466,
+          "n_points_differ": 102025
+        },
+        ".P_P.map": {
+          "max_abs_diff": 42.7451,
+          "n_points_differ": 101038
+        },
+        ".S_P.map": {
+          "max_abs_diff": 39.1127,
+          "n_points_differ": 101325
+        },
+        ".Si.map": {
+          "max_abs_diff": 46.5958,
+          "n_points_differ": 100796
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2763,
+          "n_points_differ": 103813
+        }
+      },
+      "max_abs_diff": 50.67481
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": true
+  },
+  {
+    "pdb_id": "1KMV",
+    "target": "human_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.8388,
+          "n_points_differ": 81603
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.6466,
+          "n_points_differ": 82367
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.3348,
+          "n_points_differ": 82593
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.3948,
+          "n_points_differ": 82455
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.2256,
+          "n_points_differ": 82995
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.1929,
+          "n_points_differ": 84054
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.8548,
+          "n_points_differ": 81868
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.3081,
+          "n_points_differ": 85290
+        },
+        ".N_A.map": {
+          "max_abs_diff": 27.5601,
+          "n_points_differ": 83123
+        },
+        ".N_D.map": {
+          "max_abs_diff": 27.5601,
+          "n_points_differ": 83120
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 26.9701,
+          "n_points_differ": 83333
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2756,
+          "n_points_differ": 82938
+        },
+        ".O_A.map": {
+          "max_abs_diff": 24.927,
+          "n_points_differ": 83500
+        },
+        ".O_D.map": {
+          "max_abs_diff": 24.927,
+          "n_points_differ": 83506
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 24.337,
+          "n_points_differ": 83713
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.358,
+          "n_points_differ": 83249
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2216,
+          "n_points_differ": 81952
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.7066,
+          "n_points_differ": 82270
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.9395,
+          "n_points_differ": 81807
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1472,
+          "n_points_differ": 85754
+        }
+      },
+      "max_abs_diff": 46.8388
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.8388,
+          "n_points_differ": 81603
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.6466,
+          "n_points_differ": 82367
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.3348,
+          "n_points_differ": 82593
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.3948,
+          "n_points_differ": 82455
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.2256,
+          "n_points_differ": 82995
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.1929,
+          "n_points_differ": 84054
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.8548,
+          "n_points_differ": 81868
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.3081,
+          "n_points_differ": 85290
+        },
+        ".N_A.map": {
+          "max_abs_diff": 27.5601,
+          "n_points_differ": 83123
+        },
+        ".N_D.map": {
+          "max_abs_diff": 27.5601,
+          "n_points_differ": 83120
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 26.9701,
+          "n_points_differ": 83333
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2756,
+          "n_points_differ": 82938
+        },
+        ".O_A.map": {
+          "max_abs_diff": 24.927,
+          "n_points_differ": 83500
+        },
+        ".O_D.map": {
+          "max_abs_diff": 24.927,
+          "n_points_differ": 83506
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 24.337,
+          "n_points_differ": 83713
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.358,
+          "n_points_differ": 83249
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2216,
+          "n_points_differ": 81952
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.7066,
+          "n_points_differ": 82270
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.9395,
+          "n_points_differ": 81807
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1472,
+          "n_points_differ": 85754
+        }
+      },
+      "max_abs_diff": 46.8388
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "1KMS",
+    "target": "human_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.8692,
+          "n_points_differ": 80545
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.6046,
+          "n_points_differ": 81133
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.3102,
+          "n_points_differ": 81474
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.3932,
+          "n_points_differ": 81355
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.2182,
+          "n_points_differ": 81688
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.264,
+          "n_points_differ": 82855
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.8274,
+          "n_points_differ": 80738
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.9434,
+          "n_points_differ": 83947
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.6164,
+          "n_points_differ": 81810
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.0264,
+          "n_points_differ": 81854
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.0264,
+          "n_points_differ": 82059
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2994,
+          "n_points_differ": 81580
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.022,
+          "n_points_differ": 82283
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.432,
+          "n_points_differ": 82292
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.432,
+          "n_points_differ": 82502
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.4631,
+          "n_points_differ": 82057
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2034,
+          "n_points_differ": 80863
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.6971,
+          "n_points_differ": 81095
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.9225,
+          "n_points_differ": 80661
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1169,
+          "n_points_differ": 84422
+        }
+      },
+      "max_abs_diff": 46.8692
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.8692,
+          "n_points_differ": 80545
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.6046,
+          "n_points_differ": 81133
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.3102,
+          "n_points_differ": 81474
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.3932,
+          "n_points_differ": 81355
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.2182,
+          "n_points_differ": 81688
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.264,
+          "n_points_differ": 82855
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.8274,
+          "n_points_differ": 80738
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.9434,
+          "n_points_differ": 83947
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.6164,
+          "n_points_differ": 81810
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.0264,
+          "n_points_differ": 81854
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.0264,
+          "n_points_differ": 82059
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2994,
+          "n_points_differ": 81580
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.022,
+          "n_points_differ": 82283
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.432,
+          "n_points_differ": 82292
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.432,
+          "n_points_differ": 82502
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.4631,
+          "n_points_differ": 82057
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2034,
+          "n_points_differ": 80863
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.6971,
+          "n_points_differ": 81095
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.9225,
+          "n_points_differ": 80661
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1169,
+          "n_points_differ": 84422
+        }
+      },
+      "max_abs_diff": 46.8692
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "1U72",
+    "target": "human_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.4296,
+          "n_points_differ": 69299
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.4951,
+          "n_points_differ": 69870
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.2775,
+          "n_points_differ": 70031
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.3241,
+          "n_points_differ": 70007
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.2434,
+          "n_points_differ": 70373
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.2412,
+          "n_points_differ": 71070
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.5318,
+          "n_points_differ": 69546
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.8102,
+          "n_points_differ": 71886
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.3611,
+          "n_points_differ": 70360
+        },
+        ".N_D.map": {
+          "max_abs_diff": 27.7811,
+          "n_points_differ": 70384
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 27.7811,
+          "n_points_differ": 70544
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2834,
+          "n_points_differ": 70191
+        },
+        ".O_A.map": {
+          "max_abs_diff": 25.7768,
+          "n_points_differ": 70626
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.1968,
+          "n_points_differ": 70637
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.1968,
+          "n_points_differ": 70815
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.4356,
+          "n_points_differ": 70460
+        },
+        ".P_P.map": {
+          "max_abs_diff": 38.9766,
+          "n_points_differ": 69561
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.5483,
+          "n_points_differ": 69776
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.5999,
+          "n_points_differ": 69476
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3747,
+          "n_points_differ": 72201
+        }
+      },
+      "max_abs_diff": 46.4296
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.4296,
+          "n_points_differ": 69299
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.4951,
+          "n_points_differ": 69870
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.2775,
+          "n_points_differ": 70031
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.3241,
+          "n_points_differ": 70007
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.2434,
+          "n_points_differ": 70373
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.2412,
+          "n_points_differ": 71070
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.5318,
+          "n_points_differ": 69546
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.8102,
+          "n_points_differ": 71886
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.3611,
+          "n_points_differ": 70360
+        },
+        ".N_D.map": {
+          "max_abs_diff": 27.7811,
+          "n_points_differ": 70384
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 27.7811,
+          "n_points_differ": 70544
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2834,
+          "n_points_differ": 70191
+        },
+        ".O_A.map": {
+          "max_abs_diff": 25.7768,
+          "n_points_differ": 70626
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.1968,
+          "n_points_differ": 70637
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.1968,
+          "n_points_differ": 70815
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.4356,
+          "n_points_differ": 70460
+        },
+        ".P_P.map": {
+          "max_abs_diff": 38.9766,
+          "n_points_differ": 69561
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.5483,
+          "n_points_differ": 69776
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.5999,
+          "n_points_differ": 69476
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3747,
+          "n_points_differ": 72201
+        }
+      },
+      "max_abs_diff": 46.4296
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "3GHW",
+    "target": "human_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4068,
+          "n_points_differ": 64841
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.1541,
+          "n_points_differ": 65168
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.879,
+          "n_points_differ": 65372
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.9758,
+          "n_points_differ": 65308
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.7895,
+          "n_points_differ": 65574
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.8068,
+          "n_points_differ": 66336
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3478,
+          "n_points_differ": 64898
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.2212,
+          "n_points_differ": 67064
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.3468,
+          "n_points_differ": 65575
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.7568,
+          "n_points_differ": 65621
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.7568,
+          "n_points_differ": 65801
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.8879,
+          "n_points_differ": 65433
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.7264,
+          "n_points_differ": 65805
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.1364,
+          "n_points_differ": 65906
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.1364,
+          "n_points_differ": 66050
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9833,
+          "n_points_differ": 65713
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7311,
+          "n_points_differ": 64984
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.2569,
+          "n_points_differ": 65154
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4562,
+          "n_points_differ": 64897
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3495,
+          "n_points_differ": 67333
+        }
+      },
+      "max_abs_diff": 47.4068
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4068,
+          "n_points_differ": 64841
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.1541,
+          "n_points_differ": 65168
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.879,
+          "n_points_differ": 65372
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.9758,
+          "n_points_differ": 65308
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.7895,
+          "n_points_differ": 65574
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.8068,
+          "n_points_differ": 66336
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3478,
+          "n_points_differ": 64898
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.2212,
+          "n_points_differ": 67064
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.3468,
+          "n_points_differ": 65575
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.7568,
+          "n_points_differ": 65621
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.7568,
+          "n_points_differ": 65801
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.8879,
+          "n_points_differ": 65433
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.7264,
+          "n_points_differ": 65805
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.1364,
+          "n_points_differ": 65906
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.1364,
+          "n_points_differ": 66050
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9833,
+          "n_points_differ": 65713
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7311,
+          "n_points_differ": 64984
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.2569,
+          "n_points_differ": 65154
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4562,
+          "n_points_differ": 64897
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3495,
+          "n_points_differ": 67333
+        }
+      },
+      "max_abs_diff": 47.4068
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "4KEB",
+    "target": "human_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4177,
+          "n_points_differ": 74455
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.1402,
+          "n_points_differ": 74885
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.8396,
+          "n_points_differ": 75030
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.9455,
+          "n_points_differ": 75075
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.7409,
+          "n_points_differ": 75290
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7624,
+          "n_points_differ": 76161
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3518,
+          "n_points_differ": 74588
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.4054,
+          "n_points_differ": 77102
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.1552,
+          "n_points_differ": 75395
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.6895,
+          "n_points_differ": 75469
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.5652,
+          "n_points_differ": 75633
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.8308,
+          "n_points_differ": 75267
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.5208,
+          "n_points_differ": 75667
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.0706,
+          "n_points_differ": 75714
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.9308,
+          "n_points_differ": 75855
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9084,
+          "n_points_differ": 75519
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7398,
+          "n_points_differ": 74729
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.242,
+          "n_points_differ": 74776
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4587,
+          "n_points_differ": 74570
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2974,
+          "n_points_differ": 77433
+        }
+      },
+      "max_abs_diff": 47.4177
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4177,
+          "n_points_differ": 74455
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.1402,
+          "n_points_differ": 74885
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.8396,
+          "n_points_differ": 75030
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.9455,
+          "n_points_differ": 75075
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.7409,
+          "n_points_differ": 75290
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7624,
+          "n_points_differ": 76161
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3518,
+          "n_points_differ": 74588
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.4054,
+          "n_points_differ": 77102
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.1552,
+          "n_points_differ": 75395
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.6895,
+          "n_points_differ": 75469
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.5652,
+          "n_points_differ": 75633
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.8308,
+          "n_points_differ": 75267
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.5208,
+          "n_points_differ": 75667
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.0706,
+          "n_points_differ": 75714
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.9308,
+          "n_points_differ": 75855
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9084,
+          "n_points_differ": 75519
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7398,
+          "n_points_differ": 74729
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.242,
+          "n_points_differ": 74776
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4587,
+          "n_points_differ": 74570
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2974,
+          "n_points_differ": 77433
+        }
+      },
+      "max_abs_diff": 47.4177
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "2W3A",
+    "target": "human_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4949,
+          "n_points_differ": 80586
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.1701,
+          "n_points_differ": 81071
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.8878,
+          "n_points_differ": 81374
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.9578,
+          "n_points_differ": 81276
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.7791,
+          "n_points_differ": 81599
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7563,
+          "n_points_differ": 82540
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3893,
+          "n_points_differ": 80769
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.2096,
+          "n_points_differ": 83521
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.1155,
+          "n_points_differ": 81670
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.5255,
+          "n_points_differ": 81756
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.5255,
+          "n_points_differ": 81908
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.8391,
+          "n_points_differ": 81487
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.486,
+          "n_points_differ": 82025
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.896,
+          "n_points_differ": 82110
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.896,
+          "n_points_differ": 82196
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9123,
+          "n_points_differ": 81821
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7411,
+          "n_points_differ": 80800
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.2485,
+          "n_points_differ": 80991
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4919,
+          "n_points_differ": 80635
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1267,
+          "n_points_differ": 83852
+        }
+      },
+      "max_abs_diff": 47.4949
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.4949,
+          "n_points_differ": 80586
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.1701,
+          "n_points_differ": 81071
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.8878,
+          "n_points_differ": 81374
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.9578,
+          "n_points_differ": 81276
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.7791,
+          "n_points_differ": 81599
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7563,
+          "n_points_differ": 82540
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.3893,
+          "n_points_differ": 80769
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.2096,
+          "n_points_differ": 83521
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.1155,
+          "n_points_differ": 81670
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.5255,
+          "n_points_differ": 81756
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.5255,
+          "n_points_differ": 81908
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.8391,
+          "n_points_differ": 81487
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.486,
+          "n_points_differ": 82025
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.896,
+          "n_points_differ": 82110
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.896,
+          "n_points_differ": 82196
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9123,
+          "n_points_differ": 81821
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.7411,
+          "n_points_differ": 80800
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.2485,
+          "n_points_differ": 80991
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.4919,
+          "n_points_differ": 80635
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1267,
+          "n_points_differ": 83852
+        }
+      },
+      "max_abs_diff": 47.4949
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "8DAI",
+    "target": "ecoli_dhfr",
+    "cofactor_Rplus": "NAP",
+    "cofactor_swap": "NDP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.1135,
+          "n_points_differ": 64030
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.0834,
+          "n_points_differ": 64515
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.9014,
+          "n_points_differ": 64782
+        },
+        ".C_P.map": {
+          "max_abs_diff": 33.0132,
+          "n_points_differ": 64706
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.9442,
+          "n_points_differ": 64964
+        },
+        ".F_H.map": {
+          "max_abs_diff": 22.3472,
+          "n_points_differ": 65756
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.1115,
+          "n_points_differ": 64229
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.782,
+          "n_points_differ": 66669
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.81,
+          "n_points_differ": 65070
+        },
+        ".N_D.map": {
+          "max_abs_diff": 29.4362,
+          "n_points_differ": 65052
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 29.22,
+          "n_points_differ": 65246
+        },
+        ".N_P.map": {
+          "max_abs_diff": 30.05,
+          "n_points_differ": 64884
+        },
+        ".O_A.map": {
+          "max_abs_diff": 27.1219,
+          "n_points_differ": 65301
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.7606,
+          "n_points_differ": 65317
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.5419,
+          "n_points_differ": 65483
+        },
+        ".O_P.map": {
+          "max_abs_diff": 27.3506,
+          "n_points_differ": 65206
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.5832,
+          "n_points_differ": 64293
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.1914,
+          "n_points_differ": 64427
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.2214,
+          "n_points_differ": 64172
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3196,
+          "n_points_differ": 66919
+        }
+      },
+      "max_abs_diff": 47.1135
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.1135,
+          "n_points_differ": 64030
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 36.0834,
+          "n_points_differ": 64515
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.9014,
+          "n_points_differ": 64782
+        },
+        ".C_P.map": {
+          "max_abs_diff": 33.0132,
+          "n_points_differ": 64706
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.9442,
+          "n_points_differ": 64964
+        },
+        ".F_H.map": {
+          "max_abs_diff": 22.3472,
+          "n_points_differ": 65756
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.1115,
+          "n_points_differ": 64229
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.782,
+          "n_points_differ": 66669
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.81,
+          "n_points_differ": 65070
+        },
+        ".N_D.map": {
+          "max_abs_diff": 29.4362,
+          "n_points_differ": 65052
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 29.22,
+          "n_points_differ": 65246
+        },
+        ".N_P.map": {
+          "max_abs_diff": 30.05,
+          "n_points_differ": 64884
+        },
+        ".O_A.map": {
+          "max_abs_diff": 27.1219,
+          "n_points_differ": 65301
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.7606,
+          "n_points_differ": 65317
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.5419,
+          "n_points_differ": 65483
+        },
+        ".O_P.map": {
+          "max_abs_diff": 27.3506,
+          "n_points_differ": 65206
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.5832,
+          "n_points_differ": 64293
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.1914,
+          "n_points_differ": 64427
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.2214,
+          "n_points_differ": 64172
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3196,
+          "n_points_differ": 66919
+        }
+      },
+      "max_abs_diff": 47.1135
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": true
+  },
+  {
+    "pdb_id": "3DAU",
+    "target": "ecoli_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.7361,
+          "n_points_differ": 60773
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.7322,
+          "n_points_differ": 61151
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.4726,
+          "n_points_differ": 61358
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.5588,
+          "n_points_differ": 61269
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.3971,
+          "n_points_differ": 61630
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7083,
+          "n_points_differ": 62390
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.8113,
+          "n_points_differ": 60869
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.2715,
+          "n_points_differ": 63305
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.6486,
+          "n_points_differ": 61655
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.6486,
+          "n_points_differ": 61598
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.0586,
+          "n_points_differ": 61824
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.4723,
+          "n_points_differ": 61454
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.0207,
+          "n_points_differ": 61917
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.0207,
+          "n_points_differ": 61966
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.4407,
+          "n_points_differ": 62105
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.6107,
+          "n_points_differ": 61737
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2701,
+          "n_points_differ": 61039
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.8179,
+          "n_points_differ": 61184
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.906,
+          "n_points_differ": 60915
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2965,
+          "n_points_differ": 63670
+        }
+      },
+      "max_abs_diff": 46.7361
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.7361,
+          "n_points_differ": 60773
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.7322,
+          "n_points_differ": 61151
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.4726,
+          "n_points_differ": 61358
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.5588,
+          "n_points_differ": 61269
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.3971,
+          "n_points_differ": 61630
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7083,
+          "n_points_differ": 62390
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.8113,
+          "n_points_differ": 60869
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.2715,
+          "n_points_differ": 63305
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.6486,
+          "n_points_differ": 61655
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.6486,
+          "n_points_differ": 61598
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.0586,
+          "n_points_differ": 61824
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.4723,
+          "n_points_differ": 61454
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.0207,
+          "n_points_differ": 61917
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.0207,
+          "n_points_differ": 61966
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.4407,
+          "n_points_differ": 62105
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.6107,
+          "n_points_differ": 61737
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2701,
+          "n_points_differ": 61039
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.8179,
+          "n_points_differ": 61184
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.906,
+          "n_points_differ": 60915
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2965,
+          "n_points_differ": 63670
+        }
+      },
+      "max_abs_diff": 46.7361
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "9KZ4",
+    "target": "ecoli_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.1055,
+          "n_points_differ": 65996
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.9692,
+          "n_points_differ": 66452
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.691,
+          "n_points_differ": 66737
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.7793,
+          "n_points_differ": 66630
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5956,
+          "n_points_differ": 66966
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7178,
+          "n_points_differ": 67766
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.1082,
+          "n_points_differ": 66116
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.8998,
+          "n_points_differ": 68663
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.7337,
+          "n_points_differ": 67027
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.1537,
+          "n_points_differ": 67107
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.1537,
+          "n_points_differ": 67217
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.6844,
+          "n_points_differ": 66885
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.1415,
+          "n_points_differ": 67366
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.5515,
+          "n_points_differ": 67346
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.5515,
+          "n_points_differ": 67508
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.8688,
+          "n_points_differ": 67123
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.5383,
+          "n_points_differ": 66257
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.0669,
+          "n_points_differ": 66422
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.2142,
+          "n_points_differ": 66130
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3164,
+          "n_points_differ": 69017
+        }
+      },
+      "max_abs_diff": 47.1055
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 47.1055,
+          "n_points_differ": 65996
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.9692,
+          "n_points_differ": 66452
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.691,
+          "n_points_differ": 66737
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.7793,
+          "n_points_differ": 66630
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5956,
+          "n_points_differ": 66966
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.7178,
+          "n_points_differ": 67766
+        },
+        ".I_H.map": {
+          "max_abs_diff": 43.1082,
+          "n_points_differ": 66116
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.8998,
+          "n_points_differ": 68663
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.7337,
+          "n_points_differ": 67027
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.1537,
+          "n_points_differ": 67107
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.1537,
+          "n_points_differ": 67217
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.6844,
+          "n_points_differ": 66885
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.1415,
+          "n_points_differ": 67366
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.5515,
+          "n_points_differ": 67346
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.5515,
+          "n_points_differ": 67508
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.8688,
+          "n_points_differ": 67123
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.5383,
+          "n_points_differ": 66257
+        },
+        ".S_P.map": {
+          "max_abs_diff": 36.0669,
+          "n_points_differ": 66422
+        },
+        ".Si.map": {
+          "max_abs_diff": 43.2142,
+          "n_points_differ": 66130
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3164,
+          "n_points_differ": 69017
+        }
+      },
+      "max_abs_diff": 47.1055
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "3QYL",
+    "target": "ecoli_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.6341,
+          "n_points_differ": 77724
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.563,
+          "n_points_differ": 78466
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.4094,
+          "n_points_differ": 78857
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.5112,
+          "n_points_differ": 78740
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.4604,
+          "n_points_differ": 79122
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.9459,
+          "n_points_differ": 80129
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.6339,
+          "n_points_differ": 78000
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.4944,
+          "n_points_differ": 81234
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.2452,
+          "n_points_differ": 79198
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.9607,
+          "n_points_differ": 79214
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.6652,
+          "n_points_differ": 79411
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.5652,
+          "n_points_differ": 79022
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.5846,
+          "n_points_differ": 79538
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.3041,
+          "n_points_differ": 79590
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.0046,
+          "n_points_differ": 79786
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.8941,
+          "n_points_differ": 79343
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.0551,
+          "n_points_differ": 78107
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.6618,
+          "n_points_differ": 78340
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.7349,
+          "n_points_differ": 77989
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2046,
+          "n_points_differ": 81614
+        }
+      },
+      "max_abs_diff": 46.6341
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.6341,
+          "n_points_differ": 77724
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.563,
+          "n_points_differ": 78466
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.4094,
+          "n_points_differ": 78857
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.5112,
+          "n_points_differ": 78740
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.4604,
+          "n_points_differ": 79122
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.9459,
+          "n_points_differ": 80129
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.6339,
+          "n_points_differ": 78000
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.4944,
+          "n_points_differ": 81234
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.2452,
+          "n_points_differ": 79198
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.9607,
+          "n_points_differ": 79214
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.6652,
+          "n_points_differ": 79411
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.5652,
+          "n_points_differ": 79022
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.5846,
+          "n_points_differ": 79538
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.3041,
+          "n_points_differ": 79590
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.0046,
+          "n_points_differ": 79786
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.8941,
+          "n_points_differ": 79343
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.0551,
+          "n_points_differ": 78107
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.6618,
+          "n_points_differ": 78340
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.7349,
+          "n_points_differ": 77989
+        },
+        ".W.map": {
+          "max_abs_diff": 3.2046,
+          "n_points_differ": 81614
+        }
+      },
+      "max_abs_diff": 46.6341
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "6XG5",
+    "target": "ecoli_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.3417,
+          "n_points_differ": 82601
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.3887,
+          "n_points_differ": 83180
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.1675,
+          "n_points_differ": 83554
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.2586,
+          "n_points_differ": 83403
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.1302,
+          "n_points_differ": 83806
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.3327,
+          "n_points_differ": 84873
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.4184,
+          "n_points_differ": 82681
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.8256,
+          "n_points_differ": 86076
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.7076,
+          "n_points_differ": 83945
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.1176,
+          "n_points_differ": 83974
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.1176,
+          "n_points_differ": 84211
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2118,
+          "n_points_differ": 83731
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.1255,
+          "n_points_differ": 84305
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.5455,
+          "n_points_differ": 84292
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.5455,
+          "n_points_differ": 84498
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.3685,
+          "n_points_differ": 84106
+        },
+        ".P_P.map": {
+          "max_abs_diff": 38.8949,
+          "n_points_differ": 82811
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.4793,
+          "n_points_differ": 83090
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.5159,
+          "n_points_differ": 82695
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3106,
+          "n_points_differ": 86518
+        }
+      },
+      "max_abs_diff": 46.3417
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.3417,
+          "n_points_differ": 82601
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.3887,
+          "n_points_differ": 83180
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.1675,
+          "n_points_differ": 83554
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.2586,
+          "n_points_differ": 83403
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.1302,
+          "n_points_differ": 83806
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.3327,
+          "n_points_differ": 84873
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.4184,
+          "n_points_differ": 82681
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 14.8256,
+          "n_points_differ": 86076
+        },
+        ".N_A.map": {
+          "max_abs_diff": 28.7076,
+          "n_points_differ": 83945
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.1176,
+          "n_points_differ": 83974
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.1176,
+          "n_points_differ": 84211
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.2118,
+          "n_points_differ": 83731
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.1255,
+          "n_points_differ": 84305
+        },
+        ".O_D.map": {
+          "max_abs_diff": 25.5455,
+          "n_points_differ": 84292
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 25.5455,
+          "n_points_differ": 84498
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.3685,
+          "n_points_differ": 84106
+        },
+        ".P_P.map": {
+          "max_abs_diff": 38.8949,
+          "n_points_differ": 82811
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.4793,
+          "n_points_differ": 83090
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.5159,
+          "n_points_differ": 82695
+        },
+        ".W.map": {
+          "max_abs_diff": 3.3106,
+          "n_points_differ": 86518
+        }
+      },
+      "max_abs_diff": 46.3417
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  },
+  {
+    "pdb_id": "3QYO",
+    "target": "ecoli_dhfr",
+    "cofactor_Rplus": "NDP",
+    "cofactor_swap": "NAP",
+    "n_explicit_C4N_H_added": 0,
+    "explicit_C4N_H_types": [],
+    "Rplus_vs_Rplus_swap": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.8306,
+          "n_points_differ": 77242
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.757,
+          "n_points_differ": 77977
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.4977,
+          "n_points_differ": 78198
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.5968,
+          "n_points_differ": 78231
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5728,
+          "n_points_differ": 78565
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.9088,
+          "n_points_differ": 79640
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.847,
+          "n_points_differ": 77440
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.5033,
+          "n_points_differ": 80799
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.4759,
+          "n_points_differ": 78717
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.8859,
+          "n_points_differ": 78780
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.8859,
+          "n_points_differ": 78929
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.6759,
+          "n_points_differ": 78552
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.8302,
+          "n_points_differ": 79071
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.2402,
+          "n_points_differ": 79011
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.2402,
+          "n_points_differ": 79254
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9502,
+          "n_points_differ": 78783
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2998,
+          "n_points_differ": 77577
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.8534,
+          "n_points_differ": 77837
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.9519,
+          "n_points_differ": 77368
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1045,
+          "n_points_differ": 81150
+        }
+      },
+      "max_abs_diff": 46.8306
+    },
+    "Rplus_swap_vs_Rminus": {
+      "n_maps": 20,
+      "identical": false,
+      "maps_changed": {
+        ".At.map": {
+          "max_abs_diff": 46.8306,
+          "n_points_differ": 77242
+        },
+        ".Br_H.map": {
+          "max_abs_diff": 35.757,
+          "n_points_differ": 77977
+        },
+        ".C_H.map": {
+          "max_abs_diff": 32.4977,
+          "n_points_differ": 78198
+        },
+        ".C_P.map": {
+          "max_abs_diff": 32.5968,
+          "n_points_differ": 78231
+        },
+        ".Cl_H.map": {
+          "max_abs_diff": 29.5728,
+          "n_points_differ": 78565
+        },
+        ".F_H.map": {
+          "max_abs_diff": 21.9088,
+          "n_points_differ": 79640
+        },
+        ".I_H.map": {
+          "max_abs_diff": 42.847,
+          "n_points_differ": 77440
+        },
+        ".Met_D.map": {
+          "max_abs_diff": 15.5033,
+          "n_points_differ": 80799
+        },
+        ".N_A.map": {
+          "max_abs_diff": 29.4759,
+          "n_points_differ": 78717
+        },
+        ".N_D.map": {
+          "max_abs_diff": 28.8859,
+          "n_points_differ": 78780
+        },
+        ".N_DA.map": {
+          "max_abs_diff": 28.8859,
+          "n_points_differ": 78929
+        },
+        ".N_P.map": {
+          "max_abs_diff": 29.6759,
+          "n_points_differ": 78552
+        },
+        ".O_A.map": {
+          "max_abs_diff": 26.8302,
+          "n_points_differ": 79071
+        },
+        ".O_D.map": {
+          "max_abs_diff": 26.2402,
+          "n_points_differ": 79011
+        },
+        ".O_DA.map": {
+          "max_abs_diff": 26.2402,
+          "n_points_differ": 79254
+        },
+        ".O_P.map": {
+          "max_abs_diff": 26.9502,
+          "n_points_differ": 78783
+        },
+        ".P_P.map": {
+          "max_abs_diff": 39.2998,
+          "n_points_differ": 77577
+        },
+        ".S_P.map": {
+          "max_abs_diff": 35.8534,
+          "n_points_differ": 77837
+        },
+        ".Si.map": {
+          "max_abs_diff": 42.9519,
+          "n_points_differ": 77368
+        },
+        ".W.map": {
+          "max_abs_diff": 3.1045,
+          "n_points_differ": 81150
+        }
+      },
+      "max_abs_diff": 46.8306
+    },
+    "Rplus_vs_Rplus_ccdchem_own_form": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "Rplus_swap_vs_explicitC4NH": {
+      "n_maps": 20,
+      "identical": true,
+      "maps_changed": {},
+      "max_abs_diff": 0.0
+    },
+    "receptor_files_identical_except_resname": null,
+    "receptor_atom_records_identical_except_resname": false
+  }
+]
