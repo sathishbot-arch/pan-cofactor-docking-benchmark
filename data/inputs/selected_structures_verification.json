@@ -1,0 +1,813 @@
+[
+ {
+  "target": "mtb_inha",
+  "pdb": "28IQ",
+  "inh": "A1JY8",
+  "inh_counts": [
+   22
+  ],
+  "inh_expected": 22,
+  "inh_minocc": 0.98,
+  "cof": "NAD",
+  "cof_counts": [
+   44
+  ],
+  "cof_expected": 44,
+  "cof_minocc": 0.94,
+  "min_dist": 2.47,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "28IQ.cif",
+   "4D0S.cif",
+   "4D0S.pdb",
+   "4U0J.cif",
+   "4U0J.pdb",
+   "4UVI.cif",
+   "4UVI.pdb",
+   "5G0T.cif",
+   "5G0T.pdb",
+   "8OTM.cif",
+   "8OTM.pdb"
+  ],
+  "murcko": "c1ccc(Oc2ccccc2)cc1",
+  "complete": true
+ },
+ {
+  "target": "mtb_inha",
+  "pdb": "5G0T",
+  "inh": "S72",
+  "inh_counts": [
+   39
+  ],
+  "inh_expected": 39,
+  "inh_minocc": 1.0,
+  "cof": "NAD",
+  "cof_counts": [
+   44
+  ],
+  "cof_expected": 44,
+  "cof_minocc": 1.0,
+  "min_dist": 2.7,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "28IQ.cif",
+   "4D0S.cif",
+   "4D0S.pdb",
+   "4U0J.cif",
+   "4U0J.pdb",
+   "4UVI.cif",
+   "4UVI.pdb",
+   "5G0T.cif",
+   "5G0T.pdb",
+   "8OTM.cif",
+   "8OTM.pdb"
+  ],
+  "murcko": "O=C(CC1CCC(NC(=O)c2cn(Cc3ccccc3)nn2)CC1)NCc1ccccc1",
+  "complete": true
+ },
+ {
+  "target": "mtb_inha",
+  "pdb": "8OTM",
+  "inh": "VZI",
+  "inh_counts": [
+   35
+  ],
+  "inh_expected": 35,
+  "inh_minocc": 0.95,
+  "cof": "NAD",
+  "cof_counts": [
+   44
+  ],
+  "cof_expected": 44,
+  "cof_minocc": 1.0,
+  "min_dist": 2.55,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "28IQ.cif",
+   "4D0S.cif",
+   "4D0S.pdb",
+   "4U0J.cif",
+   "4U0J.pdb",
+   "4UVI.cif",
+   "4UVI.pdb",
+   "5G0T.cif",
+   "5G0T.pdb",
+   "8OTM.cif",
+   "8OTM.pdb"
+  ],
+  "murcko": "O=C(NCc1cn(Cc2ccc(Oc3ccccc3)cc2)nn1)c1cc2ccccc2oc1=O",
+  "complete": true
+ },
+ {
+  "target": "mtb_inha",
+  "pdb": "4U0J",
+  "inh": "566",
+  "inh_counts": [
+   21
+  ],
+  "inh_expected": 21,
+  "inh_minocc": 1.0,
+  "cof": "NAD",
+  "cof_counts": [
+   44
+  ],
+  "cof_expected": 44,
+  "cof_minocc": 0.95,
+  "min_dist": 2.66,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "28IQ.cif",
+   "4D0S.cif",
+   "4D0S.pdb",
+   "4U0J.cif",
+   "4U0J.pdb",
+   "4UVI.cif",
+   "4UVI.pdb",
+   "5G0T.cif",
+   "5G0T.pdb",
+   "8OTM.cif",
+   "8OTM.pdb"
+  ],
+  "murcko": "O=C(Nc1ccccc1)C1CC(=O)N(C2CCCCC2)C1",
+  "complete": true
+ },
+ {
+  "target": "mtb_inha",
+  "pdb": "4D0S",
+  "inh": "9G4",
+  "inh_counts": [
+   29
+  ],
+  "inh_expected": 29,
+  "inh_minocc": 1.0,
+  "cof": "NAD",
+  "cof_counts": [
+   44
+  ],
+  "cof_expected": 44,
+  "cof_minocc": 1.0,
+  "min_dist": 2.68,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "28IQ.cif",
+   "4D0S.cif",
+   "4D0S.pdb",
+   "4U0J.cif",
+   "4U0J.pdb",
+   "4UVI.cif",
+   "4UVI.pdb",
+   "5G0T.cif",
+   "5G0T.pdb",
+   "8OTM.cif",
+   "8OTM.pdb"
+  ],
+  "murcko": "O=c1cc(Oc2ccccc2)cnn1-c1ccccc1",
+  "complete": true
+ },
+ {
+  "target": "mtb_inha",
+  "pdb": "4UVI",
+  "inh": "KXU",
+  "inh_counts": [
+   26
+  ],
+  "inh_expected": 26,
+  "inh_minocc": 1.0,
+  "cof": "NAD",
+  "cof_counts": [
+   44
+  ],
+  "cof_expected": 44,
+  "cof_minocc": 1.0,
+  "min_dist": 2.64,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "28IQ.cif",
+   "4D0S.cif",
+   "4D0S.pdb",
+   "4U0J.cif",
+   "4U0J.pdb",
+   "4UVI.cif",
+   "4UVI.pdb",
+   "5G0T.cif",
+   "5G0T.pdb",
+   "8OTM.cif",
+   "8OTM.pdb"
+  ],
+  "murcko": "O=C(NCc1ccncc1)c1cc(CSc2ncccn2)on1",
+  "complete": true
+ },
+ {
+  "target": "human_dhfr",
+  "pdb": "1KMV",
+  "inh": "LII",
+  "inh_counts": [
+   25
+  ],
+  "inh_expected": 25,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 0.7,
+  "min_dist": 3.26,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "1KMS.cif",
+   "1KMS.pdb",
+   "1KMV.cif",
+   "1KMV.pdb",
+   "1U72.cif",
+   "1U72.pdb",
+   "2W3A.cif",
+   "2W3A.pdb",
+   "3GHW.cif",
+   "3GHW.pdb",
+   "4KEB.cif",
+   "4KEB.pdb"
+  ],
+  "murcko": "C(=Cc1cnc2ncncc2c1)c1ccccc1",
+  "complete": true
+ },
+ {
+  "target": "human_dhfr",
+  "pdb": "1KMS",
+  "inh": "LIH",
+  "inh_counts": [
+   25
+  ],
+  "inh_expected": 25,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.3,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "1KMS.cif",
+   "1KMS.pdb",
+   "1KMV.cif",
+   "1KMV.pdb",
+   "1U72.cif",
+   "1U72.pdb",
+   "2W3A.cif",
+   "2W3A.pdb",
+   "3GHW.cif",
+   "3GHW.pdb",
+   "4KEB.cif",
+   "4KEB.pdb"
+  ],
+  "murcko": "c1cc(NCc2cnc3ncncc3c2)c2cccnc2c1",
+  "complete": true
+ },
+ {
+  "target": "human_dhfr",
+  "pdb": "1U72",
+  "inh": "MTX",
+  "inh_counts": [
+   33
+  ],
+  "inh_expected": 33,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.27,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "1KMS.cif",
+   "1KMS.pdb",
+   "1KMV.cif",
+   "1KMV.pdb",
+   "1U72.cif",
+   "1U72.pdb",
+   "2W3A.cif",
+   "2W3A.pdb",
+   "3GHW.cif",
+   "3GHW.pdb",
+   "4KEB.cif",
+   "4KEB.pdb"
+  ],
+  "murcko": "c1ccc(NCc2cnc3ncncc3n2)cc1",
+  "complete": true
+ },
+ {
+  "target": "human_dhfr",
+  "pdb": "3GHW",
+  "inh": "GHW",
+  "inh_counts": [
+   31
+  ],
+  "inh_expected": 31,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.17,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "1KMS.cif",
+   "1KMS.pdb",
+   "1KMV.cif",
+   "1KMV.pdb",
+   "1U72.cif",
+   "1U72.pdb",
+   "2W3A.cif",
+   "2W3A.pdb",
+   "3GHW.cif",
+   "3GHW.pdb",
+   "4KEB.cif",
+   "4KEB.pdb"
+  ],
+  "murcko": "O=c1[nH]cnc2scc(Sc3ccccc3)c12",
+  "complete": true
+ },
+ {
+  "target": "human_dhfr",
+  "pdb": "4KEB",
+  "inh": "1QZ",
+  "inh_counts": [
+   32
+  ],
+  "inh_expected": 32,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.17,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "1KMS.cif",
+   "1KMS.pdb",
+   "1KMV.cif",
+   "1KMV.pdb",
+   "1U72.cif",
+   "1U72.pdb",
+   "2W3A.cif",
+   "2W3A.pdb",
+   "3GHW.cif",
+   "3GHW.pdb",
+   "4KEB.cif",
+   "4KEB.pdb"
+  ],
+  "murcko": "C(#Cc1cncnc1)Cc1cccc(-c2cccc3cnccc23)c1",
+  "complete": true
+ },
+ {
+  "target": "human_dhfr",
+  "pdb": "2W3A",
+  "inh": "TOP",
+  "inh_counts": [
+   21
+  ],
+  "inh_expected": 21,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.09,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "1KMS.cif",
+   "1KMS.pdb",
+   "1KMV.cif",
+   "1KMV.pdb",
+   "1U72.cif",
+   "1U72.pdb",
+   "2W3A.cif",
+   "2W3A.pdb",
+   "3GHW.cif",
+   "3GHW.pdb",
+   "4KEB.cif",
+   "4KEB.pdb"
+  ],
+  "murcko": "c1ccc(Cc2cncnc2)cc1",
+  "complete": true
+ },
+ {
+  "target": "ecoli_dhfr",
+  "pdb": "8DAI",
+  "inh": "R6F",
+  "inh_counts": [
+   33
+  ],
+  "inh_expected": 33,
+  "inh_minocc": 1.0,
+  "cof": "NAP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.26,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "3DAU.cif",
+   "3DAU.pdb",
+   "3QYL.cif",
+   "3QYL.pdb",
+   "3QYO.cif",
+   "3QYO.pdb",
+   "6XG5.cif",
+   "6XG5.pdb",
+   "8DAI.cif",
+   "8DAI.pdb",
+   "9KZ4.cif"
+  ],
+  "murcko": "O=c1[nH]cnc2ncc(CNc3ccccc3)nc12",
+  "complete": true
+ },
+ {
+  "target": "ecoli_dhfr",
+  "pdb": "3DAU",
+  "inh": "MTX",
+  "inh_counts": [
+   33
+  ],
+  "inh_expected": 33,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.43,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "3DAU.cif",
+   "3DAU.pdb",
+   "3QYL.cif",
+   "3QYL.pdb",
+   "3QYO.cif",
+   "3QYO.pdb",
+   "6XG5.cif",
+   "6XG5.pdb",
+   "8DAI.cif",
+   "8DAI.pdb",
+   "9KZ4.cif"
+  ],
+  "murcko": "c1ccc(NCc2cnc3ncncc3n2)cc1",
+  "complete": true
+ },
+ {
+  "target": "ecoli_dhfr",
+  "pdb": "9KZ4",
+  "inh": "A1EHX",
+  "inh_counts": [
+   54
+  ],
+  "inh_expected": 54,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.19,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "3DAU.cif",
+   "3DAU.pdb",
+   "3QYL.cif",
+   "3QYL.pdb",
+   "3QYO.cif",
+   "3QYO.pdb",
+   "6XG5.cif",
+   "6XG5.pdb",
+   "8DAI.cif",
+   "8DAI.pdb",
+   "9KZ4.cif"
+  ],
+  "murcko": "[N+]=c1ccc2c(-c3cccc(C(=O)NCCOc4ccc(Cc5cncnc5)cc4)c3)c3ccccc3oc-2c1",
+  "complete": true
+ },
+ {
+  "target": "ecoli_dhfr",
+  "pdb": "3QYL",
+  "inh": "7ME",
+  "inh_counts": [
+   13,
+   13
+  ],
+  "inh_expected": 13,
+  "inh_minocc": 0.5,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.62,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "3DAU.cif",
+   "3DAU.pdb",
+   "3QYL.cif",
+   "3QYL.pdb",
+   "3QYO.cif",
+   "3QYO.pdb",
+   "6XG5.cif",
+   "6XG5.pdb",
+   "8DAI.cif",
+   "8DAI.pdb",
+   "9KZ4.cif"
+  ],
+  "murcko": "c1ncc2c(n1)CCCC2",
+  "complete": true
+ },
+ {
+  "target": "ecoli_dhfr",
+  "pdb": "6XG5",
+  "inh": "TOP",
+  "inh_counts": [
+   21
+  ],
+  "inh_expected": 21,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.49,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "3DAU.cif",
+   "3DAU.pdb",
+   "3QYL.cif",
+   "3QYL.pdb",
+   "3QYO.cif",
+   "3QYO.pdb",
+   "6XG5.cif",
+   "6XG5.pdb",
+   "8DAI.cif",
+   "8DAI.pdb",
+   "9KZ4.cif"
+  ],
+  "murcko": "c1ccc(Cc2cncnc2)cc1",
+  "complete": true
+ },
+ {
+  "target": "ecoli_dhfr",
+  "pdb": "3QYO",
+  "inh": "Q24",
+  "inh_counts": [
+   12
+  ],
+  "inh_expected": 12,
+  "inh_minocc": 1.0,
+  "cof": "NDP",
+  "cof_counts": [
+   48
+  ],
+  "cof_expected": 48,
+  "cof_minocc": 1.0,
+  "min_dist": 3.63,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "3DAU.cif",
+   "3DAU.pdb",
+   "3QYL.cif",
+   "3QYL.pdb",
+   "3QYO.cif",
+   "3QYO.pdb",
+   "6XG5.cif",
+   "6XG5.pdb",
+   "8DAI.cif",
+   "8DAI.pdb",
+   "9KZ4.cif"
+  ],
+  "murcko": "c1ccc2ncncc2c1",
+  "complete": true
+ },
+ {
+  "target": "human_ido1",
+  "pdb": "9F5R",
+  "inh": "A1H93",
+  "inh_counts": [
+   29
+  ],
+  "inh_expected": 29,
+  "inh_minocc": 1.0,
+  "cof": "HEM",
+  "cof_counts": [
+   43
+  ],
+  "cof_expected": 43,
+  "cof_minocc": 1.0,
+  "min_dist": 2.02,
+  "covale_links": [],
+  "metal_links_inh": 2,
+  "files": [
+   "5WHR.cif",
+   "5WHR.pdb",
+   "7E0T.cif",
+   "7E0T.pdb",
+   "8U5I.cif",
+   "8U5I.pdb",
+   "9ESC.cif",
+   "9EW0.cif",
+   "9F5R.cif"
+  ],
+  "murcko": "c1ccc(-n2cc(Cc3c(C4CC4)ncc4cncn34)nn2)cc1",
+  "complete": true
+ },
+ {
+  "target": "human_ido1",
+  "pdb": "9EW0",
+  "inh": "A1H6U",
+  "inh_counts": [
+   17
+  ],
+  "inh_expected": 17,
+  "inh_minocc": 1.0,
+  "cof": "HEM",
+  "cof_counts": [
+   43
+  ],
+  "cof_expected": 43,
+  "cof_minocc": 1.0,
+  "min_dist": 2.12,
+  "covale_links": [],
+  "metal_links_inh": 2,
+  "files": [
+   "5WHR.cif",
+   "5WHR.pdb",
+   "7E0T.cif",
+   "7E0T.pdb",
+   "8U5I.cif",
+   "8U5I.pdb",
+   "9ESC.cif",
+   "9EW0.cif",
+   "9F5R.cif"
+  ],
+  "murcko": "c1cc(CC2CCCCC2)n2cncc2c1",
+  "complete": true
+ },
+ {
+  "target": "human_ido1",
+  "pdb": "9ESC",
+  "inh": "A1H6R",
+  "inh_counts": [
+   21
+  ],
+  "inh_expected": 21,
+  "inh_minocc": 1.0,
+  "cof": "HEM",
+  "cof_counts": [
+   43
+  ],
+  "cof_expected": 43,
+  "cof_minocc": 1.0,
+  "min_dist": 2.04,
+  "covale_links": [],
+  "metal_links_inh": 2,
+  "files": [
+   "5WHR.cif",
+   "5WHR.pdb",
+   "7E0T.cif",
+   "7E0T.pdb",
+   "8U5I.cif",
+   "8U5I.pdb",
+   "9ESC.cif",
+   "9EW0.cif",
+   "9F5R.cif"
+  ],
+  "murcko": "C1CCC(CC2=C(C3CCCC3)SC3CNCN23)CC1",
+  "complete": true
+ },
+ {
+  "target": "human_ido1",
+  "pdb": "7E0T",
+  "inh": "HU9",
+  "inh_counts": [
+   19
+  ],
+  "inh_expected": 19,
+  "inh_minocc": 1.0,
+  "cof": "HEM",
+  "cof_counts": [
+   43
+  ],
+  "cof_expected": 43,
+  "cof_minocc": 1.0,
+  "min_dist": 1.97,
+  "covale_links": [],
+  "metal_links_inh": 2,
+  "files": [
+   "5WHR.cif",
+   "5WHR.pdb",
+   "7E0T.cif",
+   "7E0T.pdb",
+   "8U5I.cif",
+   "8U5I.pdb",
+   "9ESC.cif",
+   "9EW0.cif",
+   "9F5R.cif"
+  ],
+  "murcko": "c1cc(NCC2CCCCC2)c2cn[nH]c2c1",
+  "complete": true
+ },
+ {
+  "target": "human_ido1",
+  "pdb": "8U5I",
+  "inh": "W2Z",
+  "inh_counts": [
+   28
+  ],
+  "inh_expected": 28,
+  "inh_minocc": 1.0,
+  "cof": "HEM",
+  "cof_counts": [
+   43
+  ],
+  "cof_expected": 43,
+  "cof_minocc": 1.0,
+  "min_dist": 2.09,
+  "covale_links": [],
+  "metal_links_inh": 2,
+  "files": [
+   "5WHR.cif",
+   "5WHR.pdb",
+   "7E0T.cif",
+   "7E0T.pdb",
+   "8U5I.cif",
+   "8U5I.pdb",
+   "9ESC.cif",
+   "9EW0.cif",
+   "9F5R.cif"
+  ],
+  "murcko": "c1ccc2c(c1)-c1cncn1C2C1CCC2(CCNCC2)C1",
+  "complete": true
+ },
+ {
+  "target": "human_ido1",
+  "pdb": "5WHR",
+  "inh": "AOJ",
+  "inh_counts": [
+   17
+  ],
+  "inh_expected": 17,
+  "inh_minocc": 1.0,
+  "cof": "HEM",
+  "cof_counts": [
+   43
+  ],
+  "cof_expected": 43,
+  "cof_minocc": 1.0,
+  "min_dist": 2.92,
+  "covale_links": [],
+  "metal_links_inh": 0,
+  "files": [
+   "5WHR.cif",
+   "5WHR.pdb",
+   "7E0T.cif",
+   "7E0T.pdb",
+   "8U5I.cif",
+   "8U5I.pdb",
+   "9ESC.cif",
+   "9EW0.cif",
+   "9F5R.cif"
+  ],
+  "murcko": "O=C1CC(c2c[nH]c3ccccc23)C(=O)N1",
+  "complete": true
+ }
+]

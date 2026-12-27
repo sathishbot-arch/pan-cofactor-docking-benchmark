@@ -1,0 +1,6 @@
+{
+ "mtb_inha": {"pdb_id": "4D0S", "reason": "lowest seed-42 R+ top-1 RMSD among structures with R+ top-1 RMSD <= 2.0 A: 0.317 A (resolution 1.64 A); 8OTM was next at 0.604 A"},
+ "human_dhfr": {"pdb_id": "3GHW", "reason": "lowest seed-42 R+ top-1 RMSD among structures with R+ top-1 RMSD <= 2.0 A: 0.767 A (resolution 1.24 A); 1U72 was next at 0.813 A"},
+ "ecoli_dhfr": {"pdb_id": "3QYO", "reason": "lowest seed-42 R+ top-1 RMSD among structures with R+ top-1 RMSD <= 2.0 A: 0.331 A (resolution 2.09 A); 3QYL was nearly tied at 0.342 A with better resolution (1.79 A)"},
+ "human_ido1": {"pdb_id": "7E0T", "reason": "best Fe-coordinating R+ winner: seed-42 R+ top-1 RMSD 1.306 A (resolution 2.14 A); 8U5I 1.398 A; 5WHR (0.620 A) excluded because it is the non-Fe-coordinating heme control"}
+}

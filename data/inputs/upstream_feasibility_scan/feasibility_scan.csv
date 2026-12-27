@@ -1,0 +1,10 @@
+target,cofactor_ccd,chembl_id,pdb_xray_le_2_5,pdb_cofactor_bound_requested_ccd,pdb_cofactor_or_adduct_bound,pdb_holo_plus_any_ligand,pdb_holo_plus_inhibitor,biochem_records_B,biochem_unique_compounds,biochem_compounds_exact,biochem_compounds_right_censored_only,biochem_right_censored_records,biochem_right_censored_records_pct,paired_endpoint,paired_compounds,paired_compounds_exact,paired_compounds_right_censored_only,paired_right_censored_records,paired_right_censored_records_pct
+M. tuberculosis InhA,NAD/NAI,CHEMBL1849,108,82,90,68,68,541,410,358,50,52,9.6,MIC,150,127,22,452,15.2
+E. coli DHFR,NDP/NAP,CHEMBL1809,153,108,108,99,26,815,578,521,49,55,6.7,MIC,109,97,10,50,19.2
+M. tuberculosis DHFR,NDP/NAP,CHEMBL6065,59,53,54,52,51,52,48,42,6,6,11.5,MIC,15,15,0,191,12.1
+Human IDH1 (incl. R132 mutants),NDP/NAP,CHEMBL2007625,40,32,32,27,19,13789,5159,4297,336,1044,7.6,"cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",98,68,29,86,19.9
+Human DHFR,NDP/NAP,CHEMBL202,87,70,70,69,66,1766,1279,1121,153,169,9.6,"cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",350,318,24,296,4.8
+Human ALDH1A1,NAD/NAI,CHEMBL3577,19,7,8,7,7,498,336,312,24,33,6.6,"cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",32,26,5,15,3.6
+Human LSD1/KDM1A,FAD,CHEMBL6136,14,5,9,5,5,10575,5623,3957,425,507,4.8,"cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",580,511,57,533,4.6
+Human PRMT5,SAM/SAH/SFG,CHEMBL1795116,51,10,10,7,7,1661,1534,1064,329,347,20.9,"cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",299,225,24,68,5.6
+Human IDO1,HEM,CHEMBL4685,48,35,35,31,25,6849,4516,3678,530,783,11.4,"cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",256,178,52,416,8.0
