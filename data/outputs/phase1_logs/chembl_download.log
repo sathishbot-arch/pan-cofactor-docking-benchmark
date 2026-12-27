@@ -1,0 +1,14 @@
+{'activities': 24527044, 'chembl_db_version': 'ChEMBL_37', 'chembl_release_date': '2026-05-01', 'compound_records': 3824604, 'disinct_compounds': 2921148, 'publications': 101100, 'status': 'UP', 'targets': 18552}
+mtb_inha bio records 541 parents 410 4
+mtb_inha MIC records 5607 10
+mtb_inha targets 142 molecules 410 11
+human_dhfr bio records 2009 parents 1279 21
+human_dhfr functional records 8392 27
+human_dhfr targets 890 molecules 1279 31
+ecoli_dhfr bio records 824 parents 578 35
+ecoli_dhfr MIC records 1790 38
+ecoli_dhfr targets 89 molecules 578 39
+human_ido1 bio records 6849 parents 4516 50
+human_ido1 functional records 6304 58
+human_ido1 targets 950 molecules 4516 69
+done 70

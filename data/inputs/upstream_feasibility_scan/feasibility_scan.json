@@ -1,0 +1,8927 @@
+{
+ "generated_local": "2026-12-25 12:42:57 CST",
+ "chembl_status": {
+  "activities": 24527044,
+  "chembl_db_version": "ChEMBL_37",
+  "chembl_release_date": "2026-05-01",
+  "compound_records": 3824604,
+  "disinct_compounds": 2921148,
+  "publications": 101100,
+  "status": "UP",
+  "targets": 18552
+ },
+ "targets": {
+  "Mtb_InhA": {
+   "label": "M. tuberculosis InhA",
+   "uniprot": "P9WGR1",
+   "cofactor_ccd": [
+    "NAD",
+    "NAI"
+   ],
+   "chembl_id": "CHEMBL1849",
+   "class": "bacterial",
+   "pdb": {
+    "xray_le_2_5": 108,
+    "cofactor_bound": 82,
+    "cofactor_or_adduct_bound": 90,
+    "cofactor_plus_any_ligand": 68,
+    "cofactor_plus_inhibitor": 68,
+    "adduct_bound": 9,
+    "cofactor_ccd_counts": {
+     "NAD": 75,
+     "NAI": 7,
+     "EAD": 1,
+     "ZID": 5,
+     "P1H": 1,
+     "DG1": 1,
+     "9JJ": 1
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "1ENY",
+      "28IO",
+      "28IP",
+      "28IQ",
+      "28IR",
+      "28IS",
+      "28IT",
+      "28IV",
+      "28IW",
+      "28IX",
+      "28LL",
+      "28LM",
+      "2AQ8",
+      "2AQH",
+      "2AQI",
+      "2AQK",
+      "2B35",
+      "2NSD",
+      "2X22",
+      "2X23",
+      "3FNE",
+      "3FNF",
+      "3FNG",
+      "3OEW",
+      "3OEY",
+      "3OF2",
+      "4BGI",
+      "4BII",
+      "4BQP",
+      "4BQR",
+      "4COD",
+      "4D0S",
+      "4DQU",
+      "4DRE",
+      "4DTI",
+      "4OHU",
+      "4OIM",
+      "4OXK",
+      "4OXN",
+      "4OXY",
+      "4OYR",
+      "4QXM",
+      "4TRN",
+      "4TRO",
+      "4TZK",
+      "4TZT",
+      "4U0J",
+      "4U0K",
+      "4UVD",
+      "4UVE",
+      "4UVG",
+      "4UVH",
+      "4UVI",
+      "5COQ",
+      "5CP8",
+      "5CPB",
+      "5G0S",
+      "5G0T",
+      "5G0U",
+      "5G0V",
+      "5G0W",
+      "5MTR",
+      "5OIC",
+      "5OIF",
+      "5OIM",
+      "5OIP",
+      "5OIR",
+      "5OIS",
+      "5UGU",
+      "6EP8",
+      "6R9W",
+      "6SQ5",
+      "6SQ7",
+      "6SQ9",
+      "6SQB",
+      "6SQD",
+      "6SQL",
+      "6YUU",
+      "7E48",
+      "8OTL",
+      "8OTM",
+      "8OTN"
+     ],
+     "cofactor_or_adduct_bound": [
+      "1ENY",
+      "28IO",
+      "28IP",
+      "28IQ",
+      "28IR",
+      "28IS",
+      "28IT",
+      "28IV",
+      "28IW",
+      "28IX",
+      "28LL",
+      "28LM",
+      "2AQ8",
+      "2AQH",
+      "2AQI",
+      "2AQK",
+      "2B35",
+      "2H9I",
+      "2IDZ",
+      "2IE0",
+      "2IEB",
+      "2NSD",
+      "2NTJ",
+      "2NV6",
+      "2PR2",
+      "2X22",
+      "2X23",
+      "3FNE",
+      "3FNF",
+      "3FNG",
+      "3OEW",
+      "3OEY",
+      "3OF2",
+      "4BGI",
+      "4BII",
+      "4BQP",
+      "4BQR",
+      "4COD",
+      "4D0S",
+      "4DQU",
+      "4DRE",
+      "4DTI",
+      "4OHU",
+      "4OIM",
+      "4OXK",
+      "4OXN",
+      "4OXY",
+      "4OYR",
+      "4QXM",
+      "4TRN",
+      "4TRO",
+      "4TZK",
+      "4TZT",
+      "4U0J",
+      "4U0K",
+      "4UVD",
+      "4UVE",
+      "4UVG",
+      "4UVH",
+      "4UVI",
+      "5COQ",
+      "5CP8",
+      "5CPB",
+      "5G0S",
+      "5G0T",
+      "5G0U",
+      "5G0V",
+      "5G0W",
+      "5MTR",
+      "5OIC",
+      "5OIF",
+      "5OIM",
+      "5OIP",
+      "5OIR",
+      "5OIS",
+      "5UGU",
+      "5VRM",
+      "6EP8",
+      "6R9W",
+      "6SQ5",
+      "6SQ7",
+      "6SQ9",
+      "6SQB",
+      "6SQD",
+      "6SQL",
+      "6YUU",
+      "7E48",
+      "8OTL",
+      "8OTM",
+      "8OTN"
+     ],
+     "cofactor_plus_any_ligand": [
+      "28IO",
+      "28IP",
+      "28IQ",
+      "28IR",
+      "28IS",
+      "28IT",
+      "28IV",
+      "28IW",
+      "28IX",
+      "28LL",
+      "28LM",
+      "2AQ8",
+      "2B35",
+      "2NSD",
+      "2X22",
+      "2X23",
+      "3FNE",
+      "3FNF",
+      "3FNG",
+      "4BGI",
+      "4BII",
+      "4BQP",
+      "4BQR",
+      "4COD",
+      "4D0S",
+      "4OHU",
+      "4OIM",
+      "4OXK",
+      "4OXN",
+      "4OXY",
+      "4OYR",
+      "4QXM",
+      "4TZK",
+      "4TZT",
+      "4U0J",
+      "4U0K",
+      "4UVD",
+      "4UVE",
+      "4UVG",
+      "4UVH",
+      "4UVI",
+      "5COQ",
+      "5CP8",
+      "5G0S",
+      "5G0T",
+      "5G0U",
+      "5G0V",
+      "5G0W",
+      "5MTR",
+      "5OIC",
+      "5OIF",
+      "5OIM",
+      "5OIP",
+      "5OIR",
+      "5OIS",
+      "5UGU",
+      "6R9W",
+      "6SQ5",
+      "6SQ7",
+      "6SQ9",
+      "6SQB",
+      "6SQD",
+      "6SQL",
+      "6YUU",
+      "7E48",
+      "8OTL",
+      "8OTM",
+      "8OTN"
+     ],
+     "cofactor_plus_inhibitor": [
+      "28IO",
+      "28IP",
+      "28IQ",
+      "28IR",
+      "28IS",
+      "28IT",
+      "28IV",
+      "28IW",
+      "28IX",
+      "28LL",
+      "28LM",
+      "2AQ8",
+      "2B35",
+      "2NSD",
+      "2X22",
+      "2X23",
+      "3FNE",
+      "3FNF",
+      "3FNG",
+      "4BGI",
+      "4BII",
+      "4BQP",
+      "4BQR",
+      "4COD",
+      "4D0S",
+      "4OHU",
+      "4OIM",
+      "4OXK",
+      "4OXN",
+      "4OXY",
+      "4OYR",
+      "4QXM",
+      "4TZK",
+      "4TZT",
+      "4U0J",
+      "4U0K",
+      "4UVD",
+      "4UVE",
+      "4UVG",
+      "4UVH",
+      "4UVI",
+      "5COQ",
+      "5CP8",
+      "5G0S",
+      "5G0T",
+      "5G0U",
+      "5G0V",
+      "5G0W",
+      "5MTR",
+      "5OIC",
+      "5OIF",
+      "5OIM",
+      "5OIP",
+      "5OIR",
+      "5OIS",
+      "5UGU",
+      "6R9W",
+      "6SQ5",
+      "6SQ7",
+      "6SQ9",
+      "6SQB",
+      "6SQD",
+      "6SQL",
+      "6YUU",
+      "7E48",
+      "8OTL",
+      "8OTM",
+      "8OTN"
+     ],
+     "adduct_bound": [
+      "2H9I",
+      "2IDZ",
+      "2IE0",
+      "2IEB",
+      "2NTJ",
+      "2NV6",
+      "2PR2",
+      "4TRO",
+      "5VRM"
+     ]
+    },
+    "per_entry": {
+     "1ENY": {
+      "ligands": [
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "28IO": {
+      "ligands": [
+       "A1JY9",
+       "ACT",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JY9"
+      ]
+     },
+     "28IP": {
+      "ligands": [
+       "A1JY8",
+       "DMS",
+       "GOL",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JY8"
+      ]
+     },
+     "28IQ": {
+      "ligands": [
+       "A1JY8",
+       "DMS",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JY8"
+      ]
+     },
+     "28IR": {
+      "ligands": [
+       "A1JZB",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JZB"
+      ]
+     },
+     "28IS": {
+      "ligands": [
+       "A1JY7",
+       "ACT",
+       "DMS",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JY7"
+      ]
+     },
+     "28IT": {
+      "ligands": [
+       "A1JZA",
+       "NAD",
+       "PIN"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JZA"
+      ]
+     },
+     "28IV": {
+      "ligands": [
+       "A1JY6",
+       "NAD",
+       "PIN"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JY6"
+      ]
+     },
+     "28IW": {
+      "ligands": [
+       "A1JY4",
+       "CL",
+       "NA",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JY4"
+      ]
+     },
+     "28IX": {
+      "ligands": [
+       "A1JY5",
+       "NA",
+       "NAD",
+       "PEG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JY5"
+      ]
+     },
+     "28LL": {
+      "ligands": [
+       "A1JZT",
+       "NA",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JZT"
+      ]
+     },
+     "28LM": {
+      "ligands": [
+       "A1JZS",
+       "ACT",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1JZS"
+      ]
+     },
+     "2AQ8": {
+      "ligands": [
+       "LYS",
+       "NAI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LYS"
+      ]
+     },
+     "2AQH": {
+      "ligands": [
+       "NAI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2AQI": {
+      "ligands": [
+       "NAI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2AQK": {
+      "ligands": [
+       "NAI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2B35": {
+      "ligands": [
+       "NAD",
+       "TCL"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TCL"
+      ]
+     },
+     "2H9I": {
+      "ligands": [
+       "EAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2IDZ": {
+      "ligands": [
+       "ZID"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2IE0": {
+      "ligands": [
+       "ZID"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2IED": {
+      "ligands": [],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "2NSD": {
+      "ligands": [
+       "4PI",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "4PI"
+      ]
+     },
+     "2NTJ": {
+      "ligands": [
+       "P1H"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2NV6": {
+      "ligands": [
+       "ZID"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2PR2": {
+      "ligands": [
+       "DG1"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2X22": {
+      "ligands": [
+       "DMS",
+       "NAD",
+       "TCU"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TCU"
+      ]
+     },
+     "2X23": {
+      "ligands": [
+       "DMS",
+       "NAD",
+       "TCU"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TCU"
+      ]
+     },
+     "3FNE": {
+      "ligands": [
+       "8PC",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "8PC"
+      ]
+     },
+     "3FNF": {
+      "ligands": [
+       "JPM",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "JPM"
+      ]
+     },
+     "3FNG": {
+      "ligands": [
+       "JPL",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "JPL"
+      ]
+     },
+     "3OEW": {
+      "ligands": [
+       "MPD",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "3OEY": {
+      "ligands": [
+       "MPD",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "3OF2": {
+      "ligands": [
+       "MPD",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4BGE": {
+      "ligands": [
+       "PYW"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "PYW"
+      ]
+     },
+     "4BGI": {
+      "ligands": [
+       "I4I",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "I4I"
+      ]
+     },
+     "4BII": {
+      "ligands": [
+       "NAD",
+       "PYW"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "PYW"
+      ]
+     },
+     "4BQP": {
+      "ligands": [
+       "NA",
+       "NAD",
+       "VMY"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VMY"
+      ]
+     },
+     "4BQR": {
+      "ligands": [
+       "IBH",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "IBH"
+      ]
+     },
+     "4COD": {
+      "ligands": [
+       "KV1",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "KV1"
+      ]
+     },
+     "4D0S": {
+      "ligands": [
+       "9G4",
+       "MG",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9G4"
+      ]
+     },
+     "4DQU": {
+      "ligands": [
+       "NAI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4DRE": {
+      "ligands": [
+       "NAI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4DTI": {
+      "ligands": [
+       "NAI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4OHU": {
+      "ligands": [
+       "2TK",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "2TK"
+      ]
+     },
+     "4OIM": {
+      "ligands": [
+       "ACT",
+       "JUS",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "JUS"
+      ]
+     },
+     "4OXK": {
+      "ligands": [
+       "1S5",
+       "2NV",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "1S5"
+      ]
+     },
+     "4OXN": {
+      "ligands": [
+       "1S5",
+       "2NV",
+       "CL",
+       "EPE",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "1S5"
+      ]
+     },
+     "4OXY": {
+      "ligands": [
+       "1TN",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "1TN"
+      ]
+     },
+     "4OYR": {
+      "ligands": [
+       "1US",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "1US"
+      ]
+     },
+     "4QXM": {
+      "ligands": [
+       "713",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "713"
+      ]
+     },
+     "4TRM": {
+      "ligands": [
+       "MES"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4TRN": {
+      "ligands": [
+       "DMS",
+       "MPD",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4TRO": {
+      "ligands": [
+       "DMS",
+       "EPE",
+       "NA",
+       "NAD",
+       "ZID"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4TZK": {
+      "ligands": [
+       "641",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "641"
+      ]
+     },
+     "4TZT": {
+      "ligands": [
+       "468",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "468"
+      ]
+     },
+     "4U0J": {
+      "ligands": [
+       "566",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "566"
+      ]
+     },
+     "4U0K": {
+      "ligands": [
+       "744",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "744"
+      ]
+     },
+     "4UVD": {
+      "ligands": [
+       "HRW",
+       "MG",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HRW"
+      ]
+     },
+     "4UVG": {
+      "ligands": [
+       "1PE",
+       "A0C",
+       "MG",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A0C"
+      ]
+     },
+     "4UVH": {
+      "ligands": [
+       "ACT",
+       "NAD",
+       "UUD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "UUD"
+      ]
+     },
+     "5COQ": {
+      "ligands": [
+       "NA",
+       "NAD",
+       "TCU"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TCU"
+      ]
+     },
+     "5CP8": {
+      "ligands": [
+       "EPE",
+       "ETE",
+       "NAD",
+       "TCU"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TCU"
+      ]
+     },
+     "5CPB": {
+      "ligands": [
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5G0S": {
+      "ligands": [
+       "EEH",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "EEH"
+      ]
+     },
+     "5G0T": {
+      "ligands": [
+       "NAD",
+       "S72"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "S72"
+      ]
+     },
+     "5G0U": {
+      "ligands": [
+       "9CV",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9CV"
+      ]
+     },
+     "5G0V": {
+      "ligands": [
+       "JDD",
+       "MG",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "JDD"
+      ]
+     },
+     "5G0W": {
+      "ligands": [
+       "9NU",
+       "MG",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9NU"
+      ]
+     },
+     "5MTR": {
+      "ligands": [
+       "CL",
+       "NAD",
+       "XT0"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "XT0"
+      ]
+     },
+     "5OIC": {
+      "ligands": [
+       "9VQ",
+       "ETX",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9VQ"
+      ]
+     },
+     "5OIF": {
+      "ligands": [
+       "9W5",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9W5"
+      ]
+     },
+     "5OIR": {
+      "ligands": [
+       "9W8",
+       "ETX",
+       "NAD",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9W8"
+      ]
+     },
+     "5OIS": {
+      "ligands": [
+       "9WK",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9WK"
+      ]
+     },
+     "5UGU": {
+      "ligands": [
+       "NAD",
+       "XTV"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "XTV"
+      ]
+     },
+     "5VRM": {
+      "ligands": [
+       "9JJ"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6EP8": {
+      "ligands": [
+       "GOL",
+       "MPD",
+       "NA",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6GH4": {
+      "ligands": [
+       "SO4",
+       "ZN"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "ZN"
+      ]
+     },
+     "6R9W": {
+      "ligands": [
+       "JVZ",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "JVZ"
+      ]
+     },
+     "6SQ5": {
+      "ligands": [
+       "LRW",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LRW"
+      ]
+     },
+     "6SQ7": {
+      "ligands": [
+       "9FN",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9FN"
+      ]
+     },
+     "6SQ9": {
+      "ligands": [
+       "BZJ",
+       "EPE",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "BZJ"
+      ]
+     },
+     "6SQB": {
+      "ligands": [
+       "EPE",
+       "LSQ",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LSQ"
+      ]
+     },
+     "6SQD": {
+      "ligands": [
+       "LT8",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LT8"
+      ]
+     },
+     "6SQL": {
+      "ligands": [
+       "LTK",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LTK"
+      ]
+     },
+     "6YUU": {
+      "ligands": [
+       "CL",
+       "F9T",
+       "NA",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "F9T"
+      ]
+     },
+     "6ZKW": {
+      "ligands": [],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6ZKX": {
+      "ligands": [
+       "EDO"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6ZKZ": {
+      "ligands": [
+       "EDO"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "7E48": {
+      "ligands": [
+       "3NP",
+       "GOL",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "3NP"
+      ]
+     },
+     "8OTL": {
+      "ligands": [
+       "ACT",
+       "EDO",
+       "NAD",
+       "VZE"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VZE"
+      ]
+     },
+     "8OTM": {
+      "ligands": [
+       "ACT",
+       "EDO",
+       "NA",
+       "NAD",
+       "VZI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VZI"
+      ]
+     },
+     "8OTN": {
+      "ligands": [
+       "NAD",
+       "VZR"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VZR"
+      ]
+     },
+     "8QFY": {
+      "ligands": [
+       "ACT"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "9RJG": {
+      "ligands": [
+       "PGE",
+       "PYW"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "PYW"
+      ]
+     },
+     "9RJH": {
+      "ligands": [
+       "A1JGW"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JGW"
+      ]
+     },
+     "9RJI": {
+      "ligands": [
+       "A1JG1"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JG1"
+      ]
+     },
+     "9RJJ": {
+      "ligands": [
+       "A1JG0"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JG0"
+      ]
+     },
+     "9RJK": {
+      "ligands": [
+       "A1JG3",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JG3"
+      ]
+     },
+     "9RJL": {
+      "ligands": [
+       "A1JGY"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JGY"
+      ]
+     },
+     "9RJM": {
+      "ligands": [
+       "A1JGX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JGX"
+      ]
+     },
+     "9RJN": {
+      "ligands": [
+       "A1JGZ"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JGZ"
+      ]
+     },
+     "9RJP": {
+      "ligands": [
+       "A1JG2"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JG2"
+      ]
+     },
+     "6GH1": {
+      "ligands": [
+       "SO4",
+       "ZN"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "ZN"
+      ]
+     },
+     "5OIP": {
+      "ligands": [
+       "9WE",
+       "NAD",
+       "PO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9WE"
+      ]
+     },
+     "5OIM": {
+      "ligands": [
+       "9VZ",
+       "ETX",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9VZ"
+      ]
+     },
+     "4UVI": {
+      "ligands": [
+       "KXU",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "KXU"
+      ]
+     },
+     "4UVE": {
+      "ligands": [
+       "KI5",
+       "MG",
+       "NAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "KI5"
+      ]
+     },
+     "2IEB": {
+      "ligands": [
+       "ZID"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 541,
+    "records_binding_assay_B": 541,
+    "records_excluded_non_B_or_null_value": 0,
+    "assay_type_counts_downloaded": {
+     "B": 541
+    },
+    "unique_compounds_parent": 410,
+    "compounds_with_exact_value": 358,
+    "compounds_with_any_right_censored_record": 51,
+    "compounds_right_censored_only": 50,
+    "right_censored_records": 52,
+    "right_censored_records_pct": 9.6,
+    "relation_counts": {
+     "=": 487,
+     ">": 52,
+     "<": 2
+    },
+    "standard_type_counts": {
+     "IC50": 456,
+     "Ki": 85
+    },
+    "records_flagged_potential_duplicate": 19,
+    "validity_comments": {
+     "None": 516,
+     "Outside typical range": 25
+    }
+   },
+   "paired": {
+    "endpoint": "MIC",
+    "organism_match": "Mycobacterium tuberculosis (incl. H37Rv)",
+    "mic_records_any_organism": 5607,
+    "mic_records_matching_organism": 2968,
+    "mic_records_matching_exact_organism_name": 2968,
+    "paired_compounds": 150,
+    "paired_compounds_with_exact_MIC": 127,
+    "paired_compounds_right_censored_MIC_only": 22,
+    "paired_compounds_with_any_right_censored_MIC": 33,
+    "paired_compounds_also_exact_biochem": 141,
+    "right_censored_MIC_records": 452,
+    "right_censored_MIC_records_pct": 15.2,
+    "MIC_relation_counts": {
+     "=": 2425,
+     ">": 402,
+     "<": 40,
+     "None": 35,
+     "<=": 16,
+     ">=": 50
+    },
+    "MIC_units": {
+     "nM": 1302,
+     "ug.mL-1": 1639,
+     "None": 26,
+     "mg": 1
+    },
+    "MIC_targets": {
+     "CHEMBL1849": {
+      "target_type": "SINGLE PROTEIN",
+      "pref_name": "Enoyl-[acyl-carrier-protein] reductase [NADH]",
+      "organism": "Mycobacterium tuberculosis"
+     },
+     "CHEMBL360": {
+      "target_type": "ORGANISM",
+      "pref_name": "Mycobacterium tuberculosis",
+      "organism": "Mycobacterium tuberculosis"
+     }
+    },
+    "organism_counts_all_MIC": {
+     "Mycobacterium tuberculosis": 2968,
+     "Staphylococcus aureus": 469,
+     "Pseudomonas aeruginosa": 129,
+     "Klebsiella pneumoniae": 77,
+     "Bacillus cereus": 8,
+     "Staphylococcus saprophyticus": 3,
+     "Escherichia coli": 275,
+     "Homo sapiens": 10,
+     "Streptococcus pyogenes": 9,
+     "Streptococcus pneumoniae": 17,
+     "Moraxella catarrhalis": 2,
+     "Haemophilus influenzae": 15,
+     "Enterococcus faecalis": 55,
+     "Enterococcus faecium": 22,
+     "Staphylococcus epidermidis": 62,
+     "Proteus vulgaris": 6,
+     "Neisseria gonorrhoeae": 1,
+     "Mus musculus": 2,
+     "Mycobacterium kansasii": 194,
+     "Mycobacterium marinum": 24,
+     "Mycobacterium scrofulaceum": 8,
+     "Mycobacterium xenopi": 8,
+     "Mycobacterium gordonae": 7,
+     "Mycolicibacterium fortuitum": 61,
+     "Mycolicibacterium flavescens": 3,
+     "Mycolicibacterium phlei": 13,
+     "Mycolicibacterium smegmatis": 181,
+     "Mycobacterium avium": 118,
+     "Bacillus subtilis": 50,
+     "Mycobacterium intracellulare": 28,
+     "Salmonella enterica subsp. enterica serovar Paratyphi A": 3,
+     "Salmonella enterica subsp. enterica serovar Typhimurium": 9,
+     "Klebsiella aerogenes": 6,
+     "Mycobacterium tuberculosis variant bovis BCG": 26,
+     "Mycolicibacterium aurum": 8,
+     "Cryptococcus neoformans": 4,
+     "Candida albicans": 17,
+     "Acinetobacter baumannii": 116,
+     "Mycobacterium ulcerans": 17,
+     "Plasmodium falciparum": 3,
+     "Bacteroides fragilis": 3,
+     "Bacteroides thetaiotaomicron": 2,
+     "Mycobacterium tuberculosis variant microti": 2,
+     "Mycolicibacterium vaccae": 2,
+     "Dialister micraerophilus": 1,
+     "Dialister pneumosintes": 1,
+     "Dialister propionicifaciens": 1,
+     "Dialister invisus": 1,
+     "Enterococcus avium": 1,
+     "Chlorocebus sabaeus": 4,
+     "None": 60,
+     "Mycobacteroides chelonae": 26,
+     "Salmonella enterica": 3,
+     "Streptomyces albus": 13,
+     "Streptomyces lydicus": 1,
+     "Mycobacteroides abscessus": 19,
+     "Mycobacterium tuberculosis variant bovis": 22,
+     "Clostridioides difficile": 188,
+     "Pasteurella multocida": 5,
+     "Acinetobacter pittii": 1,
+     "Bacillus pumilus": 1,
+     "Enterobacter cloacae": 12,
+     "Neisseria meningitidis": 36,
+     "Chlamydia trachomatis": 11,
+     "Chlamydia suis": 2,
+     "Chlamydia muridarum": 5,
+     "Chlamydia caviae": 1,
+     "Klebsiella oxytoca": 3,
+     "Citrobacter freundii": 3,
+     "Serratia marcescens": 3,
+     "Proteus mirabilis": 22,
+     "Mycolicibacterium diernhoferi": 2,
+     "Morganella morganii": 4,
+     "Bacillus spizizenii": 3,
+     "Micrococcus luteus": 1,
+     "Mycobacterium szulgai": 2,
+     "Clostridium perfringens": 1,
+     "Salmonella enterica subsp. enterica serovar Paratyphi B": 1,
+     "Salmonella enterica subsp. enterica serovar Abony": 2,
+     "Trichophyton rubrum": 1,
+     "Priestia megaterium": 1,
+     "Xanthomonas campestris": 1,
+     "Shigella dysenteriae": 1,
+     "Mycobacterium avium complex sp.": 2,
+     "Bacillus anthracis": 3,
+     "Streptococcus agalactiae": 3,
+     "Listeria monocytogenes": 2,
+     "Stenotrophomonas maltophilia": 1,
+     "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)": 2,
+     "Providencia alcalifaciens": 2,
+     "Shigella sonnei": 2,
+     "Yersinia pseudotuberculosis": 2,
+     "Vibrio cholerae": 2,
+     "Brucella anthropi": 2,
+     "Listeria ivanovii": 2,
+     "Actinomyces naeslundii": 1,
+     "Helicobacter pylori": 17,
+     "Fannyhessea vaginae": 1,
+     "Campylobacter gracilis": 1,
+     "Bacteroides uniformis": 1,
+     "Phocaeicola vulgatus": 2,
+     "Bacteroides ovatus": 1,
+     "Bifidobacterium breve": 1,
+     "Bifidobacterium longum": 1,
+     "Clostridium sporogenes": 1,
+     "Fusobacterium nucleatum": 3,
+     "Gardnerella vaginalis": 2,
+     "Mobiluncus curtisii subsp. curtisii": 1,
+     "Peptococcus niger": 1,
+     "Peptoniphilus asaccharolyticus": 1,
+     "Peptostreptococcus sp.": 1,
+     "Peptostreptococcus anaerobius": 1,
+     "Porphyromonas asaccharolytica": 1,
+     "Prevotella bivia": 3,
+     "Prevotella disiens": 2,
+     "Prevotella intermedia": 2,
+     "Treponema denticola": 1,
+     "Veillonella parvula": 1,
+     "Edwardsiella tarda": 2,
+     "Edwardsiella ictaluri": 1,
+     "Streptococcus mutans": 2,
+     "Actinomyces viscosus": 1,
+     "Streptococcus sanguinis": 1,
+     "Porphyromonas gingivalis": 1,
+     "Klebsiella sp.": 1,
+     "Shigella sp.": 1,
+     "Arthrobacter sp.": 1,
+     "Mycobacterium avium subsp. paratuberculosis": 1,
+     "Mycolicibacter terrae": 5,
+     "Salmonella enterica subsp. enterica serovar Enteritidis": 1,
+     "Streptococcus viridans": 1,
+     "Staphylococcus haemolyticus": 1,
+     "Hafnia alvei": 1,
+     "Atlantibacter hermannii": 1,
+     "Cronobacter sakazakii": 1,
+     "Aeromonas hydrophila": 1,
+     "Candida tropicalis": 1,
+     "Mycobacterium parascrofulaceum": 1
+    }
+   }
+  },
+  "Ecoli_DHFR": {
+   "label": "E. coli DHFR",
+   "uniprot": "P0ABQ4",
+   "cofactor_ccd": [
+    "NDP",
+    "NAP"
+   ],
+   "chembl_id": "CHEMBL1809",
+   "class": "bacterial",
+   "pdb": {
+    "xray_le_2_5": 153,
+    "cofactor_bound": 108,
+    "cofactor_or_adduct_bound": 108,
+    "cofactor_plus_any_ligand": 99,
+    "cofactor_plus_inhibitor": 26,
+    "adduct_bound": 0,
+    "cofactor_ccd_counts": {
+     "NAP": 94,
+     "NDP": 14
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "1DRH",
+      "1RA1",
+      "1RA2",
+      "1RA3",
+      "1RA9",
+      "1RB2",
+      "1RB3",
+      "1RC4",
+      "1RH3",
+      "1RX1",
+      "1RX2",
+      "1RX3",
+      "1RX4",
+      "1RX6",
+      "1RX9",
+      "2ANQ",
+      "3DAU",
+      "3KFY",
+      "3QL3",
+      "3QYL",
+      "3QYO",
+      "3R33",
+      "45PC",
+      "4GH8",
+      "4KJJ",
+      "4KJK",
+      "4KJL",
+      "4NX6",
+      "4NX7",
+      "4PDJ",
+      "4X5F",
+      "4X5G",
+      "4X5H",
+      "4X5I",
+      "4X5J",
+      "5CC9",
+      "5CCC",
+      "5SSS",
+      "5SST",
+      "5SSU",
+      "5SSV",
+      "5SSW",
+      "5UIH",
+      "5UII",
+      "5UIO",
+      "5UIP",
+      "5W3Q",
+      "5Z6F",
+      "5Z6J",
+      "5Z6K",
+      "5Z6L",
+      "5Z6M",
+      "6CYV",
+      "6DFR",
+      "6RUL",
+      "6RUM",
+      "6XG4",
+      "6XG5",
+      "7D3Z",
+      "7D49",
+      "7D4L",
+      "7D4X",
+      "7D6G",
+      "7DFR",
+      "7FPL",
+      "7FPM",
+      "7FPN",
+      "7FPO",
+      "7FPP",
+      "7FPQ",
+      "7FPR",
+      "7FPS",
+      "7FPT",
+      "7FPU",
+      "7FPV",
+      "7FPW",
+      "7FPX",
+      "7FPY",
+      "7FPZ",
+      "7FQ0",
+      "7FQ1",
+      "7FQ2",
+      "7FQ3",
+      "7FQ4",
+      "7FQ5",
+      "7FQ6",
+      "7FQ7",
+      "7FQ8",
+      "7FQ9",
+      "7FQA",
+      "7FQB",
+      "7FQC",
+      "7FQD",
+      "7FQE",
+      "7FQF",
+      "7FQG",
+      "7LVC",
+      "8DAI",
+      "8G4Z",
+      "8G50",
+      "8UW0",
+      "8VZ4",
+      "9KZ4",
+      "9PWK",
+      "9PWM",
+      "9PXC",
+      "9PXD",
+      "9ZHM"
+     ],
+     "cofactor_or_adduct_bound": [
+      "1DRH",
+      "1RA1",
+      "1RA2",
+      "1RA3",
+      "1RA9",
+      "1RB2",
+      "1RB3",
+      "1RC4",
+      "1RH3",
+      "1RX1",
+      "1RX2",
+      "1RX3",
+      "1RX4",
+      "1RX6",
+      "1RX9",
+      "2ANQ",
+      "3DAU",
+      "3KFY",
+      "3QL3",
+      "3QYL",
+      "3QYO",
+      "3R33",
+      "45PC",
+      "4GH8",
+      "4KJJ",
+      "4KJK",
+      "4KJL",
+      "4NX6",
+      "4NX7",
+      "4PDJ",
+      "4X5F",
+      "4X5G",
+      "4X5H",
+      "4X5I",
+      "4X5J",
+      "5CC9",
+      "5CCC",
+      "5SSS",
+      "5SST",
+      "5SSU",
+      "5SSV",
+      "5SSW",
+      "5UIH",
+      "5UII",
+      "5UIO",
+      "5UIP",
+      "5W3Q",
+      "5Z6F",
+      "5Z6J",
+      "5Z6K",
+      "5Z6L",
+      "5Z6M",
+      "6CYV",
+      "6DFR",
+      "6RUL",
+      "6RUM",
+      "6XG4",
+      "6XG5",
+      "7D3Z",
+      "7D49",
+      "7D4L",
+      "7D4X",
+      "7D6G",
+      "7DFR",
+      "7FPL",
+      "7FPM",
+      "7FPN",
+      "7FPO",
+      "7FPP",
+      "7FPQ",
+      "7FPR",
+      "7FPS",
+      "7FPT",
+      "7FPU",
+      "7FPV",
+      "7FPW",
+      "7FPX",
+      "7FPY",
+      "7FPZ",
+      "7FQ0",
+      "7FQ1",
+      "7FQ2",
+      "7FQ3",
+      "7FQ4",
+      "7FQ5",
+      "7FQ6",
+      "7FQ7",
+      "7FQ8",
+      "7FQ9",
+      "7FQA",
+      "7FQB",
+      "7FQC",
+      "7FQD",
+      "7FQE",
+      "7FQF",
+      "7FQG",
+      "7LVC",
+      "8DAI",
+      "8G4Z",
+      "8G50",
+      "8UW0",
+      "8VZ4",
+      "9KZ4",
+      "9PWK",
+      "9PWM",
+      "9PXC",
+      "9PXD",
+      "9ZHM"
+     ],
+     "cofactor_plus_any_ligand": [
+      "1RA2",
+      "1RA3",
+      "1RB2",
+      "1RB3",
+      "1RC4",
+      "1RH3",
+      "1RX2",
+      "1RX3",
+      "1RX4",
+      "1RX6",
+      "2ANQ",
+      "3DAU",
+      "3KFY",
+      "3QL3",
+      "3QYL",
+      "3QYO",
+      "3R33",
+      "45PC",
+      "4GH8",
+      "4KJJ",
+      "4KJK",
+      "4KJL",
+      "4NX6",
+      "4NX7",
+      "4PDJ",
+      "4X5F",
+      "4X5G",
+      "4X5H",
+      "4X5I",
+      "4X5J",
+      "5CC9",
+      "5CCC",
+      "5SSS",
+      "5SST",
+      "5SSU",
+      "5SSV",
+      "5SSW",
+      "5UIH",
+      "5UII",
+      "5UIO",
+      "5UIP",
+      "5Z6F",
+      "5Z6J",
+      "5Z6K",
+      "5Z6L",
+      "5Z6M",
+      "6CYV",
+      "6RUL",
+      "6RUM",
+      "6XG4",
+      "6XG5",
+      "7D3Z",
+      "7D49",
+      "7D4L",
+      "7D4X",
+      "7D6G",
+      "7DFR",
+      "7FPL",
+      "7FPM",
+      "7FPN",
+      "7FPO",
+      "7FPP",
+      "7FPQ",
+      "7FPR",
+      "7FPS",
+      "7FPT",
+      "7FPU",
+      "7FPV",
+      "7FPW",
+      "7FPX",
+      "7FPY",
+      "7FPZ",
+      "7FQ0",
+      "7FQ1",
+      "7FQ2",
+      "7FQ3",
+      "7FQ4",
+      "7FQ5",
+      "7FQ6",
+      "7FQ7",
+      "7FQ8",
+      "7FQ9",
+      "7FQA",
+      "7FQB",
+      "7FQC",
+      "7FQD",
+      "7FQE",
+      "7FQF",
+      "7FQG",
+      "7LVC",
+      "8DAI",
+      "8G4Z",
+      "8G50",
+      "8UW0",
+      "9KZ4",
+      "9PWK",
+      "9PWM",
+      "9PXD",
+      "9ZHM"
+     ],
+     "cofactor_plus_inhibitor": [
+      "1RA3",
+      "1RB3",
+      "1RC4",
+      "1RH3",
+      "1RX3",
+      "1RX4",
+      "1RX6",
+      "2ANQ",
+      "3DAU",
+      "3KFY",
+      "3QYL",
+      "3QYO",
+      "3R33",
+      "4GH8",
+      "5CC9",
+      "5CCC",
+      "5UIH",
+      "5UII",
+      "5UIO",
+      "5UIP",
+      "6RUL",
+      "6RUM",
+      "6XG4",
+      "6XG5",
+      "8DAI",
+      "9KZ4"
+     ],
+     "adduct_bound": []
+    },
+    "per_entry": {
+     "1DDR": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX",
+       "URE"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DDS": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DHI": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DHJ": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DRA": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DRB": {
+      "ligands": [
+       "CA",
+       "CL",
+       "EOH",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DRH": {
+      "ligands": [
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1DYH": {
+      "ligands": [
+       "CA",
+       "CL",
+       "DZF"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "DZF"
+      ]
+     },
+     "1DYI": {
+      "ligands": [
+       "CA",
+       "CL",
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "1JOL": {
+      "ligands": [
+       "CA",
+       "CL",
+       "FFO"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "FFO"
+      ]
+     },
+     "1JOM": {
+      "ligands": [
+       "CA",
+       "CL",
+       "EOH",
+       "FFO"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "FFO"
+      ]
+     },
+     "1RA1": {
+      "ligands": [
+       "CA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1RA3": {
+      "ligands": [
+       "BME",
+       "MTX",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1RA8": {
+      "ligands": [
+       "ATR",
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "1RA9": {
+      "ligands": [
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1RB2": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1RB3": {
+      "ligands": [
+       "MTX",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1RC4": {
+      "ligands": [
+       "DDF",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DDF"
+      ]
+     },
+     "1RF7": {
+      "ligands": [
+       "CL",
+       "DHF",
+       "MN"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "1RG7": {
+      "ligands": [
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1RH3": {
+      "ligands": [
+       "MTX",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1RX1": {
+      "ligands": [
+       "CA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1RX2": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1RX3": {
+      "ligands": [
+       "BME",
+       "MN",
+       "MTX",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1RX4": {
+      "ligands": [
+       "BME",
+       "DDF",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DDF"
+      ]
+     },
+     "1RX5": {
+      "ligands": [
+       "DDF"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "DDF"
+      ]
+     },
+     "1RX6": {
+      "ligands": [
+       "BME",
+       "DDF",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DDF"
+      ]
+     },
+     "1RX7": {
+      "ligands": [
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "1RX9": {
+      "ligands": [
+       "BME",
+       "CA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1TDR": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX",
+       "TE"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "2ANQ": {
+      "ligands": [
+       "C1A",
+       "MN",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "C1A"
+      ]
+     },
+     "2D0K": {
+      "ligands": [
+       "CL",
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "2DRC": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "3DAU": {
+      "ligands": [
+       "MTX",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "3DRC": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "3K74": {
+      "ligands": [],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "3KFY": {
+      "ligands": [
+       "CA",
+       "JZM",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "JZM"
+      ]
+     },
+     "3OCH": {
+      "ligands": [
+       "2MX",
+       "CL",
+       "MN"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "2MX"
+      ]
+     },
+     "3QL3": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "3QYL": {
+      "ligands": [
+       "7ME",
+       "CA",
+       "CL",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "7ME"
+      ]
+     },
+     "3QYO": {
+      "ligands": [
+       "CA",
+       "NDP",
+       "Q24"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "Q24"
+      ]
+     },
+     "3R33": {
+      "ligands": [
+       "6ME",
+       "CA",
+       "CL",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "6ME"
+      ]
+     },
+     "45PC": {
+      "ligands": [
+       "CL",
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4DFR": {
+      "ligands": [
+       "CA",
+       "CL",
+       "MTX"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "4EIG": {
+      "ligands": [],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4EIZ": {
+      "ligands": [],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4EJ1": {
+      "ligands": [
+       "FOL",
+       "PO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4I13": {
+      "ligands": [
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4KJJ": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4KJK": {
+      "ligands": [
+       "CA",
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4KJL": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4NX6": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4NX7": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4PDJ": {
+      "ligands": [
+       "DHF",
+       "MN",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4X5F": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4X5H": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4X5I": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4X5J": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5CC9": {
+      "ligands": [
+       "DDF",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DDF"
+      ]
+     },
+     "5CCC": {
+      "ligands": [
+       "DDF",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DDF"
+      ]
+     },
+     "5DFR": {
+      "ligands": [
+       "CL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "5E8Q": {
+      "ligands": [
+       "CA",
+       "CL",
+       "FOL",
+       "IPA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "5EAJ": {
+      "ligands": [
+       "CA",
+       "CL",
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "5SSS": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5SST": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5SSU": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5SSV": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5SSW": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5UII": {
+      "ligands": [
+       "BFR",
+       "CA",
+       "NA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "BFR"
+      ]
+     },
+     "5UIO": {
+      "ligands": [
+       "8DM",
+       "BME",
+       "FMT",
+       "LG3",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "8DM",
+       "LG3"
+      ]
+     },
+     "5UIP": {
+      "ligands": [
+       "8DM",
+       "LG3",
+       "NA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "8DM",
+       "LG3"
+      ]
+     },
+     "5UJX": {
+      "ligands": [
+       "CA",
+       "CL",
+       "FOL",
+       "IPA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "5W3Q": {
+      "ligands": [
+       "CA",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5Z6F": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5Z6J": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5Z6K": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5Z6L": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5Z6M": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6CQA": {
+      "ligands": [
+       "PQD",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "PQD"
+      ]
+     },
+     "6CW7": {
+      "ligands": [
+       "CL",
+       "MG",
+       "THG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6CXK": {
+      "ligands": [
+       "CL",
+       "DHF",
+       "MG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6CYV": {
+      "ligands": [
+       "DHF",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6DFR": {
+      "ligands": [
+       "CA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6MR9": {
+      "ligands": [
+       "CL",
+       "MG",
+       "THG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6MT8": {
+      "ligands": [
+       "CL",
+       "DHF",
+       "MG",
+       "THG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6MTH": {
+      "ligands": [
+       "CL",
+       "DHF",
+       "MG",
+       "THG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6RUL": {
+      "ligands": [
+       "NDP",
+       "PGE",
+       "TOP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "6RUM": {
+      "ligands": [
+       "CL",
+       "NDP",
+       "PEG",
+       "PG4",
+       "TOP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "6XG4": {
+      "ligands": [
+       "CL",
+       "GOL",
+       "NDP",
+       "TOP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "6XG5": {
+      "ligands": [
+       "CL",
+       "GOL",
+       "NDP",
+       "TOP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "7D3Z": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7D49": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7D4X": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7D6G": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPL": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPM": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPN": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPO": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPP": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPQ": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPR": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPS": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPT": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPU": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPV": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPW": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPX": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPY": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FPZ": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ0": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ1": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ2": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ3": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ4": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ5": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ6": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ7": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ8": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQ9": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQA": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQB": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQC": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQE": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQF": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7FQG": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7LVC": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7NAE": {
+      "ligands": [
+       "SO4",
+       "TOP"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "7REB": {
+      "ligands": [
+       "560",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "560"
+      ]
+     },
+     "8DAI": {
+      "ligands": [
+       "MN",
+       "NAP",
+       "R6F"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "R6F"
+      ]
+     },
+     "8G4Z": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "8G50": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "8UCX": {
+      "ligands": [
+       "FOL",
+       "MN"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "8UW0": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "8VZ4": {
+      "ligands": [
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "9DAQ": {
+      "ligands": [
+       "A1A3E"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1A3E"
+      ]
+     },
+     "9KZ4": {
+      "ligands": [
+       "A1EHX",
+       "MG",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1EHX"
+      ]
+     },
+     "9NJO": {
+      "ligands": [
+       "MN"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "9PWK": {
+      "ligands": [
+       "CA",
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "9PWM": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "9DAR": {
+      "ligands": [
+       "1CY",
+       "FLC"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "1CY"
+      ]
+     },
+     "7MQP": {
+      "ligands": [
+       "SO4",
+       "ZM4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "ZM4"
+      ]
+     },
+     "7FQD": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7DFR": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7D4L": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5UIH": {
+      "ligands": [
+       "8CV",
+       "BME",
+       "EDO",
+       "NA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "8CV"
+      ]
+     },
+     "4X5G": {
+      "ligands": [
+       "BME",
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4I1N": {
+      "ligands": [
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4GH8": {
+      "ligands": [
+       "CA",
+       "MTX",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1RA2": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "1DYJ": {
+      "ligands": [
+       "CA",
+       "CL",
+       "DDF"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "DDF"
+      ]
+     },
+     "9PXD": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "9ZHM": {
+      "ligands": [
+       "FOL",
+       "MN",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "9PXC": {
+      "ligands": [
+       "CA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 824,
+    "records_binding_assay_B": 815,
+    "records_excluded_non_B_or_null_value": 9,
+    "assay_type_counts_downloaded": {
+     "B": 824
+    },
+    "unique_compounds_parent": 578,
+    "compounds_with_exact_value": 521,
+    "compounds_with_any_right_censored_record": 53,
+    "compounds_right_censored_only": 49,
+    "right_censored_records": 55,
+    "right_censored_records_pct": 6.7,
+    "relation_counts": {
+     "=": 749,
+     ">": 55,
+     "<": 4,
+     "~": 7
+    },
+    "standard_type_counts": {
+     "Ki": 266,
+     "IC50": 549
+    },
+    "records_flagged_potential_duplicate": 78,
+    "validity_comments": {
+     "None": 727,
+     "Outside typical range": 83,
+     "Potential transcription error": 5
+    }
+   },
+   "paired": {
+    "endpoint": "MIC",
+    "organism_match": "Escherichia coli (incl. strain names)",
+    "mic_records_any_organism": 1790,
+    "mic_records_matching_organism": 261,
+    "mic_records_matching_exact_organism_name": 261,
+    "paired_compounds": 109,
+    "paired_compounds_with_exact_MIC": 97,
+    "paired_compounds_right_censored_MIC_only": 10,
+    "paired_compounds_with_any_right_censored_MIC": 20,
+    "paired_compounds_also_exact_biochem": 105,
+    "right_censored_MIC_records": 50,
+    "right_censored_MIC_records_pct": 19.2,
+    "MIC_relation_counts": {
+     "=": 187,
+     ">": 45,
+     "<=": 20,
+     ">=": 5,
+     "<": 2,
+     "None": 2
+    },
+    "MIC_units": {
+     "None": 16,
+     "ug.mL-1": 225,
+     "nM": 20
+    },
+    "MIC_targets": {
+     "CHEMBL354": {
+      "target_type": "ORGANISM",
+      "pref_name": "Escherichia coli",
+      "organism": "Escherichia coli"
+     }
+    },
+    "organism_counts_all_MIC": {
+     "Staphylococcus aureus": 370,
+     "Escherichia coli": 261,
+     "Salmonella": 45,
+     "Proteus vulgaris": 92,
+     "Candida albicans": 30,
+     "Streptococcus pyogenes": 42,
+     "Cryptococcus neoformans": 8,
+     "Klebsiella pneumoniae": 101,
+     "Pseudomonas aeruginosa": 39,
+     "Acinetobacter baumannii": 41,
+     "Enterococcus faecium": 16,
+     "Shigella dysenteriae": 13,
+     "None": 56,
+     "Enterococcus faecalis": 52,
+     "Streptococcus sp. 'group B'": 3,
+     "Streptococcus sp. 'group A'": 3,
+     "Haemophilus influenzae": 5,
+     "Streptococcus pneumoniae": 26,
+     "Staphylococcus epidermidis": 31,
+     "Vibrio cholerae": 24,
+     "Mycolicibacterium smegmatis": 43,
+     "Shigella flexneri": 54,
+     "Serratia marcescens": 41,
+     "Klebsiella aerogenes": 65,
+     "Neisseria gonorrhoeae": 12,
+     "Salmonella enterica subsp. enterica serovar Enteritidis": 1,
+     "Pasteurella multocida": 33,
+     "Bacteroides fragilis": 15,
+     "Fusobacterium nucleatum": 15,
+     "Clostridium perfringens": 15,
+     "Clostridioides difficile": 15,
+     "Phocaeicola vulgatus": 12,
+     "Bacteroides thetaiotaomicron": 12,
+     "Mycobacterium avium": 1,
+     "Shigella sonnei": 4,
+     "Mycobacterium tuberculosis": 25,
+     "Homo sapiens": 4,
+     "Staphylococcus lugdunensis": 1,
+     "Bacillus anthracis": 3,
+     "Salmonella enterica subsp. enterica": 2,
+     "Salmonella enterica": 2,
+     "Proteus mirabilis": 30,
+     "Citrobacter freundii": 11,
+     "Edwardsiella ictaluri": 1,
+     "Plesiomonas shigelloides": 2,
+     "Vibrio parahaemolyticus": 2,
+     "Vibrio alginolyticus": 2,
+     "Vibrio fluvialis": 1,
+     "Vibrio vulnificus": 1,
+     "Vibrio sp.": 1,
+     "Campylobacter jejuni": 1,
+     "Campylobacter coli": 1,
+     "Staphylococcus": 1,
+     "Corynebacterium sp.": 1,
+     "Listeria monocytogenes": 2,
+     "Streptococcus mitis": 1,
+     "Francisella tularensis": 1,
+     "Yersinia pestis": 1,
+     "Brucella abortus": 1,
+     "Candida parapsilosis": 3,
+     "[Candida] zeylanoides": 3,
+     "Pichia kudriavzevii": 3,
+     "Candida tropicalis": 3,
+     "Cyberlindnera jadinii": 3,
+     "Nakaseomyces glabratus": 9,
+     "Salmonella enterica subsp. enterica serovar Typhimurium": 19,
+     "Pseudomonas fluorescens": 1,
+     "Bacillus subtilis": 4,
+     "Bacillus cereus": 1,
+     "Micrococcus luteus": 2,
+     "Moraxella catarrhalis": 1,
+     "Enterococcus": 3,
+     "Salmonella enterica subsp. enterica serovar Paratyphi B": 1,
+     "Edwardsiella tarda": 1,
+     "Aeromonas hydrophila": 1,
+     "Shigella boydii": 1,
+     "Providencia rettgeri": 1,
+     "Enterobacter sp.": 1,
+     "Morganella morganii": 2,
+     "Salmonella enterica subsp. enterica serovar Paratyphi A": 1,
+     "Streptococcus agalactiae": 14,
+     "Bordetella bronchiseptica": 9,
+     "Mycobacterium leprae": 1,
+     "Yersinia enterocolitica": 1,
+     "Plasmodium falciparum": 6,
+     "Chromobacterium violaceum": 1
+    }
+   }
+  },
+  "Mtb_DHFR": {
+   "label": "M. tuberculosis DHFR",
+   "uniprot": "P9WNX1",
+   "cofactor_ccd": [
+    "NDP",
+    "NAP"
+   ],
+   "chembl_id": "CHEMBL6065",
+   "class": "bacterial",
+   "pdb": {
+    "xray_le_2_5": 59,
+    "cofactor_bound": 53,
+    "cofactor_or_adduct_bound": 54,
+    "cofactor_plus_any_ligand": 52,
+    "cofactor_plus_inhibitor": 51,
+    "adduct_bound": 1,
+    "cofactor_ccd_counts": {
+     "NDP": 24,
+     "1DG": 1,
+     "NAP": 29
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "1DF7",
+      "1DG5",
+      "1DG7",
+      "1DG8",
+      "4KL9",
+      "4M2X",
+      "5JA3",
+      "5SCM",
+      "5SCN",
+      "5SCO",
+      "5SCP",
+      "5SCQ",
+      "5SCR",
+      "5SCS",
+      "5SCT",
+      "5SCU",
+      "5SCV",
+      "5SCW",
+      "5SCX",
+      "5SCY",
+      "5SCZ",
+      "5SD0",
+      "5SD1",
+      "5SD2",
+      "5SD3",
+      "5SD4",
+      "5SD5",
+      "5U26",
+      "5U27",
+      "6DDP",
+      "6DDS",
+      "6DDW",
+      "6NNC",
+      "6NND",
+      "6NNH",
+      "6NNI",
+      "6VS5",
+      "6VS6",
+      "6VS8",
+      "6VSD",
+      "6VSE",
+      "6VSF",
+      "6VSG",
+      "6VV6",
+      "6VVB",
+      "8COP",
+      "8COQ",
+      "8COW",
+      "8COX",
+      "8CQ8",
+      "8CQ9",
+      "8CQA",
+      "8VTC"
+     ],
+     "cofactor_or_adduct_bound": [
+      "1DF7",
+      "1DG5",
+      "1DG7",
+      "1DG8",
+      "2CIG",
+      "4KL9",
+      "4M2X",
+      "5JA3",
+      "5SCM",
+      "5SCN",
+      "5SCO",
+      "5SCP",
+      "5SCQ",
+      "5SCR",
+      "5SCS",
+      "5SCT",
+      "5SCU",
+      "5SCV",
+      "5SCW",
+      "5SCX",
+      "5SCY",
+      "5SCZ",
+      "5SD0",
+      "5SD1",
+      "5SD2",
+      "5SD3",
+      "5SD4",
+      "5SD5",
+      "5U26",
+      "5U27",
+      "6DDP",
+      "6DDS",
+      "6DDW",
+      "6NNC",
+      "6NND",
+      "6NNH",
+      "6NNI",
+      "6VS5",
+      "6VS6",
+      "6VS8",
+      "6VSD",
+      "6VSE",
+      "6VSF",
+      "6VSG",
+      "6VV6",
+      "6VVB",
+      "8COP",
+      "8COQ",
+      "8COW",
+      "8COX",
+      "8CQ8",
+      "8CQ9",
+      "8CQA",
+      "8VTC"
+     ],
+     "cofactor_plus_any_ligand": [
+      "1DF7",
+      "1DG5",
+      "1DG7",
+      "4KL9",
+      "4M2X",
+      "5JA3",
+      "5SCM",
+      "5SCN",
+      "5SCO",
+      "5SCP",
+      "5SCQ",
+      "5SCR",
+      "5SCS",
+      "5SCT",
+      "5SCU",
+      "5SCV",
+      "5SCW",
+      "5SCX",
+      "5SCY",
+      "5SCZ",
+      "5SD0",
+      "5SD1",
+      "5SD2",
+      "5SD3",
+      "5SD4",
+      "5SD5",
+      "5U26",
+      "5U27",
+      "6DDP",
+      "6DDS",
+      "6DDW",
+      "6NNC",
+      "6NND",
+      "6NNH",
+      "6NNI",
+      "6VS5",
+      "6VS6",
+      "6VS8",
+      "6VSD",
+      "6VSE",
+      "6VSF",
+      "6VSG",
+      "6VV6",
+      "6VVB",
+      "8COP",
+      "8COQ",
+      "8COW",
+      "8COX",
+      "8CQ8",
+      "8CQ9",
+      "8CQA",
+      "8VTC"
+     ],
+     "cofactor_plus_inhibitor": [
+      "1DF7",
+      "1DG5",
+      "1DG7",
+      "4KL9",
+      "4M2X",
+      "5JA3",
+      "5SCM",
+      "5SCN",
+      "5SCO",
+      "5SCP",
+      "5SCQ",
+      "5SCR",
+      "5SCS",
+      "5SCT",
+      "5SCU",
+      "5SCV",
+      "5SCW",
+      "5SCX",
+      "5SCY",
+      "5SCZ",
+      "5SD0",
+      "5SD1",
+      "5SD2",
+      "5SD3",
+      "5SD4",
+      "5SD5",
+      "5U26",
+      "5U27",
+      "6DDP",
+      "6DDS",
+      "6DDW",
+      "6NNC",
+      "6NNH",
+      "6NNI",
+      "6VS5",
+      "6VS6",
+      "6VS8",
+      "6VSD",
+      "6VSE",
+      "6VSF",
+      "6VSG",
+      "6VV6",
+      "6VVB",
+      "8COP",
+      "8COQ",
+      "8COW",
+      "8COX",
+      "8CQ8",
+      "8CQ9",
+      "8CQA",
+      "8VTC"
+     ],
+     "adduct_bound": [
+      "2CIG"
+     ]
+    },
+    "per_entry": {
+     "1DF7": {
+      "ligands": [
+       "GOL",
+       "MTX",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DG5": {
+      "ligands": [
+       "GOL",
+       "NDP",
+       "TOP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "1DG7": {
+      "ligands": [
+       "GOL",
+       "NDP",
+       "WRB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "WRB"
+      ]
+     },
+     "1DG8": {
+      "ligands": [
+       "GOL",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2CIG": {
+      "ligands": [
+       "1DG",
+       "GOL",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4KL9": {
+      "ligands": [
+       "NDP",
+       "P33"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "P33"
+      ]
+     },
+     "4KLX": {
+      "ligands": [
+       "ATR",
+       "ETE"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4KM0": {
+      "ligands": [
+       "ATR",
+       "CP6"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "CP6"
+      ]
+     },
+     "4KM2": {
+      "ligands": [
+       "ATR",
+       "TOP"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "4KNE": {
+      "ligands": [
+       "1CY",
+       "ATR"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "1CY"
+      ]
+     },
+     "4M2X": {
+      "ligands": [
+       "ACT",
+       "NDP",
+       "PO4",
+       "TMQ"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TMQ"
+      ]
+     },
+     "5JA3": {
+      "ligands": [
+       "NDP",
+       "U06"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "U06"
+      ]
+     },
+     "5SCM": {
+      "ligands": [
+       "EDO",
+       "GHU",
+       "IOD",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GHU"
+      ]
+     },
+     "5SCN": {
+      "ligands": [
+       "GUU",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GUU"
+      ]
+     },
+     "5SCO": {
+      "ligands": [
+       "BR",
+       "GQO",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GQO"
+      ]
+     },
+     "5SCP": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "GWL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GWL"
+      ]
+     },
+     "5SCR": {
+      "ligands": [
+       "GXJ",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GXJ"
+      ]
+     },
+     "5SCS": {
+      "ligands": [
+       "GYI",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GYI"
+      ]
+     },
+     "5SCT": {
+      "ligands": [
+       "H03",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "H03"
+      ]
+     },
+     "5SCU": {
+      "ligands": [
+       "H0I",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "H0I"
+      ]
+     },
+     "5SCV": {
+      "ligands": [
+       "CL",
+       "H4U",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "H4U"
+      ]
+     },
+     "5SCW": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "H6O",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "H6O"
+      ]
+     },
+     "5SCX": {
+      "ligands": [
+       "EDO",
+       "HJI",
+       "NA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HJI"
+      ]
+     },
+     "5SCY": {
+      "ligands": [
+       "EDO",
+       "HEI",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HEI"
+      ]
+     },
+     "5SCZ": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "FMT",
+       "HI9",
+       "NA",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HI9"
+      ]
+     },
+     "5SD0": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "FMT",
+       "HIK",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HIK"
+      ]
+     },
+     "5SD1": {
+      "ligands": [
+       "EDO",
+       "FMT",
+       "I6J",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "I6J"
+      ]
+     },
+     "5SD3": {
+      "ligands": [
+       "EDO",
+       "H9I",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "H9I"
+      ]
+     },
+     "5SD4": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "HVR",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HVR"
+      ]
+     },
+     "5SD5": {
+      "ligands": [
+       "EDO",
+       "HWI",
+       "IMD",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HWI"
+      ]
+     },
+     "5U26": {
+      "ligands": [
+       "EDO",
+       "MMV",
+       "NAP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MMV"
+      ]
+     },
+     "5U27": {
+      "ligands": [
+       "EDO",
+       "NAP",
+       "P65"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "P65"
+      ]
+     },
+     "5UJF": {
+      "ligands": [
+       "EDO",
+       "MMV",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MMV"
+      ]
+     },
+     "6DDP": {
+      "ligands": [
+       "G6Y",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "G6Y"
+      ]
+     },
+     "6DDS": {
+      "ligands": [
+       "ACT",
+       "GOL",
+       "NA",
+       "NDP",
+       "U75"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "U75"
+      ]
+     },
+     "6DDW": {
+      "ligands": [
+       "G7D",
+       "GOL",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "G7D"
+      ]
+     },
+     "6NNC": {
+      "ligands": [
+       "CO",
+       "LYA",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LYA"
+      ]
+     },
+     "6NND": {
+      "ligands": [
+       "CO",
+       "DHF",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6NNH": {
+      "ligands": [
+       "1CY",
+       "CO",
+       "GOL",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "1CY"
+      ]
+     },
+     "6NNI": {
+      "ligands": [
+       "CO",
+       "CP6",
+       "MES",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "CP6"
+      ]
+     },
+     "6VS5": {
+      "ligands": [
+       "9FH",
+       "CO",
+       "NDP",
+       "PO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9FH"
+      ]
+     },
+     "6VS8": {
+      "ligands": [
+       "CO",
+       "NAP",
+       "PO4",
+       "RJY",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "RJY"
+      ]
+     },
+     "6VSD": {
+      "ligands": [
+       "CO",
+       "JBB",
+       "NAP",
+       "PO4",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "JBB"
+      ]
+     },
+     "6VSE": {
+      "ligands": [
+       "4RG",
+       "CO",
+       "NAP",
+       "PO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "4RG"
+      ]
+     },
+     "6VSF": {
+      "ligands": [
+       "CO",
+       "GOL",
+       "NAP",
+       "PO4",
+       "RKY"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "RKY"
+      ]
+     },
+     "6VSG": {
+      "ligands": [
+       "CO",
+       "GOL",
+       "NAP",
+       "X0V"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "X0V"
+      ]
+     },
+     "6VV6": {
+      "ligands": [
+       "CO",
+       "NAP",
+       "RPJ",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "RPJ"
+      ]
+     },
+     "6VVB": {
+      "ligands": [
+       "NAP",
+       "P33",
+       "RQ4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "P33",
+       "RQ4"
+      ]
+     },
+     "8COP": {
+      "ligands": [
+       "CO",
+       "NDP",
+       "PO4",
+       "VCI"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VCI"
+      ]
+     },
+     "8COQ": {
+      "ligands": [
+       "CO",
+       "NDP",
+       "SO4",
+       "VDT"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VDT"
+      ]
+     },
+     "8COW": {
+      "ligands": [
+       "CO",
+       "NDP",
+       "SO4",
+       "VB0"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VB0"
+      ]
+     },
+     "8COX": {
+      "ligands": [
+       "CO",
+       "NDP",
+       "PO4",
+       "VBJ"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VBJ"
+      ]
+     },
+     "8CQ8": {
+      "ligands": [
+       "CO",
+       "MES",
+       "NDP",
+       "SO4",
+       "VFF"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VFF"
+      ]
+     },
+     "8CQ9": {
+      "ligands": [
+       "CO",
+       "MES",
+       "NDP",
+       "SO4",
+       "VFU"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VFU"
+      ]
+     },
+     "8CQA": {
+      "ligands": [
+       "CO",
+       "MES",
+       "NDP",
+       "SO4",
+       "VF6"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VF6"
+      ]
+     },
+     "8VTC": {
+      "ligands": [
+       "CL",
+       "NDP",
+       "TOP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "6VS6": {
+      "ligands": [
+       "CO",
+       "NDP",
+       "PO4",
+       "RKV"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "RKV"
+      ]
+     },
+     "5SD2": {
+      "ligands": [
+       "EDO",
+       "HJI",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HJI"
+      ]
+     },
+     "5SCQ": {
+      "ligands": [
+       "GXC",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GXC"
+      ]
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 52,
+    "records_binding_assay_B": 52,
+    "records_excluded_non_B_or_null_value": 0,
+    "assay_type_counts_downloaded": {
+     "B": 52
+    },
+    "unique_compounds_parent": 48,
+    "compounds_with_exact_value": 42,
+    "compounds_with_any_right_censored_record": 6,
+    "compounds_right_censored_only": 6,
+    "right_censored_records": 6,
+    "right_censored_records_pct": 11.5,
+    "relation_counts": {
+     "=": 46,
+     ">": 5,
+     ">=": 1
+    },
+    "standard_type_counts": {
+     "Ki": 1,
+     "IC50": 51
+    },
+    "records_flagged_potential_duplicate": 1,
+    "validity_comments": {
+     "None": 40,
+     "Outside typical range": 12
+    }
+   },
+   "paired": {
+    "endpoint": "MIC",
+    "organism_match": "Mycobacterium tuberculosis (incl. H37Rv)",
+    "mic_records_any_organism": 2883,
+    "mic_records_matching_organism": 1573,
+    "mic_records_matching_exact_organism_name": 1573,
+    "paired_compounds": 15,
+    "paired_compounds_with_exact_MIC": 15,
+    "paired_compounds_right_censored_MIC_only": 0,
+    "paired_compounds_with_any_right_censored_MIC": 2,
+    "paired_compounds_also_exact_biochem": 14,
+    "right_censored_MIC_records": 191,
+    "right_censored_MIC_records_pct": 12.1,
+    "MIC_relation_counts": {
+     "None": 16,
+     "<": 19,
+     "=": 1342,
+     ">": 173,
+     "<=": 5,
+     ">=": 18
+    },
+    "MIC_units": {
+     "ug.mL-1": 893,
+     "nM": 671,
+     "None": 9
+    },
+    "MIC_targets": {
+     "CHEMBL1849": {
+      "target_type": "SINGLE PROTEIN",
+      "pref_name": "Enoyl-[acyl-carrier-protein] reductase [NADH]",
+      "organism": "Mycobacterium tuberculosis"
+     },
+     "CHEMBL360": {
+      "target_type": "ORGANISM",
+      "pref_name": "Mycobacterium tuberculosis",
+      "organism": "Mycobacterium tuberculosis"
+     }
+    },
+    "organism_counts_all_MIC": {
+     "Staphylococcus aureus": 224,
+     "Vibrio cholerae": 5,
+     "Mycolicibacterium smegmatis": 115,
+     "Salmonella": 3,
+     "Shigella flexneri": 4,
+     "Escherichia coli": 151,
+     "Serratia marcescens": 3,
+     "Klebsiella pneumoniae": 32,
+     "Klebsiella aerogenes": 6,
+     "Proteus vulgaris": 11,
+     "Neisseria gonorrhoeae": 1,
+     "Mycobacterium avium": 94,
+     "Mycobacterium tuberculosis": 1573,
+     "Mycobacterium marinum": 11,
+     "Mycobacterium gordonae": 4,
+     "Salmonella enterica subsp. enterica serovar Enteritidis": 1,
+     "None": 27,
+     "Shigella dysenteriae": 2,
+     "Streptococcus pyogenes": 3,
+     "Pasteurella multocida": 6,
+     "Bacteroides fragilis": 1,
+     "Fusobacterium nucleatum": 1,
+     "Clostridium perfringens": 1,
+     "Clostridioides difficile": 1,
+     "Phocaeicola vulgatus": 1,
+     "Bacteroides thetaiotaomicron": 1,
+     "Mycobacterium intracellulare": 16,
+     "Mycobacterium kansasii": 177,
+     "Enterococcus faecalis": 30,
+     "Pseudomonas aeruginosa": 31,
+     "Shigella sonnei": 4,
+     "Candida albicans": 15,
+     "Homo sapiens": 5,
+     "Staphylococcus lugdunensis": 1,
+     "Salmonella enterica subsp. enterica serovar Typhimurium": 6,
+     "Staphylococcus epidermidis": 26,
+     "Bacillus subtilis": 9,
+     "Listeria monocytogenes": 3,
+     "Streptococcus pneumoniae": 17,
+     "Mycobacterium tuberculosis variant bovis BCG": 7,
+     "Mycolicibacterium aurum": 4,
+     "Mycolicibacterium fortuitum": 28,
+     "Mycolicibacterium phlei": 6,
+     "Plasmodium falciparum": 1,
+     "Mycobacterium tuberculosis variant microti": 1,
+     "Mycolicibacterium vaccae": 1,
+     "Bacillus anthracis": 3,
+     "Salmonella enterica subsp. enterica": 2,
+     "Chlorocebus sabaeus": 2,
+     "Micrococcus luteus": 3,
+     "Proteus mirabilis": 23,
+     "Pichia kudriavzevii": 4,
+     "Clavispora lusitaniae": 1,
+     "Candida tropicalis": 5,
+     "Mycobacteroides chelonae": 14,
+     "Salmonella enterica": 2,
+     "Mycobacterium xenopi": 4,
+     "Mycobacterium ulcerans": 6,
+     "Mycobacterium tuberculosis variant bovis": 11,
+     "Citrobacter freundii": 2,
+     "Edwardsiella ictaluri": 1,
+     "Plesiomonas shigelloides": 2,
+     "Vibrio parahaemolyticus": 2,
+     "Vibrio alginolyticus": 2,
+     "Vibrio fluvialis": 1,
+     "Vibrio vulnificus": 1,
+     "Vibrio sp.": 1,
+     "Campylobacter jejuni": 1,
+     "Campylobacter coli": 1,
+     "Enterococcus faecium": 13,
+     "Streptococcus sp. 'group B'": 2,
+     "Streptococcus sp. 'group A'": 2,
+     "Staphylococcus": 1,
+     "Corynebacterium sp.": 1,
+     "Streptococcus mitis": 1,
+     "Haemophilus influenzae": 4,
+     "Francisella tularensis": 1,
+     "Yersinia pestis": 1,
+     "Brucella abortus": 1,
+     "Acinetobacter baumannii": 21,
+     "Mycolicibacterium diernhoferi": 1,
+     "Morganella morganii": 3,
+     "Candida parapsilosis": 3,
+     "[Candida] zeylanoides": 3,
+     "Cyberlindnera jadinii": 3,
+     "Nakaseomyces glabratus": 6,
+     "Pseudomonas fluorescens": 1,
+     "Bacillus cereus": 1,
+     "Klebsiella sp.": 1,
+     "Shigella sp.": 1,
+     "Arthrobacter sp.": 1,
+     "Mycobacterium scrofulaceum": 3,
+     "Mycobacterium szulgai": 1,
+     "Mycobacterium avium subsp. paratuberculosis": 1,
+     "Mycolicibacter terrae": 5,
+     "Mycobacteroides abscessus": 13,
+     "Mycobacterium avium complex sp.": 1,
+     "Streptococcus mutans": 1,
+     "Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM14847 / LMG 12228 / 1C / PRS 101 / PAO1)": 6,
+     "Bacillus spizizenii": 1,
+     "Cryptococcus neoformans": 3,
+     "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)": 1,
+     "Moraxella catarrhalis": 1,
+     "Yersinia enterocolitica": 1,
+     "Mycobacterium parascrofulaceum": 1,
+     "Enterococcus": 1,
+     "Salmonella enterica subsp. enterica serovar Paratyphi B": 1,
+     "Edwardsiella tarda": 1,
+     "Aeromonas hydrophila": 1,
+     "Shigella boydii": 1,
+     "Providencia rettgeri": 1,
+     "Enterobacter sp.": 1,
+     "Salmonella enterica subsp. enterica serovar Paratyphi A": 1
+    }
+   }
+  },
+  "IDH1": {
+   "label": "Human IDH1 (incl. R132 mutants)",
+   "uniprot": "O75874",
+   "cofactor_ccd": [
+    "NDP",
+    "NAP"
+   ],
+   "chembl_id": "CHEMBL2007625",
+   "class": "cancer",
+   "pdb": {
+    "xray_le_2_5": 40,
+    "cofactor_bound": 32,
+    "cofactor_or_adduct_bound": 32,
+    "cofactor_plus_any_ligand": 27,
+    "cofactor_plus_inhibitor": 19,
+    "adduct_bound": 0,
+    "cofactor_ccd_counts": {
+     "NAP": 16,
+     "NDP": 16
+    },
+    "idh1_variant_counts": {
+     "WT (R132)": 12,
+     "R132H": 12,
+     "R132H (by residue 132 = His)": 3,
+     "Y139D": 1,
+     "residue132=?": 1,
+     "residue132=V": 1,
+     "R132C": 1,
+     "R132C, S280F": 2,
+     "R132C (by residue 132 = Cys)": 1,
+     "R132Q": 6
+    },
+    "ids": {
+     "cofactor_bound": [
+      "1T0L",
+      "3INM",
+      "4KZO",
+      "4L03",
+      "4L06",
+      "4UMX",
+      "4UMY",
+      "5DE1",
+      "5SUN",
+      "5SVF",
+      "5TQH",
+      "5YFM",
+      "6B0Z",
+      "6BKZ",
+      "6BL0",
+      "6IO0",
+      "6O2Z",
+      "6PAY",
+      "6U4J",
+      "6VEI",
+      "7PJM",
+      "7PJN",
+      "8BAY",
+      "8T7N",
+      "8T7O",
+      "8VH9",
+      "8VHA",
+      "8VHB",
+      "8VHC",
+      "8VHD",
+      "9VDF",
+      "9VT7"
+     ],
+     "cofactor_or_adduct_bound": [
+      "1T0L",
+      "3INM",
+      "4KZO",
+      "4L03",
+      "4L06",
+      "4UMX",
+      "4UMY",
+      "5DE1",
+      "5SUN",
+      "5SVF",
+      "5TQH",
+      "5YFM",
+      "6B0Z",
+      "6BKZ",
+      "6BL0",
+      "6IO0",
+      "6O2Z",
+      "6PAY",
+      "6U4J",
+      "6VEI",
+      "7PJM",
+      "7PJN",
+      "8BAY",
+      "8T7N",
+      "8T7O",
+      "8VH9",
+      "8VHA",
+      "8VHB",
+      "8VHC",
+      "8VHD",
+      "9VDF",
+      "9VT7"
+     ],
+     "cofactor_plus_any_ligand": [
+      "1T0L",
+      "3INM",
+      "4KZO",
+      "4L03",
+      "4L06",
+      "4UMX",
+      "5DE1",
+      "5SUN",
+      "5SVF",
+      "5TQH",
+      "6B0Z",
+      "6BKZ",
+      "6BL0",
+      "6IO0",
+      "6O2Z",
+      "6PAY",
+      "6U4J",
+      "6VEI",
+      "7PJM",
+      "7PJN",
+      "8BAY",
+      "8T7N",
+      "8T7O",
+      "8VHA",
+      "8VHB",
+      "8VHD",
+      "9VDF"
+     ],
+     "cofactor_plus_inhibitor": [
+      "4UMX",
+      "5DE1",
+      "5SUN",
+      "5SVF",
+      "5TQH",
+      "6B0Z",
+      "6BKZ",
+      "6BL0",
+      "6IO0",
+      "6O2Z",
+      "6U4J",
+      "6VEI",
+      "7PJN",
+      "8BAY",
+      "8T7N",
+      "8T7O",
+      "8VHA",
+      "8VHB",
+      "9VDF"
+     ],
+     "adduct_bound": []
+    },
+    "per_entry": {
+     "1T0L": {
+      "ligands": [
+       "CA",
+       "ICT",
+       "NAP"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "36UJ": {
+      "ligands": [
+       "A1DLL",
+       "CL",
+       "SO4"
+      ],
+      "idh1": "R132H",
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1DLL"
+      ]
+     },
+     "3INM": {
+      "ligands": [
+       "AKG",
+       "CA",
+       "GOL",
+       "NA",
+       "NDP"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4KZO": {
+      "ligands": [
+       "AKG",
+       "CA",
+       "EDO",
+       "NAP"
+      ],
+      "idh1": "R132H (by residue 132 = His)",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4L03": {
+      "ligands": [
+       "AKG",
+       "CA",
+       "EDO",
+       "NAP"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4L06": {
+      "ligands": [
+       "AKG",
+       "CA",
+       "NAP"
+      ],
+      "idh1": "Y139D",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4UMX": {
+      "ligands": [
+       "GOL",
+       "NAP",
+       "VVS"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "VVS"
+      ]
+     },
+     "4UMY": {
+      "ligands": [
+       "GOL",
+       "NAP",
+       "SO4"
+      ],
+      "idh1": "R132H (by residue 132 = His)",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5DE1": {
+      "ligands": [
+       "59D",
+       "NAP"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "59D"
+      ]
+     },
+     "5GIR": {
+      "ligands": [
+       "EDO",
+       "SO4"
+      ],
+      "idh1": "residue132=?",
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "5SUN": {
+      "ligands": [
+       "70Q",
+       "DMS",
+       "EDO",
+       "NDP",
+       "SO4"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "70Q"
+      ]
+     },
+     "5SVF": {
+      "ligands": [
+       "70P",
+       "FLC",
+       "NDP"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "70P"
+      ]
+     },
+     "5TQH": {
+      "ligands": [
+       "7J2",
+       "FLC",
+       "NDP"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "7J2"
+      ]
+     },
+     "5YFM": {
+      "ligands": [
+       "MG",
+       "NAP"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5YFN": {
+      "ligands": [
+       "ICT",
+       "K",
+       "MG"
+      ],
+      "idh1": "residue132=V",
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6B0Z": {
+      "ligands": [
+       "C81",
+       "FLC",
+       "NDP"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "C81"
+      ]
+     },
+     "6BKX": {
+      "ligands": [
+       "CA",
+       "DWP",
+       "ICT"
+      ],
+      "idh1": "WT (R132)",
+      "holo": false,
+      "inhibitor_ligands": [
+       "DWP"
+      ]
+     },
+     "6BKY": {
+      "ligands": [
+       "K32",
+       "LMR",
+       "MG"
+      ],
+      "idh1": "WT (R132)",
+      "holo": false,
+      "inhibitor_ligands": [
+       "K32"
+      ]
+     },
+     "6BKZ": {
+      "ligands": [
+       "DWM",
+       "NAP"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": [
+       "DWM"
+      ]
+     },
+     "6BL0": {
+      "ligands": [
+       "DWJ",
+       "ICT",
+       "MG",
+       "NAP"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": [
+       "DWJ"
+      ]
+     },
+     "6BL1": {
+      "ligands": [
+       "CA",
+       "DWG",
+       "ICT"
+      ],
+      "idh1": "WT (R132)",
+      "holo": false,
+      "inhibitor_ligands": [
+       "DWG"
+      ]
+     },
+     "6BL2": {
+      "ligands": [
+       "CA",
+       "DWS",
+       "ICT"
+      ],
+      "idh1": "WT (R132)",
+      "holo": false,
+      "inhibitor_ligands": [
+       "DWS"
+      ]
+     },
+     "6IO0": {
+      "ligands": [
+       "AOU",
+       "CIT",
+       "GOL",
+       "NDP"
+      ],
+      "idh1": "R132C",
+      "holo": true,
+      "inhibitor_ligands": [
+       "AOU"
+      ]
+     },
+     "6O2Z": {
+      "ligands": [
+       "GOL",
+       "LJV",
+       "NAP"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "LJV"
+      ]
+     },
+     "6PAY": {
+      "ligands": [
+       "FMT",
+       "ICT",
+       "MG",
+       "NDP"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6U4J": {
+      "ligands": [
+       "CL",
+       "FLC",
+       "NAP",
+       "PWV"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "PWV"
+      ]
+     },
+     "6VEI": {
+      "ligands": [
+       "33O",
+       "9UO",
+       "ACT",
+       "MLA",
+       "MLT",
+       "NDP",
+       "PEG",
+       "SO4"
+      ],
+      "idh1": "R132H (by residue 132 = His)",
+      "holo": true,
+      "inhibitor_ligands": [
+       "9UO"
+      ]
+     },
+     "7PJM": {
+      "ligands": [
+       "AKG",
+       "CA",
+       "CL",
+       "GOL",
+       "NDP"
+      ],
+      "idh1": "R132C, S280F",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7PJN": {
+      "ligands": [
+       "7SU",
+       "CIT",
+       "GOL",
+       "NDP"
+      ],
+      "idh1": "R132C (by residue 132 = Cys)",
+      "holo": true,
+      "inhibitor_ligands": [
+       "7SU"
+      ]
+     },
+     "8BAY": {
+      "ligands": [
+       "CA",
+       "GOL",
+       "NDP",
+       "QD8",
+       "QDC"
+      ],
+      "idh1": "R132C, S280F",
+      "holo": true,
+      "inhibitor_ligands": [
+       "QD8",
+       "QDC"
+      ]
+     },
+     "8T7N": {
+      "ligands": [
+       "NAP",
+       "ZT3"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "ZT3"
+      ]
+     },
+     "8T7O": {
+      "ligands": [
+       "IV3",
+       "NAP"
+      ],
+      "idh1": "R132H",
+      "holo": true,
+      "inhibitor_ligands": [
+       "IV3"
+      ]
+     },
+     "8VH9": {
+      "ligands": [
+       "CIT",
+       "GOL",
+       "NDP"
+      ],
+      "idh1": "R132Q",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "8VHA": {
+      "ligands": [
+       "AKG",
+       "CA",
+       "EE1",
+       "GOL",
+       "NDP",
+       "NO3"
+      ],
+      "idh1": "R132Q",
+      "holo": true,
+      "inhibitor_ligands": [
+       "EE1"
+      ]
+     },
+     "8VHB": {
+      "ligands": [
+       "AKG",
+       "CA",
+       "CL",
+       "EE1",
+       "GOL",
+       "NDP",
+       "PEG",
+       "SCN"
+      ],
+      "idh1": "R132Q",
+      "holo": true,
+      "inhibitor_ligands": [
+       "EE1"
+      ]
+     },
+     "8VHC": {
+      "ligands": [
+       "GOL",
+       "NDP",
+       "SO4"
+      ],
+      "idh1": "R132Q",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "8VHD": {
+      "ligands": [
+       "CA",
+       "GOL",
+       "ICT",
+       "IOD",
+       "NAP"
+      ],
+      "idh1": "R132Q",
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "8VHE": {
+      "ligands": [
+       "A1AAX",
+       "CA",
+       "CL",
+       "GOL",
+       "SCN"
+      ],
+      "idh1": "R132Q",
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1AAX"
+      ]
+     },
+     "9VDF": {
+      "ligands": [
+       "A1ERX",
+       "NDP",
+       "SO4"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1ERX"
+      ]
+     },
+     "9VT7": {
+      "ligands": [
+       "NAP"
+      ],
+      "idh1": "WT (R132)",
+      "holo": true,
+      "inhibitor_ligands": []
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 13790,
+    "records_binding_assay_B": 13789,
+    "records_excluded_non_B_or_null_value": 1,
+    "assay_type_counts_downloaded": {
+     "B": 13789,
+     "A": 1
+    },
+    "unique_compounds_parent": 5159,
+    "compounds_with_exact_value": 4297,
+    "compounds_with_any_right_censored_record": 587,
+    "compounds_right_censored_only": 336,
+    "right_censored_records": 1044,
+    "right_censored_records_pct": 7.6,
+    "relation_counts": {
+     "=": 9095,
+     ">": 893,
+     "<": 3650,
+     ">=": 151
+    },
+    "standard_type_counts": {
+     "IC50": 13636,
+     "Ki": 153
+    },
+    "records_flagged_potential_duplicate": 3813,
+    "validity_comments": {
+     "None": 13782,
+     "Outside typical range": 5,
+     "Potential transcription error": 2
+    }
+   },
+   "paired": {
+    "endpoint": "cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",
+    "functional_records_IC50_GI50_EC50": 631,
+    "cell_line_records": 433,
+    "paired_compounds": 98,
+    "paired_compounds_with_exact_value": 68,
+    "paired_compounds_right_censored_only": 29,
+    "paired_compounds_with_any_right_censored": 42,
+    "paired_compounds_also_exact_biochem": 70,
+    "right_censored_cell_records": 86,
+    "right_censored_cell_records_pct": 19.9,
+    "cell_relation_counts": {
+     "None": 117,
+     ">": 86,
+     "=": 228,
+     "<": 2
+    },
+    "cell_standard_type_counts": {
+     "GI50": 123,
+     "EC50": 20,
+     "IC50": 290
+    },
+    "cell_units": {
+     "nM": 419,
+     "None": 4,
+     "ug.mL-1": 10
+    },
+    "functional_target_type_counts": {
+     "ORGANISM": 81,
+     "ADMET": 1,
+     "UNCHECKED": 58,
+     "CELL-LINE": 433,
+     "NON-MOLECULAR": 30,
+     "SINGLE PROTEIN": 18,
+     "PROTEIN FAMILY": 3,
+     "SUBCELLULAR": 1,
+     "UNKNOWN": 4,
+     "NO TARGET": 2
+    },
+    "functional_records_with_assay_cell_type": 0,
+    "compounds_with_functional_assay_cell_type": 0,
+    "top_cell_lines": {
+     "U-87 MG": 61,
+     "HT-1080": 35,
+     "MIA PaCa-2": 31,
+     "A673": 29,
+     "MOG-G-UVW": 25,
+     "NCI-H460": 16,
+     "MCF7": 15,
+     "A549": 10
+    }
+   }
+  },
+  "hDHFR": {
+   "label": "Human DHFR",
+   "uniprot": "P00374",
+   "cofactor_ccd": [
+    "NDP",
+    "NAP"
+   ],
+   "chembl_id": "CHEMBL202",
+   "class": "cancer",
+   "pdb": {
+    "xray_le_2_5": 87,
+    "cofactor_bound": 70,
+    "cofactor_or_adduct_bound": 70,
+    "cofactor_plus_any_ligand": 69,
+    "cofactor_plus_inhibitor": 66,
+    "adduct_bound": 0,
+    "cofactor_ccd_counts": {
+     "NDP": 58,
+     "NAP": 12
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "1BOZ",
+      "1DLR",
+      "1DLS",
+      "1HFP",
+      "1HFQ",
+      "1HFR",
+      "1KMS",
+      "1KMV",
+      "1OHJ",
+      "1OHK",
+      "1PD8",
+      "1S3W",
+      "1U72",
+      "2C2S",
+      "2C2T",
+      "2W3A",
+      "2W3B",
+      "2W3M",
+      "3F8Y",
+      "3F8Z",
+      "3F91",
+      "3FS6",
+      "3GHC",
+      "3GHV",
+      "3GHW",
+      "3GI2",
+      "3GYF",
+      "3L3R",
+      "3NTZ",
+      "3NU0",
+      "3NXO",
+      "3NXR",
+      "3NXT",
+      "3NXV",
+      "3NXX",
+      "3NXY",
+      "3NZD",
+      "4DDR",
+      "4KAK",
+      "4KBN",
+      "4KEB",
+      "4KFJ",
+      "4M6J",
+      "4M6K",
+      "4M6L",
+      "4QHV",
+      "4QJC",
+      "5HPB",
+      "5HQY",
+      "5HQZ",
+      "5HSR",
+      "5HSU",
+      "5HT4",
+      "5HT5",
+      "5HUI",
+      "5HVB",
+      "5HVE",
+      "5SD6",
+      "5SD7",
+      "5SD8",
+      "5SD9",
+      "5SDA",
+      "5SDB",
+      "6A7C",
+      "6A7E",
+      "6DAV",
+      "6DE4",
+      "6VCJ",
+      "7ESE",
+      "8WGN"
+     ],
+     "cofactor_or_adduct_bound": [
+      "1BOZ",
+      "1DLR",
+      "1DLS",
+      "1HFP",
+      "1HFQ",
+      "1HFR",
+      "1KMS",
+      "1KMV",
+      "1OHJ",
+      "1OHK",
+      "1PD8",
+      "1S3W",
+      "1U72",
+      "2C2S",
+      "2C2T",
+      "2W3A",
+      "2W3B",
+      "2W3M",
+      "3F8Y",
+      "3F8Z",
+      "3F91",
+      "3FS6",
+      "3GHC",
+      "3GHV",
+      "3GHW",
+      "3GI2",
+      "3GYF",
+      "3L3R",
+      "3NTZ",
+      "3NU0",
+      "3NXO",
+      "3NXR",
+      "3NXT",
+      "3NXV",
+      "3NXX",
+      "3NXY",
+      "3NZD",
+      "4DDR",
+      "4KAK",
+      "4KBN",
+      "4KEB",
+      "4KFJ",
+      "4M6J",
+      "4M6K",
+      "4M6L",
+      "4QHV",
+      "4QJC",
+      "5HPB",
+      "5HQY",
+      "5HQZ",
+      "5HSR",
+      "5HSU",
+      "5HT4",
+      "5HT5",
+      "5HUI",
+      "5HVB",
+      "5HVE",
+      "5SD6",
+      "5SD7",
+      "5SD8",
+      "5SD9",
+      "5SDA",
+      "5SDB",
+      "6A7C",
+      "6A7E",
+      "6DAV",
+      "6DE4",
+      "6VCJ",
+      "7ESE",
+      "8WGN"
+     ],
+     "cofactor_plus_any_ligand": [
+      "1BOZ",
+      "1DLR",
+      "1DLS",
+      "1HFP",
+      "1HFQ",
+      "1HFR",
+      "1KMS",
+      "1KMV",
+      "1OHJ",
+      "1OHK",
+      "1PD8",
+      "1S3W",
+      "1U72",
+      "2C2S",
+      "2C2T",
+      "2W3A",
+      "2W3B",
+      "2W3M",
+      "3F8Y",
+      "3F8Z",
+      "3F91",
+      "3FS6",
+      "3GHC",
+      "3GHV",
+      "3GHW",
+      "3GI2",
+      "3GYF",
+      "3L3R",
+      "3NTZ",
+      "3NU0",
+      "3NXO",
+      "3NXR",
+      "3NXT",
+      "3NXV",
+      "3NXX",
+      "3NXY",
+      "3NZD",
+      "4DDR",
+      "4KAK",
+      "4KBN",
+      "4KEB",
+      "4KFJ",
+      "4M6K",
+      "4M6L",
+      "4QHV",
+      "4QJC",
+      "5HPB",
+      "5HQY",
+      "5HQZ",
+      "5HSR",
+      "5HSU",
+      "5HT4",
+      "5HT5",
+      "5HUI",
+      "5HVB",
+      "5HVE",
+      "5SD6",
+      "5SD7",
+      "5SD8",
+      "5SD9",
+      "5SDA",
+      "5SDB",
+      "6A7C",
+      "6A7E",
+      "6DAV",
+      "6DE4",
+      "6VCJ",
+      "7ESE",
+      "8WGN"
+     ],
+     "cofactor_plus_inhibitor": [
+      "1BOZ",
+      "1DLR",
+      "1DLS",
+      "1HFP",
+      "1HFQ",
+      "1HFR",
+      "1KMS",
+      "1KMV",
+      "1OHJ",
+      "1OHK",
+      "1PD8",
+      "1S3W",
+      "1U72",
+      "2C2S",
+      "2C2T",
+      "2W3A",
+      "2W3B",
+      "3F8Y",
+      "3F8Z",
+      "3F91",
+      "3FS6",
+      "3GHC",
+      "3GHV",
+      "3GHW",
+      "3GI2",
+      "3GYF",
+      "3L3R",
+      "3NTZ",
+      "3NU0",
+      "3NXO",
+      "3NXR",
+      "3NXT",
+      "3NXV",
+      "3NXX",
+      "3NXY",
+      "3NZD",
+      "4DDR",
+      "4KAK",
+      "4KBN",
+      "4KEB",
+      "4KFJ",
+      "4M6L",
+      "4QHV",
+      "4QJC",
+      "5HPB",
+      "5HQY",
+      "5HQZ",
+      "5HSR",
+      "5HSU",
+      "5HT4",
+      "5HT5",
+      "5HUI",
+      "5HVB",
+      "5HVE",
+      "5SD6",
+      "5SD7",
+      "5SD8",
+      "5SD9",
+      "5SDA",
+      "5SDB",
+      "6A7C",
+      "6A7E",
+      "6DAV",
+      "6DE4",
+      "6VCJ",
+      "8WGN"
+     ],
+     "adduct_bound": []
+    },
+    "per_entry": {
+     "1BOZ": {
+      "ligands": [
+       "NDP",
+       "PRD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "PRD"
+      ]
+     },
+     "1DHF": {
+      "ligands": [
+       "FOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "1DLR": {
+      "ligands": [
+       "MXA",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MXA"
+      ]
+     },
+     "1DLS": {
+      "ligands": [
+       "MTX",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "1DRF": {
+      "ligands": [
+       "FOL",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "1HFP": {
+      "ligands": [
+       "MOT",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MOT"
+      ]
+     },
+     "1HFQ": {
+      "ligands": [
+       "MOT",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MOT"
+      ]
+     },
+     "1KMS": {
+      "ligands": [
+       "LIH",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LIH"
+      ]
+     },
+     "1KMV": {
+      "ligands": [
+       "DMS",
+       "LII",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LII"
+      ]
+     },
+     "1MVS": {
+      "ligands": [
+       "DTM",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "DTM"
+      ]
+     },
+     "1MVT": {
+      "ligands": [
+       "DTM",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "DTM"
+      ]
+     },
+     "1OHJ": {
+      "ligands": [
+       "COP",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "COP"
+      ]
+     },
+     "1OHK": {
+      "ligands": [
+       "COP",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "COP"
+      ]
+     },
+     "1PD8": {
+      "ligands": [
+       "CO4",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "CO4"
+      ]
+     },
+     "1PD9": {
+      "ligands": [
+       "CO4",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "CO4"
+      ]
+     },
+     "1PDB": {
+      "ligands": [],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "1S3U": {
+      "ligands": [
+       "SO4",
+       "TQD"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "TQD"
+      ]
+     },
+     "1S3V": {
+      "ligands": [
+       "SO4",
+       "TQD"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "TQD"
+      ]
+     },
+     "1S3W": {
+      "ligands": [
+       "NAP",
+       "TQT"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TQT"
+      ]
+     },
+     "1U71": {
+      "ligands": [
+       "MXA",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MXA"
+      ]
+     },
+     "1U72": {
+      "ligands": [
+       "MTX",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "2C2S": {
+      "ligands": [
+       "34B",
+       "GOL",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "34B"
+      ]
+     },
+     "2C2T": {
+      "ligands": [
+       "39B",
+       "GOL",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "39B"
+      ]
+     },
+     "2DHF": {
+      "ligands": [
+       "DZF"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "DZF"
+      ]
+     },
+     "2W3A": {
+      "ligands": [
+       "GOL",
+       "NDP",
+       "SO4",
+       "TOP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "2W3B": {
+      "ligands": [
+       "FOL",
+       "K",
+       "NDP",
+       "VG9"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VG9"
+      ]
+     },
+     "2W3M": {
+      "ligands": [
+       "FOL",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "3EIG": {
+      "ligands": [
+       "CD",
+       "MTX",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "MTX"
+      ]
+     },
+     "3F8Y": {
+      "ligands": [
+       "DH1",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DH1"
+      ]
+     },
+     "3F8Z": {
+      "ligands": [
+       "DH1",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DH1"
+      ]
+     },
+     "3F91": {
+      "ligands": [
+       "DH1",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DH1"
+      ]
+     },
+     "3FS6": {
+      "ligands": [
+       "DH1",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DH1"
+      ]
+     },
+     "3GHC": {
+      "ligands": [
+       "GHC",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GHC"
+      ]
+     },
+     "3GHV": {
+      "ligands": [
+       "GHC",
+       "GOL",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GHC"
+      ]
+     },
+     "3GHW": {
+      "ligands": [
+       "GHW",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GHW"
+      ]
+     },
+     "3GI2": {
+      "ligands": [
+       "GHW",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GHW"
+      ]
+     },
+     "3GYF": {
+      "ligands": [
+       "51P",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "51P"
+      ]
+     },
+     "3L3R": {
+      "ligands": [
+       "NDP",
+       "OAG",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "OAG"
+      ]
+     },
+     "3N0H": {
+      "ligands": [
+       "SO4",
+       "TOP"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "3NTZ": {
+      "ligands": [
+       "3TZ",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "3TZ"
+      ]
+     },
+     "3NU0": {
+      "ligands": [
+       "3TU",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "3TU"
+      ]
+     },
+     "3NXO": {
+      "ligands": [
+       "D2B",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "D2B"
+      ]
+     },
+     "3NXR": {
+      "ligands": [
+       "D2D",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "D2D"
+      ]
+     },
+     "3NXT": {
+      "ligands": [
+       "D2E",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "D2E"
+      ]
+     },
+     "3NXV": {
+      "ligands": [
+       "D2F",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "D2F"
+      ]
+     },
+     "3NXX": {
+      "ligands": [
+       "D2D",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "D2D"
+      ]
+     },
+     "3NXY": {
+      "ligands": [
+       "D2H",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "D2H"
+      ]
+     },
+     "3NZD": {
+      "ligands": [
+       "D2Q",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "D2Q"
+      ]
+     },
+     "3OAF": {
+      "ligands": [
+       "OAG",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "OAG"
+      ]
+     },
+     "3S3V": {
+      "ligands": [
+       "SO4",
+       "TOP"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "TOP"
+      ]
+     },
+     "3S7A": {
+      "ligands": [
+       "684",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "684"
+      ]
+     },
+     "4DDR": {
+      "ligands": [
+       "MMV",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MMV"
+      ]
+     },
+     "4G95": {
+      "ligands": [
+       "OAG",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "OAG"
+      ]
+     },
+     "4KAK": {
+      "ligands": [
+       "06U",
+       "CA",
+       "EOH",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "06U"
+      ]
+     },
+     "4KBN": {
+      "ligands": [
+       "25U",
+       "CL",
+       "EOH",
+       "MG",
+       "NDP",
+       "NH4",
+       "SR"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "25U"
+      ]
+     },
+     "4KEB": {
+      "ligands": [
+       "1QZ",
+       "FOL",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "1QZ"
+      ]
+     },
+     "4KFJ": {
+      "ligands": [
+       "1R0",
+       "CL",
+       "EOH",
+       "FOL",
+       "MG",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "1R0"
+      ]
+     },
+     "4M6J": {
+      "ligands": [
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4M6K": {
+      "ligands": [
+       "FOL",
+       "GOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "4M6L": {
+      "ligands": [
+       "21V",
+       "DTT",
+       "NAP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "21V"
+      ]
+     },
+     "4QHV": {
+      "ligands": [
+       "IXF",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "IXF"
+      ]
+     },
+     "4QJC": {
+      "ligands": [
+       "IXE",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "IXE"
+      ]
+     },
+     "5HPB": {
+      "ligands": [
+       "63W",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "63W"
+      ]
+     },
+     "5HQY": {
+      "ligands": [
+       "63Y",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "63Y"
+      ]
+     },
+     "5HQZ": {
+      "ligands": [
+       "64J",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "64J"
+      ]
+     },
+     "5HSR": {
+      "ligands": [
+       "63Y",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "63Y"
+      ]
+     },
+     "5HSU": {
+      "ligands": [
+       "63Y",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "63Y"
+      ]
+     },
+     "5HT4": {
+      "ligands": [
+       "65J",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "65J"
+      ]
+     },
+     "5HT5": {
+      "ligands": [
+       "65H",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "65H"
+      ]
+     },
+     "5HUI": {
+      "ligands": [
+       "65N",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "65N"
+      ]
+     },
+     "5HVB": {
+      "ligands": [
+       "65O",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "65O"
+      ]
+     },
+     "5HVE": {
+      "ligands": [
+       "65Q",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "65Q"
+      ]
+     },
+     "5SD6": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "HXV",
+       "NAP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HXV"
+      ]
+     },
+     "5SD7": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "I0E",
+       "NAP",
+       "PO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "I0E"
+      ]
+     },
+     "5SD8": {
+      "ligands": [
+       "CL",
+       "HJI",
+       "I6J",
+       "NAP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HJI",
+       "I6J"
+      ]
+     },
+     "5SD9": {
+      "ligands": [
+       "EDO",
+       "HZU",
+       "NAP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HZU"
+      ]
+     },
+     "5SDA": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "GI6",
+       "NAP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "GI6"
+      ]
+     },
+     "5SDB": {
+      "ligands": [
+       "EDO",
+       "G3V",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "G3V"
+      ]
+     },
+     "6A7C": {
+      "ligands": [
+       "9QO",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9QO"
+      ]
+     },
+     "6A7E": {
+      "ligands": [
+       "9QR",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "9QR"
+      ]
+     },
+     "6DAV": {
+      "ligands": [
+       "EDO",
+       "G3V",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "G3V"
+      ]
+     },
+     "6DE4": {
+      "ligands": [
+       "CA",
+       "CL",
+       "EOH",
+       "G6Y",
+       "GOL",
+       "NDP",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "G6Y"
+      ]
+     },
+     "6VCJ": {
+      "ligands": [
+       "FOL",
+       "LG3",
+       "NAP",
+       "NPX"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "LG3",
+       "NPX"
+      ]
+     },
+     "7ESE": {
+      "ligands": [
+       "FOL",
+       "NAP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7XI7": {
+      "ligands": [
+       "4RI",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "4RI"
+      ]
+     },
+     "8WGN": {
+      "ligands": [
+       "NDP",
+       "SO4",
+       "WCQ"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "WCQ"
+      ]
+     },
+     "1HFR": {
+      "ligands": [
+       "MOT",
+       "NDP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "MOT"
+      ]
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 2009,
+    "records_binding_assay_B": 1766,
+    "records_excluded_non_B_or_null_value": 243,
+    "assay_type_counts_downloaded": {
+     "B": 1774,
+     "F": 1,
+     "A": 192,
+     "T": 42
+    },
+    "unique_compounds_parent": 1279,
+    "compounds_with_exact_value": 1121,
+    "compounds_with_any_right_censored_record": 162,
+    "compounds_right_censored_only": 153,
+    "right_censored_records": 169,
+    "right_censored_records_pct": 9.6,
+    "relation_counts": {
+     "=": 1589,
+     ">": 166,
+     "<": 5,
+     "~": 1,
+     "None": 1,
+     "<=": 1,
+     ">=": 3
+    },
+    "standard_type_counts": {
+     "Ki": 444,
+     "IC50": 1322
+    },
+    "records_flagged_potential_duplicate": 189,
+    "validity_comments": {
+     "None": 1652,
+     "Outside typical range": 109,
+     "Potential transcription error": 5
+    }
+   },
+   "paired": {
+    "endpoint": "cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",
+    "functional_records_IC50_GI50_EC50": 8392,
+    "cell_line_records": 6116,
+    "paired_compounds": 350,
+    "paired_compounds_with_exact_value": 318,
+    "paired_compounds_right_censored_only": 24,
+    "paired_compounds_with_any_right_censored": 83,
+    "paired_compounds_also_exact_biochem": 306,
+    "right_censored_cell_records": 296,
+    "right_censored_cell_records_pct": 4.8,
+    "cell_relation_counts": {
+     "=": 3901,
+     "None": 1852,
+     ">": 284,
+     "<": 67,
+     ">=": 12
+    },
+    "cell_standard_type_counts": {
+     "IC50": 3161,
+     "EC50": 253,
+     "GI50": 2702
+    },
+    "cell_units": {
+     "nM": 6033,
+     "None": 36,
+     "ug.mL-1": 47
+    },
+    "functional_target_type_counts": {
+     "ORGANISM": 1153,
+     "CELL-LINE": 6116,
+     "UNCHECKED": 261,
+     "NON-MOLECULAR": 659,
+     "PROTEIN FAMILY": 3,
+     "SINGLE PROTEIN": 151,
+     "UNKNOWN": 19,
+     "NO TARGET": 8,
+     "ADMET": 17,
+     "TISSUE": 2,
+     "PROTEIN COMPLEX": 3
+    },
+    "functional_records_with_assay_cell_type": 0,
+    "compounds_with_functional_assay_cell_type": 0,
+    "top_cell_lines": {
+     "CCRF-CEM": 242,
+     "L1210": 176,
+     "MCF7": 155,
+     "A549": 142,
+     "HCT-116": 112,
+     "HT-29": 108,
+     "HL-60": 99,
+     "HeLa": 93
+    }
+   }
+  },
+  "ALDH1A1": {
+   "label": "Human ALDH1A1",
+   "uniprot": "P00352",
+   "cofactor_ccd": [
+    "NAD",
+    "NAI"
+   ],
+   "chembl_id": "CHEMBL3577",
+   "class": "cancer",
+   "pdb": {
+    "xray_le_2_5": 19,
+    "cofactor_bound": 7,
+    "cofactor_or_adduct_bound": 8,
+    "cofactor_plus_any_ligand": 7,
+    "cofactor_plus_inhibitor": 7,
+    "adduct_bound": 1,
+    "cofactor_ccd_counts": {
+     "NAD": 3,
+     "NAI": 4,
+     "TXE": 1
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "4WB9",
+      "4X4L",
+      "5TEI",
+      "6DUM",
+      "7JWU",
+      "7UM9",
+      "8T0N"
+     ],
+     "cofactor_or_adduct_bound": [
+      "4WB9",
+      "4X4L",
+      "5AC2",
+      "5TEI",
+      "6DUM",
+      "7JWU",
+      "7UM9",
+      "8T0N"
+     ],
+     "cofactor_plus_any_ligand": [
+      "4X4L",
+      "5AC2",
+      "5TEI",
+      "6DUM",
+      "7JWU",
+      "7UM9",
+      "8T0N"
+     ],
+     "cofactor_plus_inhibitor": [
+      "4X4L",
+      "5AC2",
+      "5TEI",
+      "6DUM",
+      "7JWU",
+      "7UM9",
+      "8T0N"
+     ],
+     "adduct_bound": [
+      "5AC2"
+     ]
+    },
+    "per_entry": {
+     "8T0T": {
+      "ligands": [
+       "CL",
+       "Y6E",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "Y6E"
+      ]
+     },
+     "8T0N": {
+      "ligands": [
+       "CL",
+       "NAD",
+       "Y0B",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "Y0B"
+      ]
+     },
+     "7UM9": {
+      "ligands": [
+       "CL",
+       "NAD",
+       "NQR",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "NQR"
+      ]
+     },
+     "7JWW": {
+      "ligands": [
+       "CL",
+       "VMG",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "VMG"
+      ]
+     },
+     "7JWV": {
+      "ligands": [
+       "CL",
+       "VMJ",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "VMJ"
+      ]
+     },
+     "7JWU": {
+      "ligands": [
+       "CL",
+       "NAD",
+       "VMA",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "VMA"
+      ]
+     },
+     "7JWT": {
+      "ligands": [
+       "CL",
+       "VM4",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "VM4"
+      ]
+     },
+     "7JWS": {
+      "ligands": [
+       "CL",
+       "VLY",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "VLY"
+      ]
+     },
+     "6DUM": {
+      "ligands": [
+       "A5Y",
+       "CL",
+       "NAI",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A5Y"
+      ]
+     },
+     "5TEI": {
+      "ligands": [
+       "CL",
+       "M39",
+       "NAI",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "M39"
+      ]
+     },
+     "5L2O": {
+      "ligands": [
+       "6ZW",
+       "CL",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "6ZW"
+      ]
+     },
+     "5L2N": {
+      "ligands": [
+       "6ZU",
+       "CL",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "6ZU"
+      ]
+     },
+     "5L2M": {
+      "ligands": [
+       "6ZY",
+       "CL",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "6ZY"
+      ]
+     },
+     "5AC2": {
+      "ligands": [
+       "K9P",
+       "TXE",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "K9P"
+      ]
+     },
+     "4X4L": {
+      "ligands": [
+       "3XG",
+       "CL",
+       "NA",
+       "NAI",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "3XG"
+      ]
+     },
+     "4WPN": {
+      "ligands": [
+       "3ST",
+       "CL",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "3ST"
+      ]
+     },
+     "4WP7": {
+      "ligands": [
+       "3SR",
+       "CL",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "3SR"
+      ]
+     },
+     "4WJ9": {
+      "ligands": [
+       "CL",
+       "YB"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "4WB9": {
+      "ligands": [
+       "CL",
+       "NAI",
+       "YB"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 499,
+    "records_binding_assay_B": 498,
+    "records_excluded_non_B_or_null_value": 1,
+    "assay_type_counts_downloaded": {
+     "B": 498,
+     "F": 1
+    },
+    "unique_compounds_parent": 336,
+    "compounds_with_exact_value": 312,
+    "compounds_with_any_right_censored_record": 32,
+    "compounds_right_censored_only": 24,
+    "right_censored_records": 33,
+    "right_censored_records_pct": 6.6,
+    "relation_counts": {
+     "=": 465,
+     ">": 25,
+     ">=": 8
+    },
+    "standard_type_counts": {
+     "Ki": 20,
+     "IC50": 478
+    },
+    "records_flagged_potential_duplicate": 12,
+    "validity_comments": {
+     "Outside typical range": 5,
+     "None": 493
+    }
+   },
+   "paired": {
+    "endpoint": "cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",
+    "functional_records_IC50_GI50_EC50": 599,
+    "cell_line_records": 420,
+    "paired_compounds": 32,
+    "paired_compounds_with_exact_value": 26,
+    "paired_compounds_right_censored_only": 5,
+    "paired_compounds_with_any_right_censored": 10,
+    "paired_compounds_also_exact_biochem": 29,
+    "right_censored_cell_records": 15,
+    "right_censored_cell_records_pct": 3.6,
+    "cell_relation_counts": {
+     "=": 145,
+     ">": 15,
+     "None": 259,
+     "<": 1
+    },
+    "cell_standard_type_counts": {
+     "GI50": 245,
+     "IC50": 160,
+     "EC50": 15
+    },
+    "cell_units": {
+     "nM": 405,
+     "None": 15
+    },
+    "functional_target_type_counts": {
+     "ORGANISM": 64,
+     "CELL-LINE": 420,
+     "SINGLE PROTEIN": 51,
+     "UNCHECKED": 60,
+     "NON-MOLECULAR": 4
+    },
+    "functional_records_with_assay_cell_type": 0,
+    "compounds_with_functional_assay_cell_type": 0,
+    "top_cell_lines": {
+     "MDA-MB-231": 27,
+     "MCF7": 15,
+     "HT-29": 15,
+     "HCT-116": 14,
+     "RPMI-8226": 11,
+     "A549": 11,
+     "PC-3": 8,
+     "CEM-SS": 8
+    }
+   }
+  },
+  "LSD1": {
+   "label": "Human LSD1/KDM1A",
+   "uniprot": "O60341",
+   "cofactor_ccd": [
+    "FAD"
+   ],
+   "chembl_id": "CHEMBL6136",
+   "class": "cancer",
+   "pdb": {
+    "xray_le_2_5": 14,
+    "cofactor_bound": 5,
+    "cofactor_or_adduct_bound": 9,
+    "cofactor_plus_any_ligand": 5,
+    "cofactor_plus_inhibitor": 5,
+    "adduct_bound": 4,
+    "cofactor_ccd_counts": {
+     "FAD": 5,
+     "F2N": 1,
+     "FAJ": 1,
+     "HUF": 1,
+     "FA8": 1
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "2DW4",
+      "6KGO",
+      "6KGP",
+      "6KGQ",
+      "6KGR"
+     ],
+     "cofactor_or_adduct_bound": [
+      "2DW4",
+      "2Z3Y",
+      "2Z5U",
+      "6KGO",
+      "6KGP",
+      "6KGQ",
+      "6KGR",
+      "7E0G",
+      "7XW8"
+     ],
+     "cofactor_plus_any_ligand": [
+      "6KGO",
+      "6KGP",
+      "6KGQ",
+      "6KGR",
+      "7XW8"
+     ],
+     "cofactor_plus_inhibitor": [
+      "6KGO",
+      "6KGP",
+      "6KGQ",
+      "6KGR",
+      "7XW8"
+     ],
+     "adduct_bound": [
+      "2Z3Y",
+      "2Z5U",
+      "7E0G",
+      "7XW8"
+     ]
+    },
+    "per_entry": {
+     "2DW4": {
+      "ligands": [
+       "FAD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2Z3Y": {
+      "ligands": [
+       "F2N"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "2Z5U": {
+      "ligands": [
+       "FAJ"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5AFW": {
+      "ligands": [
+       "CL",
+       "EDO"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "5IT3": {
+      "ligands": [
+       "MG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6KGQ": {
+      "ligands": [
+       "DJC",
+       "FAD",
+       "MPD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DJC"
+      ]
+     },
+     "6KGR": {
+      "ligands": [
+       "DJC",
+       "FAD",
+       "MPD"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DJC"
+      ]
+     },
+     "7E0G": {
+      "ligands": [
+       "GOL",
+       "HUF",
+       "IMD",
+       "MG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7JK7": {
+      "ligands": [
+       "GOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "7XW8": {
+      "ligands": [
+       "FA8",
+       "GOL",
+       "I00",
+       "MG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "I00"
+      ]
+     },
+     "7JJM": {
+      "ligands": [
+       "CL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6KGP": {
+      "ligands": [
+       "DJ0",
+       "FAD",
+       "GOL",
+       "TLA"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DJ0"
+      ]
+     },
+     "6KGO": {
+      "ligands": [
+       "DJ0",
+       "FAD",
+       "GOL",
+       "TLA"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DJ0"
+      ]
+     },
+     "6E1F": {
+      "ligands": [
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 10577,
+    "records_binding_assay_B": 10575,
+    "records_excluded_non_B_or_null_value": 2,
+    "assay_type_counts_downloaded": {
+     "B": 10575,
+     "A": 1,
+     "F": 1
+    },
+    "unique_compounds_parent": 5623,
+    "compounds_with_exact_value": 3957,
+    "compounds_with_any_right_censored_record": 436,
+    "compounds_right_censored_only": 425,
+    "right_censored_records": 507,
+    "right_censored_records_pct": 4.8,
+    "relation_counts": {
+     "<": 4043,
+     "=": 6025,
+     ">": 507
+    },
+    "standard_type_counts": {
+     "IC50": 10057,
+     "Ki": 518
+    },
+    "records_flagged_potential_duplicate": 4192,
+    "validity_comments": {
+     "None": 10420,
+     "Outside typical range": 148,
+     "Potential transcription error": 7
+    }
+   },
+   "paired": {
+    "endpoint": "cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",
+    "functional_records_IC50_GI50_EC50": 14447,
+    "cell_line_records": 11585,
+    "paired_compounds": 580,
+    "paired_compounds_with_exact_value": 511,
+    "paired_compounds_right_censored_only": 57,
+    "paired_compounds_with_any_right_censored": 147,
+    "paired_compounds_also_exact_biochem": 487,
+    "right_censored_cell_records": 533,
+    "right_censored_cell_records_pct": 4.6,
+    "cell_relation_counts": {
+     "=": 9433,
+     ">": 523,
+     "None": 1380,
+     ">=": 10,
+     "<": 236,
+     "~": 3
+    },
+    "cell_standard_type_counts": {
+     "IC50": 9098,
+     "GI50": 2165,
+     "EC50": 322
+    },
+    "cell_units": {
+     "nM": 11105,
+     "ug.mL-1": 258,
+     "None": 217,
+     "molar ratio": 1,
+     "mg kg-1": 1,
+     "10'-8mg/ml": 2,
+     "10^-5 uM": 1
+    },
+    "functional_target_type_counts": {
+     "CELL-LINE": 11585,
+     "ORGANISM": 736,
+     "UNCHECKED": 563,
+     "PROTEIN FAMILY": 28,
+     "NON-MOLECULAR": 1123,
+     "SINGLE PROTEIN": 209,
+     "CHIMERIC PROTEIN": 1,
+     "UNKNOWN": 68,
+     "TISSUE": 29,
+     "NO TARGET": 90,
+     "PROTEIN COMPLEX GROUP": 4,
+     "PROTEIN COMPLEX": 3,
+     "PROTEIN-PROTEIN INTERACTION": 1,
+     "ADMET": 4,
+     "SUBCELLULAR": 3
+    },
+    "functional_records_with_assay_cell_type": 0,
+    "compounds_with_functional_assay_cell_type": 0,
+    "top_cell_lines": {
+     "MCF7": 811,
+     "A549": 719,
+     "HCT-116": 428,
+     "MDA-MB-231": 396,
+     "PC-3": 355,
+     "HeLa": 341,
+     "HepG2": 282,
+     "MGC-803": 197
+    }
+   }
+  },
+  "PRMT5": {
+   "label": "Human PRMT5",
+   "uniprot": "O14744",
+   "cofactor_ccd": [
+    "SAM",
+    "SAH",
+    "SFG"
+   ],
+   "chembl_id": "CHEMBL1795116",
+   "class": "cancer",
+   "pdb": {
+    "xray_le_2_5": 51,
+    "cofactor_bound": 10,
+    "cofactor_or_adduct_bound": 10,
+    "cofactor_plus_any_ligand": 7,
+    "cofactor_plus_inhibitor": 7,
+    "adduct_bound": 0,
+    "cofactor_ccd_counts": {
+     "SFG": 8,
+     "SAM": 2
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "4X60",
+      "5C9Z",
+      "5EMJ",
+      "5EML",
+      "5EMM",
+      "6V0N",
+      "6V0P",
+      "7L1G",
+      "7S1P",
+      "9MGQ"
+     ],
+     "cofactor_or_adduct_bound": [
+      "4X60",
+      "5C9Z",
+      "5EMJ",
+      "5EML",
+      "5EMM",
+      "6V0N",
+      "6V0P",
+      "7L1G",
+      "7S1P",
+      "9MGQ"
+     ],
+     "cofactor_plus_any_ligand": [
+      "4X60",
+      "5C9Z",
+      "5EMJ",
+      "5EML",
+      "5EMM",
+      "6V0P",
+      "9MGQ"
+     ],
+     "cofactor_plus_inhibitor": [
+      "4X60",
+      "5C9Z",
+      "5EMJ",
+      "5EML",
+      "5EMM",
+      "6V0P",
+      "9MGQ"
+     ],
+     "adduct_bound": []
+    },
+    "per_entry": {
+     "4GQB": {
+      "ligands": [
+       "0XU"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "0XU"
+      ]
+     },
+     "4X60": {
+      "ligands": [
+       "3XV",
+       "GOL",
+       "SFG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "3XV"
+      ]
+     },
+     "5EMJ": {
+      "ligands": [
+       "5QJ",
+       "GOL",
+       "SFG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "5QJ"
+      ]
+     },
+     "5EML": {
+      "ligands": [
+       "5QK",
+       "GOL",
+       "SAM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "5QK"
+      ]
+     },
+     "5EMM": {
+      "ligands": [
+       "5QL",
+       "GOL",
+       "SFG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "5QL"
+      ]
+     },
+     "5FA5": {
+      "ligands": [
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "6RLL": {
+      "ligands": [
+       "K8H"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "K8H"
+      ]
+     },
+     "6V0N": {
+      "ligands": [
+       "SFG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6V0P": {
+      "ligands": [
+       "CL",
+       "GOL",
+       "QN4",
+       "SFG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "QN4"
+      ]
+     },
+     "7KIC": {
+      "ligands": [
+       "EDO",
+       "WFS"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "WFS"
+      ]
+     },
+     "7KID": {
+      "ligands": [
+       "EDO",
+       "WFV"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "WFV"
+      ]
+     },
+     "7L1G": {
+      "ligands": [
+       "CL",
+       "EDO",
+       "SAM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7MX7": {
+      "ligands": [
+       "ZR1"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "ZR1"
+      ]
+     },
+     "7MXC": {
+      "ligands": [
+       "ADN"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "ADN"
+      ]
+     },
+     "7MXG": {
+      "ligands": [
+       "ZR4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "ZR4"
+      ]
+     },
+     "7S0U": {
+      "ligands": [
+       "81X",
+       "CL",
+       "EDO",
+       "MTA",
+       "NA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "81X"
+      ]
+     },
+     "7S1P": {
+      "ligands": [
+       "SFG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7S1R": {
+      "ligands": [
+       "85E",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "85E"
+      ]
+     },
+     "7SES": {
+      "ligands": [
+       "97X",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "97X"
+      ]
+     },
+     "7ZUP": {
+      "ligands": [
+       "GOL",
+       "JYX",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "JYX"
+      ]
+     },
+     "7ZUQ": {
+      "ligands": [
+       "GOL",
+       "MTA",
+       "UNL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "UNL"
+      ]
+     },
+     "7ZUU": {
+      "ligands": [
+       "GOL",
+       "MTA",
+       "UNL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "UNL"
+      ]
+     },
+     "7ZUY": {
+      "ligands": [
+       "GOL",
+       "MTA",
+       "UNL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "UNL"
+      ]
+     },
+     "7ZV2": {
+      "ligands": [
+       "GOL",
+       "MTA",
+       "UNL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "UNL"
+      ]
+     },
+     "7ZVL": {
+      "ligands": [
+       "CL",
+       "GOL",
+       "MTA",
+       "UNL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "UNL"
+      ]
+     },
+     "7ZVU": {
+      "ligands": [
+       "GOL",
+       "MTA",
+       "UNL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "UNL"
+      ]
+     },
+     "8CSG": {
+      "ligands": [
+       "EDO",
+       "MTA",
+       "PEG",
+       "PWL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "PWL"
+      ]
+     },
+     "8VEO": {
+      "ligands": [
+       "EDO",
+       "GOL",
+       "MTA",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": []
+     },
+     "8VEU": {
+      "ligands": [
+       "A1AAT",
+       "EDO",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1AAT"
+      ]
+     },
+     "8VEY": {
+      "ligands": [
+       "A1AAV",
+       "CL",
+       "EDO",
+       "MTA",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1AAV"
+      ]
+     },
+     "9DOD": {
+      "ligands": [
+       "A1A79",
+       "EDO"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1A79"
+      ]
+     },
+     "9EYU": {
+      "ligands": [
+       "A1H8A",
+       "MTA",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1H8A"
+      ]
+     },
+     "9EYV": {
+      "ligands": [
+       "A1H76",
+       "MTA",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1H76"
+      ]
+     },
+     "9EYW": {
+      "ligands": [
+       "A1H8B",
+       "MTA",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1H8B"
+      ]
+     },
+     "9MGL": {
+      "ligands": [
+       "A1BLM",
+       "EDO",
+       "MTA",
+       "PEG",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1BLM"
+      ]
+     },
+     "9MGM": {
+      "ligands": [
+       "A1BLL",
+       "MTA",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1BLL"
+      ]
+     },
+     "9MGQ": {
+      "ligands": [
+       "A1BLG",
+       "EDO",
+       "PEG",
+       "SFG",
+       "SO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1BLG"
+      ]
+     },
+     "9MGR": {
+      "ligands": [
+       "A1BLF",
+       "EDO",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1BLF"
+      ]
+     },
+     "9MRE": {
+      "ligands": [
+       "A1BQW",
+       "DMS",
+       "GOL",
+       "MTA",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1BQW"
+      ]
+     },
+     "9N3O": {
+      "ligands": [
+       "A1BV4",
+       "CL",
+       "EDO",
+       "GOL",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1BV4"
+      ]
+     },
+     "9N3R": {
+      "ligands": [
+       "A1BV0",
+       "CL",
+       "EDO",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1BV0"
+      ]
+     },
+     "9PXZ": {
+      "ligands": [
+       "A1CMW",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1CMW"
+      ]
+     },
+     "9PY0": {
+      "ligands": [
+       "A1CMZ",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1CMZ"
+      ]
+     },
+     "9T43": {
+      "ligands": [
+       "A1JTI",
+       "MTA",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JTI"
+      ]
+     },
+     "9YD6": {
+      "ligands": [
+       "A1CUT",
+       "ACT",
+       "EDO",
+       "GOL",
+       "MTA",
+       "PEG",
+       "PGE"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1CUT"
+      ]
+     },
+     "9ZL3": {
+      "ligands": [
+       "A1C37",
+       "CL",
+       "EDO",
+       "MTA",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1C37"
+      ]
+     },
+     "9ZL4": {
+      "ligands": [
+       "A1C4I",
+       "CL",
+       "EDO",
+       "MTA",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1C4I"
+      ]
+     },
+     "9PCA": {
+      "ligands": [
+       "A1CHO",
+       "EDO",
+       "GOL"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1CHO"
+      ]
+     },
+     "9EYX": {
+      "ligands": [
+       "A1H73",
+       "MTA",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1H73"
+      ]
+     },
+     "7SER": {
+      "ligands": [
+       "97L",
+       "MTA"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "97L"
+      ]
+     },
+     "5C9Z": {
+      "ligands": [
+       "4Z2",
+       "GOL",
+       "SFG"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "4Z2"
+      ]
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 1672,
+    "records_binding_assay_B": 1661,
+    "records_excluded_non_B_or_null_value": 11,
+    "assay_type_counts_downloaded": {
+     "B": 1661,
+     "F": 8,
+     "T": 3
+    },
+    "unique_compounds_parent": 1534,
+    "compounds_with_exact_value": 1064,
+    "compounds_with_any_right_censored_record": 344,
+    "compounds_right_censored_only": 329,
+    "right_censored_records": 347,
+    "right_censored_records_pct": 20.9,
+    "relation_counts": {
+     "=": 1168,
+     ">": 102,
+     "<": 146,
+     ">=": 245
+    },
+    "standard_type_counts": {
+     "IC50": 1649,
+     "Ki": 12
+    },
+    "records_flagged_potential_duplicate": 19,
+    "validity_comments": {
+     "None": 1649,
+     "Outside typical range": 11,
+     "Potential transcription error": 1
+    }
+   },
+   "paired": {
+    "endpoint": "cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",
+    "functional_records_IC50_GI50_EC50": 2316,
+    "cell_line_records": 1206,
+    "paired_compounds": 299,
+    "paired_compounds_with_exact_value": 225,
+    "paired_compounds_right_censored_only": 24,
+    "paired_compounds_with_any_right_censored": 51,
+    "paired_compounds_also_exact_biochem": 165,
+    "right_censored_cell_records": 68,
+    "right_censored_cell_records_pct": 5.6,
+    "cell_relation_counts": {
+     "=": 806,
+     "None": 234,
+     ">": 40,
+     "<": 98,
+     ">=": 28
+    },
+    "cell_standard_type_counts": {
+     "IC50": 619,
+     "GI50": 566,
+     "EC50": 21
+    },
+    "cell_units": {
+     "nM": 1198,
+     "None": 7,
+     "%": 1
+    },
+    "functional_target_type_counts": {
+     "ORGANISM": 724,
+     "CELL-LINE": 1206,
+     "UNKNOWN": 2,
+     "NON-MOLECULAR": 132,
+     "UNCHECKED": 233,
+     "SINGLE PROTEIN": 18,
+     "ADMET": 1
+    },
+    "functional_records_with_assay_cell_type": 0,
+    "compounds_with_functional_assay_cell_type": 0,
+    "top_cell_lines": {
+     "MOLM-13": 244,
+     "HCT-116": 87,
+     "Z-138": 40,
+     "A549": 34,
+     "MDA-MB-231": 27,
+     "A-375": 26,
+     "MCF7": 22,
+     "MV4-11": 22
+    }
+   }
+  },
+  "IDO1": {
+   "label": "Human IDO1",
+   "uniprot": "P14902",
+   "cofactor_ccd": [
+    "HEM"
+   ],
+   "chembl_id": "CHEMBL4685",
+   "class": "cancer",
+   "pdb": {
+    "xray_le_2_5": 48,
+    "cofactor_bound": 35,
+    "cofactor_or_adduct_bound": 35,
+    "cofactor_plus_any_ligand": 31,
+    "cofactor_plus_inhibitor": 25,
+    "adduct_bound": 0,
+    "cofactor_ccd_counts": {
+     "HEM": 35
+    },
+    "idh1_variant_counts": {},
+    "ids": {
+     "cofactor_bound": [
+      "2D0T",
+      "4U72",
+      "4U74",
+      "5EK3",
+      "5WHR",
+      "5WMU",
+      "5WN8",
+      "6CXU",
+      "6E35",
+      "6E40",
+      "6E41",
+      "6E42",
+      "6E44",
+      "6E45",
+      "6E46",
+      "6F0A",
+      "6KOF",
+      "6KPS",
+      "6PU7",
+      "7A62",
+      "7AH4",
+      "7E0Q",
+      "7E0T",
+      "7E0U",
+      "7NGE",
+      "7P0N",
+      "7P0R",
+      "7YXT",
+      "8U5I",
+      "9ESB",
+      "9ESC",
+      "9ESG",
+      "9EW0",
+      "9F5R",
+      "9FOZ"
+     ],
+     "cofactor_or_adduct_bound": [
+      "2D0T",
+      "4U72",
+      "4U74",
+      "5EK3",
+      "5WHR",
+      "5WMU",
+      "5WN8",
+      "6CXU",
+      "6E35",
+      "6E40",
+      "6E41",
+      "6E42",
+      "6E44",
+      "6E45",
+      "6E46",
+      "6F0A",
+      "6KOF",
+      "6KPS",
+      "6PU7",
+      "7A62",
+      "7AH4",
+      "7E0Q",
+      "7E0T",
+      "7E0U",
+      "7NGE",
+      "7P0N",
+      "7P0R",
+      "7YXT",
+      "8U5I",
+      "9ESB",
+      "9ESC",
+      "9ESG",
+      "9EW0",
+      "9F5R",
+      "9FOZ"
+     ],
+     "cofactor_plus_any_ligand": [
+      "2D0T",
+      "4U72",
+      "4U74",
+      "5EK3",
+      "5WHR",
+      "5WMU",
+      "5WN8",
+      "6CXU",
+      "6E35",
+      "6E40",
+      "6E41",
+      "6E42",
+      "6E46",
+      "6F0A",
+      "6KOF",
+      "6KPS",
+      "6PU7",
+      "7AH4",
+      "7E0Q",
+      "7E0T",
+      "7E0U",
+      "7NGE",
+      "7P0N",
+      "7P0R",
+      "8U5I",
+      "9ESB",
+      "9ESC",
+      "9ESG",
+      "9EW0",
+      "9F5R",
+      "9FOZ"
+     ],
+     "cofactor_plus_inhibitor": [
+      "2D0T",
+      "4U72",
+      "4U74",
+      "5EK3",
+      "5WHR",
+      "5WN8",
+      "6E35",
+      "6E40",
+      "6E41",
+      "6E42",
+      "6F0A",
+      "6KOF",
+      "6KPS",
+      "6PU7",
+      "7AH4",
+      "7E0Q",
+      "7E0T",
+      "7E0U",
+      "8U5I",
+      "9ESB",
+      "9ESC",
+      "9ESG",
+      "9EW0",
+      "9F5R",
+      "9FOZ"
+     ],
+     "adduct_bound": []
+    },
+    "per_entry": {
+     "4U72": {
+      "ligands": [
+       "HEM",
+       "NHE",
+       "PIM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "PIM"
+      ]
+     },
+     "4U74": {
+      "ligands": [
+       "HEM",
+       "NHE",
+       "PIM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "PIM"
+      ]
+     },
+     "5EK3": {
+      "ligands": [
+       "5PK",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "5PK"
+      ]
+     },
+     "5WMU": {
+      "ligands": [
+       "CYN",
+       "HEM",
+       "TRP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "5WN8": {
+      "ligands": [
+       "BBJ",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "BBJ"
+      ]
+     },
+     "6CXU": {
+      "ligands": [
+       "CYN",
+       "HEM",
+       "TRP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6E41": {
+      "ligands": [
+       "HEM",
+       "HQS"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HQS"
+      ]
+     },
+     "6E42": {
+      "ligands": [
+       "HEM",
+       "HQJ",
+       "PO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HQJ"
+      ]
+     },
+     "6E45": {
+      "ligands": [
+       "GOL",
+       "HEM",
+       "PO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6E46": {
+      "ligands": [
+       "HEM",
+       "PO4",
+       "TRP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6F0A": {
+      "ligands": [
+       "ALA",
+       "C82",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "ALA",
+       "C82"
+      ]
+     },
+     "6KOF": {
+      "ligands": [
+       "DO9",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DO9"
+      ]
+     },
+     "6PU7": {
+      "ligands": [
+       "HEM",
+       "OY4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "OY4"
+      ]
+     },
+     "6V52": {
+      "ligands": [
+       "QPV"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "QPV"
+      ]
+     },
+     "6WJY": {
+      "ligands": [
+       "U41"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "U41"
+      ]
+     },
+     "7A62": {
+      "ligands": [
+       "CL",
+       "GOL",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7AH4": {
+      "ligands": [
+       "HEM",
+       "RCN"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "RCN"
+      ]
+     },
+     "7E0Q": {
+      "ligands": [
+       "HEM",
+       "HU3"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HU3"
+      ]
+     },
+     "7E0T": {
+      "ligands": [
+       "HEM",
+       "HU9"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HU9"
+      ]
+     },
+     "7E0U": {
+      "ligands": [
+       "HEM",
+       "HUC"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "HUC"
+      ]
+     },
+     "7NGE": {
+      "ligands": [
+       "CL",
+       "GOL",
+       "HEM",
+       "NA",
+       "NFK",
+       "PO4",
+       "TRP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7P0N": {
+      "ligands": [
+       "CL",
+       "GOL",
+       "HEM",
+       "NFK",
+       "OXY",
+       "PO4",
+       "TRP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7P0R": {
+      "ligands": [
+       "GOL",
+       "HEM",
+       "NFK",
+       "PO4",
+       "TRP"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "7YXT": {
+      "ligands": [
+       "GOL",
+       "HEM",
+       "OXY"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "8ABX": {
+      "ligands": [
+       "N2U",
+       "N39",
+       "PG4",
+       "PGE"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "N2U",
+       "N39"
+      ]
+     },
+     "8FUR": {
+      "ligands": [
+       "Y9X"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "Y9X"
+      ]
+     },
+     "9ESB": {
+      "ligands": [
+       "A1H6T",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1H6T"
+      ]
+     },
+     "9ESC": {
+      "ligands": [
+       "A1H6R",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1H6R"
+      ]
+     },
+     "9ESG": {
+      "ligands": [
+       "A1H60",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1H60"
+      ]
+     },
+     "9F5R": {
+      "ligands": [
+       "A1H93",
+       "DMS",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1H93"
+      ]
+     },
+     "9FOZ": {
+      "ligands": [
+       "A1H93",
+       "DMS",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1H93"
+      ]
+     },
+     "9RIS": {
+      "ligands": [
+       "A1JGL",
+       "PGE"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JGL"
+      ]
+     },
+     "9S1U": {
+      "ligands": [
+       "A1JLE",
+       "PEG",
+       "PG4",
+       "PGE",
+       "SO4"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JLE"
+      ]
+     },
+     "9S1V": {
+      "ligands": [
+       "A1JLD",
+       "DMS",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JLD"
+      ]
+     },
+     "9S1X": {
+      "ligands": [
+       "A1JLA",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JLA"
+      ]
+     },
+     "9S1W": {
+      "ligands": [
+       "A1JLB",
+       "PEG"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1JLB"
+      ]
+     },
+     "9FOH": {
+      "ligands": [
+       "A1IEE",
+       "DMS",
+       "PG4",
+       "PGE"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "A1IEE"
+      ]
+     },
+     "9EW0": {
+      "ligands": [
+       "A1H6U",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "A1H6U"
+      ]
+     },
+     "8U5I": {
+      "ligands": [
+       "HEM",
+       "W2Z"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "W2Z"
+      ]
+     },
+     "7RRC": {
+      "ligands": [
+       "6RI"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "6RI"
+      ]
+     },
+     "6WPE": {
+      "ligands": [
+       "U6G"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "U6G"
+      ]
+     },
+     "6KPS": {
+      "ligands": [
+       "DU6",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "DU6"
+      ]
+     },
+     "6E44": {
+      "ligands": [
+       "HEM",
+       "PO4"
+      ],
+      "holo": true,
+      "inhibitor_ligands": []
+     },
+     "6E43": {
+      "ligands": [
+       "BEZ",
+       "HQM"
+      ],
+      "holo": false,
+      "inhibitor_ligands": [
+       "HQM"
+      ]
+     },
+     "6E40": {
+      "ligands": [
+       "BBJ",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "BBJ"
+      ]
+     },
+     "6E35": {
+      "ligands": [
+       "CYN",
+       "HEM",
+       "TRP",
+       "ZCW"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "ZCW"
+      ]
+     },
+     "5WHR": {
+      "ligands": [
+       "AOJ",
+       "HEM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "AOJ"
+      ]
+     },
+     "2D0T": {
+      "ligands": [
+       "HEM",
+       "NHE",
+       "PIM"
+      ],
+      "holo": true,
+      "inhibitor_ligands": [
+       "PIM"
+      ]
+     }
+    }
+   },
+   "biochem": {
+    "records_downloaded_all_assay_types": 6849,
+    "records_binding_assay_B": 6849,
+    "records_excluded_non_B_or_null_value": 0,
+    "assay_type_counts_downloaded": {
+     "B": 6849
+    },
+    "unique_compounds_parent": 4516,
+    "compounds_with_exact_value": 3678,
+    "compounds_with_any_right_censored_record": 625,
+    "compounds_right_censored_only": 530,
+    "right_censored_records": 783,
+    "right_censored_records_pct": 11.4,
+    "relation_counts": {
+     "=": 5254,
+     ">": 783,
+     "<": 812
+    },
+    "standard_type_counts": {
+     "Ki": 183,
+     "IC50": 6666
+    },
+    "records_flagged_potential_duplicate": 726,
+    "validity_comments": {
+     "None": 6615,
+     "Outside typical range": 220,
+     "Potential transcription error": 14
+    }
+   },
+   "paired": {
+    "endpoint": "cell-line assay_type F, IC50/GI50/EC50, target_type CELL-LINE",
+    "functional_records_IC50_GI50_EC50": 6304,
+    "cell_line_records": 5224,
+    "paired_compounds": 256,
+    "paired_compounds_with_exact_value": 178,
+    "paired_compounds_right_censored_only": 52,
+    "paired_compounds_with_any_right_censored": 112,
+    "paired_compounds_also_exact_biochem": 210,
+    "right_censored_cell_records": 416,
+    "right_censored_cell_records_pct": 8.0,
+    "cell_relation_counts": {
+     "=": 1952,
+     "None": 2852,
+     ">": 408,
+     "<": 4,
+     ">=": 8
+    },
+    "cell_standard_type_counts": {
+     "IC50": 2168,
+     "GI50": 2994,
+     "EC50": 62
+    },
+    "cell_units": {
+     "nM": 5134,
+     "ug.mL-1": 61,
+     "None": 29
+    },
+    "functional_target_type_counts": {
+     "CELL-LINE": 5224,
+     "NUCLEIC-ACID": 3,
+     "UNCHECKED": 261,
+     "ORGANISM": 434,
+     "NON-MOLECULAR": 168,
+     "UNKNOWN": 2,
+     "SINGLE PROTEIN": 186,
+     "NO TARGET": 12,
+     "SUBCELLULAR": 1,
+     "PROTEIN-PROTEIN INTERACTION": 2,
+     "PROTEIN COMPLEX": 2,
+     "ADMET": 3,
+     "PROTEIN FAMILY": 5,
+     "PROTEIN COMPLEX GROUP": 1
+    },
+    "functional_records_with_assay_cell_type": 0,
+    "compounds_with_functional_assay_cell_type": 0,
+    "top_cell_lines": {
+     "A549": 274,
+     "HCT-116": 200,
+     "SK-OV-3": 127,
+     "HepG2": 125,
+     "MCF7": 113,
+     "HeLa": 111,
+     "PC-3": 93,
+     "MDA-MB-231": 91
+    }
+   }
+  }
+ },
+ "runtime_seconds": 206.7,
+ "methodology": {
+  "pdb": "RCSB Search API v2: UniProt accession exact match AND database_name UniProt AND exptl.method = X-RAY DIFFRACTION AND rcsb_entry_info.resolution_combined <= 2.5; return_all_hits. Ligands from RCSB Data GraphQL nonpolymer_entities. Holo = entry contains >=1 requested cofactor CCD. 'cofactor_or_adduct_bound' additionally counts covalent cofactor-inhibitor adducts / close cofactor derivatives listed in cofactor_adducts. 'cofactor_plus_inhibitor' = holo (incl. adducts) AND >=1 nonpolymer that is not the cofactor/adduct, not a crystallization additive/ion/solvent/buffer, not a cofactor fragment (ATR), and not a substrate/product/natural ligand (substrates list).",
+  "cofactor_adducts": {
+   "P9WGR1": [
+    "ZID",
+    "DG1",
+    "EAD",
+    "P1H",
+    "9JJ"
+   ],
+   "P9WNX1": [
+    "1DG"
+   ],
+   "P00352": [
+    "TXE"
+   ],
+   "O60341": [
+    "FA8",
+    "FAJ",
+    "F2N",
+    "HUF"
+   ]
+  },
+  "substrates_separated": {
+   "P0ABQ4": [
+    "FOL",
+    "DHF",
+    "THG"
+   ],
+   "P9WNX1": [
+    "DHF"
+   ],
+   "P00374": [
+    "FOL",
+    "DHF",
+    "THG"
+   ],
+   "O75874": [
+    "ICT",
+    "AKG"
+   ],
+   "P14902": [
+    "TRP",
+    "NFK"
+   ],
+   "O14744": [
+    "MTA"
+   ]
+  },
+  "additives_excluded": [
+   "1PE",
+   "2NV",
+   "33O",
+   "ACT",
+   "BEZ",
+   "BME",
+   "BR",
+   "CA",
+   "CD",
+   "CIT",
+   "CL",
+   "CO",
+   "CYN",
+   "DMS",
+   "DOD",
+   "DTT",
+   "EDO",
+   "EOH",
+   "EPE",
+   "ETE",
+   "ETX",
+   "FLC",
+   "FMT",
+   "GOL",
+   "HOH",
+   "IMD",
+   "IOD",
+   "IPA",
+   "K",
+   "LMR",
+   "MES",
+   "MG",
+   "MLA",
+   "MLT",
+   "MN",
+   "MPD",
+   "NA",
+   "NH4",
+   "NHE",
+   "NO3",
+   "OXY",
+   "PEG",
+   "PG4",
+   "PGE",
+   "PIN",
+   "PO4",
+   "SCN",
+   "SO4",
+   "SR",
+   "TE",
+   "TLA",
+   "UNX",
+   "URE",
+   "YB"
+  ],
+  "chembl_biochem": "ChEMBL activity endpoint, target_chembl_id = single-protein target, standard_type in IC50,Ki, standard_units = nM; kept assay_type = B and non-null standard_value. Unique compounds = distinct parent_molecule_chembl_id. Right-censored = standard_relation in >, >=. Full pagination limit=1000, no capping.",
+  "chembl_paired_bacterial": "All MIC activities (standard_type = MIC, any units) whose parent_molecule_chembl_id is in the biochemical compound set, filtered to target_organism matching the target organism (M. tuberculosis includes 'Mycobacterium tuberculosis H37Rv'; E. coli includes strain names starting 'Escherichia coli ').",
+  "chembl_paired_cancer": "All assay_type = F activities with standard_type in IC50, GI50, EC50 whose parent_molecule_chembl_id is in the biochemical compound set; kept those whose target_chembl_id has target_type CELL-LINE (target lookup). Right-censored = standard_relation in >, >=.",
+  "compound_level_censoring": "exact = compound has >=1 record with standard_relation '='; right-censored only = no '=' record and >=1 '>' or '>=' record."
+ }
+}
